@@ -147,4 +147,17 @@ body:has(dialog[open]){overflow:hidden}
 .hero h1{font-size:clamp(2.6rem,6.2vw,5.6rem);letter-spacing:.01em;line-height:1.1;white-space:normal}
 .reader-text,.story-body{overflow-wrap:break-word}
 .linked-image,.reader-links a,.button{overflow-wrap:anywhere}
+@media(max-width:760px){.wordmark{font-size:1.125rem;letter-spacing:.06em;line-height:1.3}}
+.lang-switch{position:relative;margin-left:24px;font-size:.875rem;line-height:1.4;font-weight:400;letter-spacing:0}
+.site-header nav{margin-left:auto}
+.reader-mode .lang-switch{margin-left:auto}
+.lang-switch summary{list-style:none;display:flex;align-items:center;gap:7px;min-height:44px;padding:0 8px;cursor:pointer;white-space:nowrap}
+.lang-switch summary::-webkit-details-marker{display:none}
+.lang-switch summary:hover{opacity:.65}
+.lang-switch svg{width:19px;height:19px;flex:none}
+.lang-switch ul{position:absolute;right:0;top:100%;z-index:40;margin:0;padding:6px 0;list-style:none;min-width:190px;max-height:min(70vh,460px);overflow:auto;background:#fff;color:#233f4a;border:1px solid #cbd9df;box-shadow:0 8px 24px #233f4a26}
+.lang-switch li a{display:block;padding:9px 18px;color:inherit;text-decoration:none;white-space:nowrap}
+.lang-switch li a:hover,.lang-switch li a:focus-visible{background:#e3edf2}
+.lang-switch li a[aria-current]{font-weight:700}
+@media(max-width:760px){.lang-switch{margin-left:auto}.lang-switch summary span{display:none}.lang-switch summary{justify-content:center;width:44px;padding:0}}
 body,body *{letter-spacing:0!important}.hero h1{line-height:1.35}

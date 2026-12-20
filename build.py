@@ -9,6 +9,8 @@ from extract import JA, LEAF
 
 R = pathlib.Path(__file__).parent
 S = R / 'source'
+BASE = 'https://bryan-legend.github.io/malice-of-illusion-i18n/'  # public address of site/; change it if the site moves
+ORIGINAL = 'https://malice.ibarayugi.com/'
 KANA = re.compile(r'[\u3041-\u3096\u30a1-\u30fa\u30fc]+')
 HAN = re.compile(r'[\u3041-\u3096\u30a1-\u30fa\u30fc\u3400-\u9fff]+')
 SRC = json.loads((R / 'strings_ja.json').read_text('utf-8'))
@@ -152,7 +154,55 @@ CSS = """
 .hero h1{font-size:clamp(2.6rem,6.2vw,5.6rem);letter-spacing:.01em;line-height:1.1;white-space:normal}
 .reader-text,.story-body{overflow-wrap:break-word}
 .linked-image,.reader-links a,.button{overflow-wrap:anywhere}
+@media(max-width:760px){.wordmark{font-size:1.125rem;letter-spacing:.06em;line-height:1.3}}
+.lang-switch{position:relative;margin-left:24px;font-size:.875rem;line-height:1.4;font-weight:400;letter-spacing:0}
+.site-header nav{margin-left:auto}
+.reader-mode .lang-switch{margin-left:auto}
+.lang-switch summary{list-style:none;display:flex;align-items:center;gap:7px;min-height:44px;padding:0 8px;cursor:pointer;white-space:nowrap}
+.lang-switch summary::-webkit-details-marker{display:none}
+.lang-switch summary:hover{opacity:.65}
+.lang-switch svg{width:19px;height:19px;flex:none}
+.lang-switch ul{position:absolute;right:0;top:100%;z-index:40;margin:0;padding:6px 0;list-style:none;min-width:190px;max-height:min(70vh,460px);overflow:auto;background:#fff;color:#233f4a;border:1px solid #cbd9df;box-shadow:0 8px 24px #233f4a26}
+.lang-switch li a{display:block;padding:9px 18px;color:inherit;text-decoration:none;white-space:nowrap}
+.lang-switch li a:hover,.lang-switch li a:focus-visible{background:#e3edf2}
+.lang-switch li a[aria-current]{font-weight:700}
+@media(max-width:760px){.lang-switch{margin-left:auto}.lang-switch summary span{display:none}.lang-switch summary{justify-content:center;width:44px;padding:0}}
 """
+GLOBE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 3 2.7 15 0 18M12 3c-2.7 3-2.7 15 0 18"/></svg>'
+SWITCH_JS = ("<script>(()=>{const d=document.currentScript.previousElementSibling;"
+             "d.addEventListener('click',e=>{const a=e.target.closest('a');if(a)a.href=a.getAttribute('href').split('#')[0]+location.hash});"
+             "document.addEventListener('click',e=>{if(!d.contains(e.target))d.open=false});"
+             "document.addEventListener('keydown',e=>{if(e.key==='Escape')d.open=false})})()</script>")
+
+
+def languages():
+    """code -> the language's own name, for every edition"""
+    return {'ja': '日本語', **{f.stem: json.loads(f.read_text('utf-8'))['native_name'] for f in sorted((R / 'ui').glob('*.json'))}}
+
+
+def switcher(lang, page=''):
+    """The language menu. A link keeps the #route, so the reader lands on the same page in the other language."""
+    names = languages()
+    rows = ''.join(f'<li><a lang="{c}" hreflang="{c}" href="../{c}/{page}"{' aria-current="true"' if c == lang else ''}>{n}</a></li>' for c, n in names.items())
+    return f'<details class="lang-switch"><summary>{GLOBE}<span lang="{lang}">{names[lang]}</span></summary><ul>{rows}</ul></details>{SWITCH_JS}'
+
+
+def alternates():
+    """hreflang links. Japanese points at the author's own site, which our ja copy also names as its canonical."""
+    return ''.join(f'<link rel="alternate" hreflang="{c}" href="{ORIGINAL if c == 'ja' else BASE + c + '/'}">\n  ' for c in languages()) + f'<link rel="alternate" hreflang="x-default" href="{BASE}">'
+
+
+def add_switcher(name, text, lang):
+    if name == 'index.html':
+        a = '<button class="menu-toggle"'
+        assert a in text
+        return text.replace(a, switcher(lang) + a, 1)
+    if name == 'privacy.html':
+        a, b = '</style>', '<body><main>'
+        assert a in text and b in text
+        css = CSS.split('.lang-switch', 1)[1].split('@media')[0]
+        return text.replace(a, '.lang-switch' + css.replace('margin-left:24px', 'margin:0 0 8px auto;width:max-content') + a, 1).replace(b, b + switcher(lang, 'privacy.html'), 1)
+    return text
 
 
 def esc(s):
@@ -315,6 +365,11 @@ class Build:
                 for field in ('age', 'description'):
                     html = html.replace(re.search(field + ":'(.*?)'", a)[1], self.fill(re.search(field + ":'(.*?)'", b)[1]))
         html = self.sub(html, SHARED + INDEX, 'index.html')
+        canon = f'<link rel="canonical" href="{ORIGINAL}">'
+        if canon not in html:
+            self.problems.append('index.html: canonical link not found')
+        own = canon.replace(ORIGINAL, BASE + self.lang + '/')
+        html = html.replace(ORIGINAL, BASE + self.lang + '/').replace(own, own + '\n  ' + alternates())
         sans, serif = FONTS.get(self.lang, ('Noto Sans', 'Noto Serif'))
         fam = lambda n, w: 'family=' + n.replace(' ', '+') + ':wght@' + w
         html = re.sub(r'css2\?[^"]*', f"css2?{fam(sans, '400;500;600;700')}&{fam(serif, '400;500;600')}&family=Noto+Sans+JP:wght@400;600&display=swap", html)
@@ -324,7 +379,7 @@ class Build:
                  'analytics.js': self.sub((S / 'analytics.js').read_text('utf-8'), ANALYTICS, 'analytics.js'),
                  'style.css': css + CSS + ('body,body *{word-break:keep-all!important}\n' if self.lang == 'ko' else 'body,body *{letter-spacing:0!important}.hero h1{line-height:1.35}\n' if self.lang == 'th' else '.hero h1{line-height:1.2}\n' if self.lang == 'vi' else '')}
         for name, text in files.items():
-            (O / name).write_text(text, 'utf-8')
+            (O / name).write_text(add_switcher(name, text, self.lang), 'utf-8')
             if name != 'style.css':
                 for i, line in enumerate(text.splitlines(), 1):
                     for hit in KANA.findall(line) if self.lang in ZH else HAN.findall(line):
@@ -342,14 +397,17 @@ def lang_leftover(lang, t):
 
 
 def original():
-    """site/ja: the untouched Japanese original, minus Cloudflare's injected script and with relative links"""
+    """site/ja: the Japanese original, minus Cloudflare's injected script, with relative links and the language menu.
+    Its canonical link still names the author's own site."""
     O = R / 'site/ja'
     if O.exists():
         shutil.rmtree(O)
     shutil.copytree(S, O)
     for n in ('index.html', 'privacy.html'):
         t = re.sub(r"<script>\(function\(\)\{function c\(\).*?</script>", '', (O / n).read_text('utf-8'), flags=re.S)
-        (O / n).write_text(t.replace('"/analytics.js"', '"analytics.js"').replace('"/privacy.html"', '"privacy.html"'), 'utf-8')
+        (O / n).write_text(add_switcher(n, t.replace('"/analytics.js"', '"analytics.js"').replace('"/privacy.html"', '"privacy.html"'), 'ja'), 'utf-8')
+    with (O / 'style.css').open('a', encoding='utf-8') as f:
+        f.write('.lang-switch' + CSS.split('.lang-switch', 1)[1])
     print('ja: original copied')
 
 
@@ -362,6 +420,8 @@ def picker():
             rows += f'<li><a lang="{f.stem}" href="{f.stem}/">{u["native_name"]}<small>{u["title"]}</small></a></li>'
     (R / 'site/index.html').write_text(
         '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Malice of Illusion</title>'
+        '<meta name="description" content="Malice of Illusion, a free browser murder mystery for 4 players, in 19 languages. Choose your language.">'
+        f'<link rel="canonical" href="{BASE}">' + alternates().replace('\n  ', '') +
         '<style>body{font:18px/1.6 system-ui,sans-serif;background:#f6f9fa;color:#233f4a;max-width:460px;margin:12vh auto;padding:0 24px}h1{font:500 2rem Georgia,serif}'
         'ul{list-style:none;padding:0}a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 4px;border-bottom:1px solid #cbd9df;color:inherit;text-decoration:none}'
         'a:hover{background:#e3edf2}small{color:#5b717b}</style><h1>Malice of Illusion</h1><ul>' + rows + '</ul></html>', 'utf-8')

@@ -11,6 +11,7 @@ Languages: Japanese original `ja` (copied from `source/`), English `en`, Simplif
 - `ui/<lang>.json`: menus, buttons, home page, floor-plan labels
 - `floorplan.py [lang]`: redraws the two floor plans into `images/<lang>/`
 - `build.py [lang]`: creates `site/<lang>/` and reports anything missing or untranslated
+- `BASE` at the top of `build.py` is the site's public address, used for canonical and hreflang links. Change it if the site moves, then rebuild.
 - `check.mjs <lang>`: opens every page in headless Edge and reports faults by page id
 
 Run: `python -m http.server 8000 --directory site`, then open http://localhost:8000

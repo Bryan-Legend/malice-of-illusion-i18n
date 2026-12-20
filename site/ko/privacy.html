@@ -7,10 +7,21 @@
   <title>접속 분석 안내 | 이바라 유기</title>
   <style>
     *{box-sizing:border-box}body{margin:0;background:#eee1ed;color:#382d3e;font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif;font-size:16px;line-height:1.9}main{max-width:720px;margin:40px auto;padding:32px;background:#fffaf2;box-shadow:0 5px 24px #382d3e15}h1{font-size:26px;line-height:1.5;margin:0 0 24px}h2{font-size:20px;margin:30px 0 12px}a{color:#663975;text-underline-offset:4px;overflow-wrap:anywhere}p{margin:0 0 18px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}button{font:inherit;min-height:46px;padding:8px 16px;color:#382d3e;background:#eee1ed;border:1px solid #927697;border-radius:3px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #663975;outline-offset:3px}#analytics-status{font-weight:600}.back{display:inline-block;margin-top:18px}@media(max-width:600px){main{margin:16px;padding:24px 20px}h1{font-size:23px}}
-  </style>
+  .lang-switch{position:relative;margin:0 0 8px auto;width:max-content;font-size:.875rem;line-height:1.4;font-weight:400;letter-spacing:0}
+.site-header nav{margin-left:auto}
+.reader-mode .lang-switch{margin-left:auto}
+.lang-switch summary{list-style:none;display:flex;align-items:center;gap:7px;min-height:44px;padding:0 8px;cursor:pointer;white-space:nowrap}
+.lang-switch summary::-webkit-details-marker{display:none}
+.lang-switch summary:hover{opacity:.65}
+.lang-switch svg{width:19px;height:19px;flex:none}
+.lang-switch ul{position:absolute;right:0;top:100%;z-index:40;margin:0;padding:6px 0;list-style:none;min-width:190px;max-height:min(70vh,460px);overflow:auto;background:#fff;color:#233f4a;border:1px solid #cbd9df;box-shadow:0 8px 24px #233f4a26}
+.lang-switch li a{display:block;padding:9px 18px;color:inherit;text-decoration:none;white-space:nowrap}
+.lang-switch li a:hover,.lang-switch li a:focus-visible{background:#e3edf2}
+.lang-switch li a[aria-current]{font-weight:700}
+</style>
   <script src="analytics.js" data-analytics-mode="settings" data-analytics-site="game-malice" data-content-group="환상의 마리스" data-production-hosts="malice.ibarayugi.com,gensou-no-malice.barabara1121.chatgpt.site" defer></script>
 </head>
-<body><main>
+<body><main><details class="lang-switch"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 3 2.7 15 0 18M12 3c-2.7 3-2.7 15 0 18"/></svg><span lang="ko">한국어</span></summary><ul><li><a lang="ja" hreflang="ja" href="../ja/privacy.html">日本語</a></li><li><a lang="cs" hreflang="cs" href="../cs/privacy.html">Čeština</a></li><li><a lang="de" hreflang="de" href="../de/privacy.html">Deutsch</a></li><li><a lang="en" hreflang="en" href="../en/privacy.html">English</a></li><li><a lang="es" hreflang="es" href="../es/privacy.html">Español</a></li><li><a lang="fr" hreflang="fr" href="../fr/privacy.html">Français</a></li><li><a lang="id" hreflang="id" href="../id/privacy.html">Bahasa Indonesia</a></li><li><a lang="it" hreflang="it" href="../it/privacy.html">Italiano</a></li><li><a lang="ko" hreflang="ko" href="../ko/privacy.html" aria-current="true">한국어</a></li><li><a lang="nl" hreflang="nl" href="../nl/privacy.html">Nederlands</a></li><li><a lang="pl" hreflang="pl" href="../pl/privacy.html">Polski</a></li><li><a lang="pt-BR" hreflang="pt-BR" href="../pt-BR/privacy.html">Português (Brasil)</a></li><li><a lang="ru" hreflang="ru" href="../ru/privacy.html">Русский</a></li><li><a lang="th" hreflang="th" href="../th/privacy.html">ไทย</a></li><li><a lang="tr" hreflang="tr" href="../tr/privacy.html">Türkçe</a></li><li><a lang="uk" hreflang="uk" href="../uk/privacy.html">Українська</a></li><li><a lang="vi" hreflang="vi" href="../vi/privacy.html">Tiếng Việt</a></li><li><a lang="zh-Hans" hreflang="zh-Hans" href="../zh-Hans/privacy.html">简体中文</a></li><li><a lang="zh-Hant" hreflang="zh-Hant" href="../zh-Hant/privacy.html">繁體中文</a></li></ul></details><script>(()=>{const d=document.currentScript.previousElementSibling;d.addEventListener('click',e=>{const a=e.target.closest('a');if(a)a.href=a.getAttribute('href').split('#')[0]+location.hash});document.addEventListener('click',e=>{if(!d.contains(e.target))d.open=false});document.addEventListener('keydown',e=>{if(e.key==='Escape')d.open=false})})()</script>
   <h1>접속 분석 안내</h1>
   <p>이바라 유기의 메인 홈페이지, 포트폴리오, 무료 머더 미스터리 목록 및 각 무료 작품 사이트에서는 사이트를 개선하고 작품과 매장을 더 알기 쉽게 안내하기 위해 Google 애널리틱스(GA4)를 이용하고 있습니다.</p>
   <h2>수집하는 정보와 이용 목적</h2>
