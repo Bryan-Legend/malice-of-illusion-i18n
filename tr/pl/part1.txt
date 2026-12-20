@@ -1,0 +1,355 @@
+# Polish translation, part 1 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | text
+#
+#
+#
+#
+#
+#
+#
+0|Gra murder mystery „Malice iluzji”
+1|Grafika główna gry Malice iluzji z logo
+2|Gra murder mystery „Malice iluzji”
+3|Liczba graczy: dokładnie 4. Mistrz gry (MG, osoba prowadząca) nie jest potrzebny.
+4|Czas gry: około 2 godziny 30 minut
+5|Gra murder mystery odpowiednia na pierwszy raz i dla początkujących.
+6|Jeśli macie aplikację do rozmów głosowych (LINE, Discord itp.), możecie grać za pomocą samego smartfona.
+7|Jeśli gracie bez MG, niech jedna osoba weźmie na siebie prowadzenie rozgrywki.
+8|Gdy wszyscy gracze otworzą tę stronę, zachęcamy do przeczytania tekstu „Zanim zaczniecie grę murder mystery” poniżej. Dzięki temu gra pójdzie płynniej.
+9|[Zanim zaczniecie grę murder mystery]
+10|Białe ściany i sufity, długi korytarz.
+11|Przezroczyste szkło, dorośli w białych kitlach, zimne spojrzenia.
+12|Bezduszny pokój, cztery łóżka.
+13|...Pani Malice.
+14|— Dla dzieci to był cały świat.
+15|[Malice iluzji]
+16|(Postacie)
+17|„Hare”
+18|11 lat, chłopiec. Najstarszy w szpitalu. Ma charakterystyczne czarne, kręcone włosy.
+19|„Yuki”
+20|10 lat, dziewczynka. Bystra, na testach zawsze pierwsza.
+21|„Hoshino”
+22|9 lat, dziewczynka. Najmłodsza, ale grzeczna i dojrzała jak na swój wiek. Ma zręczne ręce.
+23|„Taiyo”
+24|9 lat, chłopiec. Pełen energii, ma zręczne ręce i uwielbia majsterkować.
+25|Porozmawiajcie i zdecydujcie, kto wcieli się w którą z tych 4 postaci.
+26|Gdy wybierzecie, przejdźcie dalej.
+27|Hare
+28|Yuki
+29|Hoshino
+30|Taiyo
+31|Dalej →
+32|Zanim zaczniecie grę murder mystery
+33|□ Czym jest murder mystery?
+34|W grach murder mystery ktoś ginie, coś zostaje skradzione albo dzieje się coś zupełnie innego. Tak czy inaczej, zapewne dojdzie do jakiegoś zdarzenia.
+35|Każde z was wcieli się w jedną z postaci, które miały z tym zdarzeniem coś wspólnego.
+36|Mówimy „wcieli się”, ale nie chodzi o nic tak trudnego, jak całkowite stanie się tą postacią!
+37|Grajcie tak, jak wam wygodnie. Co bym zrobił albo zrobiła na miejscu tej postaci?
+38|Mamy nadzieję, że podejdziecie do gry właśnie z taką swobodą.
+39|Pamiętajcie też, że w daną grę murder mystery można zagrać tylko raz w życiu.
+40|Dlatego, żebyście mogli cieszyć się nią w pełni, mamy kilka uwag.
+41|・Po pierwsze: w miarę możliwości unikajcie uwag „meta”.
+42|Co to znaczy „meta”? Najprościej mówiąc, to „dedukcja na podstawie czegoś innego niż informacje zawarte w utworze”.
+43|Na przykład: „Zadajesz MG tyle pytań, że to ty jesteś sprawcą!” albo „Tak długo czytasz kartę postaci, że to ty jesteś sprawcą!”.
+44|Chodzi o przesądzanie o winie na podstawie takiej właśnie dedukcji.
+45|Nic nie poradzicie na to, że takie myśli przyjdą wam do głowy, ale przedstawianie ich innym graczom jako dedukcji psuje zabawę, więc w miarę możliwości zachowajcie je dla siebie.
+46|Unikajcie też odczytywania na głos, słowo w słowo, informacji z karty postaci.
+47|To, co zapisano na karcie postaci, to wasze wspomnienia.
+48|Zamiast mówić „Tu tak jest napisane!”, starajcie się przekazywać to innym własnymi słowami.
+49|・Po drugie: nie dajcie się ponieść emocjom.
+50|W grach murder mystery czasem trzeba kłamać, więc siłą rzeczy będziecie kogoś podejrzewać albo sami będziecie podejrzewani.
+51|Pamiętajcie wszyscy, że to tylko część gry, i starajcie się nie podnosić głosu, nie krzyczeć na siebie, nie zaprzeczać z góry innym i nie robić niczego, co sprawia przykrość.
+52|Nawet jeśli podniesiecie głos w ramach gry aktorskiej, inni nie będą wiedzieć, czy to gra, czy nie.
+53|Miło jest więc uprzedzić: „Zaraz będę krzyczeć, ale to tylko gra aktorska!”.
+54|・I na koniec: bawcie się dobrze.
+55|Żadnych uwag meta! Żadnych emocji! Taka lista samych zakazów może wydawać się sztywna, ale wszystko to są rady, które mają wam pomóc dobrze się bawić.
+56|Może będziecie stawać przeciwko sobie, podejrzewać i być podejrzewani, a patrząc wstecz na swoje zachowanie, może pomyślicie: „Nie wyszło mi!”.
+57|Ale w murder mystery nie ma czegoś takiego jak porażka.
+58|Wszystko to razem tworzy „jedną historię”: wspólnie przez was stworzoną, niepowtarzalną i niepodobną do żadnej innej.
+59|Jako towarzysze tworzący tę samą historię, bawcie się dobrze!
+60|Wprowadzenie
+61|[Zasady]
+62|Oto zasady gry murder mystery „Malice iluzji”.
+63|W zasadzie wystarczy stosować się do instrukcji na poszczególnych stronach, a gra przebiegnie bez problemów.
+64|Wszyscy mogą swobodnie kłamać, ale powstrzymajcie się od niepotrzebnych kłamstw.
+65|Zachęcamy też do wczucia się w uczucia waszej postaci. Dzięki temu gra sprawi wam jeszcze więcej radości.
+66|Możecie mieć inne pytania, ale w trakcie gry sami zrozumiecie, jak grać, więc po prostu cieszcie się tą jedyną w swoim rodzaju historią.
+67|A teraz niech każdy jeszcze raz sprawdzi, którą postać wybrał, i – uważając, by się nie pomylić – otworzy kartę swojej postaci i uważnie ją przeczyta.
+68|Karty postaci otwierają się w małym osobnym oknie. Można je też otworzyć w osobnej karcie przeglądarki. Możecie do nich wracać w każdej chwili, ile razy chcecie.
+69|Po przeczytaniu karty postaci wróćcie tutaj.
+70|Czas na czytanie to około 5 minut.
+71|Gdy wszyscy skończą czytać, przejdźcie dalej przyciskiem „Dalej” na dole.
+72|Karta postaci „Hare”
+73|Karta postaci „Taiyo”
+74|Karta postaci „Yuki”
+75|Karta postaci „Hoshino”
+76|Rozdział 1: Hare
+77|„Hare”
+78|Karta postaci
+79|Jeśli na pewno grasz postacią Hare, przewiń w dół.
+80|„Hare”
+81|Jestem Hare, mam 11 lat. Podobno jestem najstarszy w tym szpitalu.
+82|Było tu też dużo innych dzieci mniej więcej w moim wieku, ale wszystkie zostały wypisane.
+83|Z trójką, z którą dzielę salę, czyli z Yuki, Hoshino i Taiyo, jesteśmy razem już od lat.
+84|Yuki to dziewczyna o rok młodsza ode mnie. Uczy się znakomicie i choć jest młodsza, ma wyższe oceny punktowe niż ja.
+85|Hoshino i Taiyo mają po 9 lat. Z dwójką młodszych ode mnie o całe 2 lata w ocenach jednak nie przegrywam.
+86|Za to oboje mają zręczne ręce i ze skrawków papieru, które dostajemy, składają zdumiewająco drobiazgowe rzeczy.
+87|...Mam coś, co ukrywam przed wszystkimi. Potajemnie spotykam się na dziedzińcu z Pegazem.
+88|Pegaz to takie zwierzę podobne do konia, z białymi skrzydłami i rogiem. Jakieś 3 lata temu leżał bez sił na dziedzińcu i mu pomogłem.
+89|Od tamtej pory, kiedy jestem sam na dziedzińcu, czasem przylatuje z nieba, żeby się ze mną zobaczyć.
+90|Coraz częściej wymykam się też w nocy z sali chorych i idę na dziedziniec spotkać się z Pegazem.
+91|Z Pegazem oczywiście nie da się porozmawiać, ale jakoś czuję, że gdybym komuś powiedział, przestałby do mnie przylatywać, więc cały czas trzymam to w tajemnicy.
+92|Wszyscy dorośli patrzą na nas zimnymi oczami, jak maszyny.
+93|Ale jest jedna osoba dorosła, która się od nich różni. To nasza opiekunka, pani Mari Sumizora (炭空マリ).
+94|W przeciwieństwie do innych dorosłych, kiedy tylko coś zrobimy, od razu się złości: „Tak nie wolno!”.
+95|Przypadkiem trafiłem w słowniku angielskim na słowo „malice”. Podobno znaczy „zła wola”.
+96|Śmialiśmy się we czwórkę: „To przecież o pani Sumizorze, która ciągle się złości!”.
+97|I tak, na zasadzie skojarzenia „Mari Sumizora → Mari Su → Malice”, zaczęliśmy nazywać ją panią Malice.
+98|Choć kiedy mówimy tak przy niej, zawsze się złości.
+99|Od mniej więcej tygodnia Pegaz przestał do mnie przylatywać.
+100|Nigdy wcześniej się to nie zdarzyło. Może coś się stało?
+101|Jeśli Pegaz ma kłopoty, chcę mu pomóc. Nawet jeśli już nigdy się z nim nie zobaczę.
+102|...Porozmawiam o tym ze wszystkimi. Yuki, Hoshino i Taiyo na pewno mi pomogą.
+103|(Cel)
+104|Znajdź przyczynę zniknięcia Pegaza.
+105|[Własne informacje]
+106|・Przewodnik „O szpitalu”
+107|Nowa książka. Opisuje ten szpital.
+108|„Szpital stworzony dla dzieci, które we wczesnym dzieciństwie straciły rodziców. Tutaj mogą się leczyć także dzieci, które nie mają pieniędzy”.
+109|・Książka z obrazkami „Dziewczynka i magia”
+110|Stara i zniszczona książka z obrazkami. Chyba czytaliśmy ją we czwórkę, gdy byliśmy mali. Opowiada o dziewczynce, która marzyła o tym, by zostać magiem.
+111|Mag może nauczyć się tylko jednego rodzaju magii. To historia o rozterkach dziewczynki, którą magię wybrać.
+112|Rozdział 1: Taiyo
+113|„Taiyo”
+114|Jeśli na pewno grasz postacią Taiyo, przewiń w dół.
+115|Jestem Taiyo, 9 lat! Hoshino ma tyle samo, ale ja urodziłem się 2 miesiące wcześniej, więc to ona jest najmłodsza.
+116|Było tu też pełno innych dzieciaków mniej więcej w naszym wieku, ale wszystkie wypisali.
+117|Z trójką z mojej sali, czyli z Hare, Yuki i Hoshino, jesteśmy razem od urodzenia.
+118|Hare jest najstarszy, ma 11 lat. Jest jak starszy brat: miły, mądry i zawsze mi pomaga, jak mam kłopot.
+119|Yuki ma 10 lat. Jest mega ładna i do tego geniusz, zawsze ma najwyższą ocenę. Hoshino mogłaby brać z niej przykład.
+120|Hoshino i ja jesteśmy w tym samym wieku... no, niby ja jestem starszy, nie? Ale latami tyle samo, więc często bawimy się razem.
+121|Ma zręczne ręce i jak robimy razem origami, to wymyśla mega niesamowite rzeczy.
+122|Ja też uwielbiam coś tworzyć, więc zabawa z Hoshino jest super. ...Tylko nie myśl sobie, że mi się podoba czy coś.
+123|...Hare chyba się czymś ostatnio gryzie. Czasem patrzy w niebo i wzdycha.
+124|Coś się stało? Jak tylko mogę się przydać, to zawsze pomogę!
+125|Wszyscy dorośli patrzą na nas zimnymi oczami, jak maszyny. No, już się przyzwyczaiłem.
+126|Ale jest wśród nich jedna dziwna osoba. Nasza opiekunka, pani Mari Sumizora (隅空マリ).
+127|W przeciwieństwie do innych dorosłych, jak tylko coś zrobimy, od razu się złości: „Tak nie wolno!”.
+128|Hare powiedział nam: „Trafiłem w słowniku angielskim na słowo ‚malice’. Podobno znaczy ‚zła wola’”.
+129|Śmialiśmy się we czwórkę: „To przecież o pani Sumizorze, która ciągle się złości!”. I tak, na zasadzie skojarzenia „Mari Sumizora → Mari Su → Malice”, zaczęliśmy nazywać ją panią Malice.
+130|Choć jak mówimy tak przy niej, to obrywa nam się jeszcze bardziej.
+131|— Pewnego dnia Hare z ponurą miną przyszedł do naszej trójki po radę.
+132|„Tak naprawdę jest coś, co przed wami ukrywałem”.
+133|Co to może być? Czy to ma związek z tym, czym się ostatnio gryzie?
+134|„Potajemnie spotykałem się na dziedzińcu z Pegazem. Ale ostatnio przestał przylatywać... Jeśli Pegaz ma kłopoty, chcę mu pomóc. Chcę wiedzieć, co się stało. Pomożecie mi?”
+135|Nie bardzo to rozumiem, ale skoro Hare ma kłopot, to jasne, że pomogę!
+136|Zostaw to mnie!
+137|(Cel)
+138|Znajdź przyczynę zniknięcia Pegaza.
+139|・Biblioteka: Historia budowli
+140|„Każdy budynek wznosi się na podstawie doskonałych obliczeń. Ciekawie jest zastanawiać się, dlaczego zbudowano go właśnie w taki sposób.
+141|W pomieszczeniu zbudowanym wyjątkowo solidnie zapewne coś ukryto”.
+142|・Książka z obrazkami „Chłopiec i skrzydlaty koń”
+143|Stara i zniszczona książka z obrazkami. Chyba czytaliśmy ją we czwórkę, gdy byliśmy mali. Opowiada o chłopcu, który ratuje rannego Pegaza i zostaje jego przyjacielem.
+144|Wszyscy marzyliśmy o scenie, w której na grzbiecie Pegaza leci przez wielkie niebo.
+145|Rozdział 1: Yuki
+146|„Yuki”
+147|Jeśli na pewno grasz postacią Yuki, przewiń w dół.
+148|Jestem Yuki, mam 10 lat. W tym szpitalu należę do starej gwardii.
+149|Było tu też dużo innych dzieci mniej więcej w moim wieku, ale wszystkie zostały wypisane.
+150|Z trójką, z którą dzielę salę, czyli z Hare, Hoshino i Taiyo, jesteśmy razem już od lat.
+151|Hare to miły chłopak, o rok starszy ode mnie. Zawsze mi pomaga, kiedy mam kłopot.
+152|Hoshino i Taiyo mają po 9 lat. Oboje mają zręczne ręce i ze skrawków papieru, które dostajemy, składają zdumiewająco drobiazgowe rzeczy. Może kiedyś będą zajmować się tworzeniem?
+153|Ja umiem tylko się uczyć. Oceny mam zawsze najwyższe, ale innych talentów nie mam.
+154|...Hare ostatnio dziwnie się zachowuje. Na przykład sam wymyka się w nocy z sali chorych.
+155|Ale nic mi nie mówi, a pytać samej byłoby trochę obciachowo, więc udaję, że niczego nie zauważyłam.
+156|Hare zawsze mi pomaga. Jeśli ma kłopoty, chcę mu pomóc.
+157|Tylko że wygląda na jakoś zadowolonego, więc chyba nie ma kłopotów.
+158|Wszyscy dorośli patrzą na nas zimnymi oczami, jak maszyny.
+159|Ale jest jedna osoba dorosła, która się od nich różni. To nasza opiekunka, pani Mari Sumizora (住空マリ).
+160|W przeciwieństwie do innych dorosłych, kiedy tylko coś zrobimy, od razu się złości: „Tak nie wolno!”.
+161|Hare powiedział nam: „Przypadkiem trafiłem w słowniku angielskim na słowo ‚malice’. Podobno znaczy ‚zła wola’”.
+162|Śmialiśmy się we czwórkę: „To przecież o pani Sumizorze, która ciągle się złości!”. I tak, na zasadzie skojarzenia „Mari Sumizora → Mari Su → Malice”, zaczęliśmy nazywać ją panią Malice.
+163|Choć kiedy mówimy tak przy niej, zawsze się złości. Pani Malice jest straszna, kiedy się gniewa, ale patrzy na nas prosto swoimi pięknymi czarnymi oczami.
+164|— Pewnego dnia Hare z ponurą miną przyszedł do naszej trójki po radę.
+165|Wiedziałam o tym, ale słucham, udając, że nie wiem.
+166|Wygląda na to, że Hare jak zwykle próbuje komuś pomóc. On zawsze pomaga mnie, więc ja chcę pomóc jemu.
+167|Jasne, że pomogę.
+168|・Notatka „Feniks”
+169|Stara i zniszczona notatka. Gdy otworzyłam jedną z książek w bibliotece, w środku była wsunięta karteczka.
+170|„Feniks nagle zniknął. Czy jest jakaś przyczyna? Trzeba to sprawdzić”.
+171|Na notatce widniało imię „Yuu”. To imię dziecka, które zostało wypisane 4 lata temu.
+172|・Książka medyczna „Leczenie mitycznych stworzeń”
+173|Nowa książka medyczna. Opisuje metody leczenia najróżniejszych zwierząt. Gdy otworzyłam ją na stronie o Pegazie, był tam o nim wpis.
+174|„Pegaz nie zapada na choroby. Ma też wielką zdolność gojenia i większość ran leczy w jednej chwili, więc nie wymaga leczenia”.
+175|Rozdział 1: Hoshino
+176|„Hoshino”
+177|Jeśli na pewno grasz postacią Hoshino, przewiń w dół.
+178|Nazywam się Hoshino i mam 9 lat. Jestem najmłodsza w szpitalu.
+179|Było tu też wiele innych dzieci mniej więcej w moim wieku, ale wszystkie zostały wypisane. Smutno mi bez nich.
+180|Z trójką, z którą dzielę salę, czyli z Hare, Yuki i Taiyo, zawsze jesteśmy razem.
+181|Hare jest najstarszy, ma 11 lat. Jest miły i można na nim polegać, zupełnie jak na starszym bracie.
+182|Yuki ma 10 lat i jest jak starsza siostra. Jest niezwykle mądra i zawsze ma najwyższą ocenę.
+183|W porównaniu z nimi Taiyo to jeszcze dziecko. Oboje mamy 9 lat i dzieli nas zaledwie kilka miesięcy, a on się wywyższa, bo jest starszy ode mnie.
+184|Ma jednak zręczne ręce, składa ze mną origami i oczywiście ma też mnóstwo innych zalet.
+185|...Hare zachowuje się ostatnio dziwnie. Ciągle jest zamyślony i tylko patrzy w niebo.
+186|Może trudno mu na mnie polegać, bo jestem młodsza, ale Hare, Yuki i Taiyo są ze mną od moich narodzin i są dla mnie jak rodzina.
+187|Jeśli ma kłopoty, chciałabym mu pomóc.
+188|Wszyscy dorośli patrzą na nas zimnymi oczami, jak maszyny.
+189|Jest jednak jedna osoba dorosła, która się od nich różni. To nasza opiekunka, pani Mari Sumizora (澄空マリ).
+190|W przeciwieństwie do innych dorosłych, kiedy tylko coś zrobimy, od razu się złości: „Tak nie wolno!”.
+191|Hare powiedział nam: „Trafiłem w słowniku angielskim na słowo ‚malice’. Podobno znaczy ‚zła wola’”.
+192|Śmialiśmy się we czwórkę: „To przecież o pani Sumizorze, która ciągle się złości!”. I tak, na zasadzie skojarzenia „Mari Sumizora → Mari Su → Malice”, zaczęliśmy nazywać ją panią Malice.
+193|Choć kiedy mówimy tak przy niej, zawsze się złości.
+194|Coś przeczuwałam, ale trudno mi było zapytać, więc szczerze się ucieszyłam, że sam się nas poradził.
+195|Oczywiście, jeśli ktoś z nas ma kłopoty, chcę pomóc. To przecież naturalne.
+196|・Książka z obrazkami „Życzenia i kamień filozoficzny”
+197|Stara i zniszczona książka z obrazkami. Chyba czytaliśmy ją we czwórkę, gdy byliśmy mali.
+198|To opowieść o kamieniu filozoficznym, o którym mówi się, że spełnia każde życzenie.
+199|Historia, która umiejętnie pokazuje najróżniejsze życzenia i to, do czego ostatecznie prowadzą, a także piękne i brzydkie strony ludzi.
+200|・Atlas „Atlas mitycznych stworzeń”
+201|Nowy atlas. Opisano w nim najróżniejsze zwierzęta. Gdy otworzyłam go na stronie o Pegazie, był tam o nim wpis.
+202|„Pegaz jest stworzeniem krótkowiecznym, dożywa około 3 lat. Aby ci, przed którymi otworzył serce, nie dowiedzieli się o jego śmierci, ma zwyczaj odlatywać w miejsce, gdzie nikt go nie zobaczy, i cicho tam zasypiać”.
+203|Rozdział 1 „Hare i Pegaz”
+204|Rozdział 1 „Hare i Pegaz”
+205|— 6 lipca 2035 roku. Wczesny ranek.
+206|W szpitalu, do którego wpada poranne słońce, czworo dzieci się obudziło. Hare zaczyna mówić, w nastroju poważniejszym niż zwykle.
+207|{„Pegazowi mogło się coś stać. Co ja mam zrobić?”}
+208|Skoro Hare ma kłopot, to oczywiście chcą mu pomóc.
+209|Jednak cała czwórka od urodzenia wychowuje się w szpitalu i prawie nic nie wie o Pegazach.
+210|Na szczęście w szpitalu jest biblioteka, a w niej rozmaite książki.
+211|Poszukajcie informacji o Pegazie i ustalcie przyczynę.
+212|W rozdziale 1 można czytać książki w bibliotece.
+213|To, co każde z was przeczytało w bibliotece, znajduje się w części oznaczonej [Własne informacje].
+214|Rozdział 1 to samouczek. Wymieńcie się w miarę możliwości wszystkimi informacjami i poćwiczcie rozmowę.
+215|W rozdziale 1 możliwa jest tylko narada ogólna (rozmowa wszystkich razem). Przedyskutujcie, co się stało z Pegazem.
+216|Zaczynamy rozdział 1. Macie 7 minut.
+217|...Gdy minie 7 minut, przejdźcie dalej.
+218|{„Hej! Co wy robicie?! Nie wolno tak po prostu wchodzić do biblioteki!”}
+219|— To głos pani Malice!
+220|Cała czwórka w popłochu próbuje uciec, ale oczywiście nie ma dokąd i bez trudu zostaje przyłapana.
+221|{Hare: „Pani Ma... Mari! Przepraszam, to ja ich poprosiłem o pomoc. To nie ich wina!”}
+222|Hare skłonił głowę i przeprosił.
+223|{Yuki: „Pani Ma... Mari. Hare miał kłopot, więc chciałam mu pomóc. Ja też weszłam do biblioteki bez pozwolenia, więc jestem tak samo winna”.}
+224|Yuki też szczerze przeprasza.
+225|{Hoshino: „Pani Ma... Mari. Może nas pani potem skrzyczeć, ale proszę wysłuchać Hare. Bardzo panią proszę”.}
+226|Hoshino też wyprostowała się i skłoniła głowę.
+227|{Taiyo: „Pani Malice... znaczy, pani Mari!! Ja też proszę!! Hare ma kłopot!”}
+228|Taiyo składa dłonie i błaga.
+229|Widząc całą czwórkę, pani Malice lekko się uśmiecha i, jakby chcąc to ukryć, zabiera głos.
+230|{„Jaka znowu Malice?! Potem napiszecie mi list z przeprosinami, jasne? ...Na razie posłuchajmy, co ma do powiedzenia Hare”.}
+231|To, że Pegaz zniknął. To, że Pegaz nie odnosi ran ani nie choruje. To, że od pierwszego spotkania Hare z Pegazem minęły około 3 lata... To, że Pegaz żyje około 3 lat i umiera po cichu, tak by nikt się nie dowiedział.
+232|Z informacji znalezionych w bibliotece cała czwórka znała już odpowiedź.
+233|Nie chcieli jednak się z nią pogodzić i, wierząc, że pani Malice da im jakąś piękniejszą odpowiedź, zapytali.
+234|Pani Malice cicho kręci głową i mówi do Hare: {„Zróbmy Pegazowi grób, dobrze?”}
+235|Hare jest mądry, więc oczywiście rozumie, co znaczą słowa pani Malice, ale uciekł bez żadnej odpowiedzi.
+236|Rozdział 2 „Yuki i ostatnia magia”
+237|Rozdział 2 „Yuki i ostatnia magia”
+238|W rozdziale 2 otrzymujecie kolejne karty postaci.
+239|Otwórzcie kartę swojej postaci i uważnie ją przeczytajcie.
+240|Karty postaci otwierają się w małym osobnym oknie. Można je też otworzyć w osobnej karcie przeglądarki. Możecie do nich wracać w każdej chwili, ile razy chcecie.
+241|Rozdział 2: Hare
+242|Pod wpływem emocji wybiegłem z biblioteki i wróciłem do sali chorych. Trochę popłakałem i zacząłem się uspokajać.
+243|Wszyscy wracają do sali. „Przepraszam za tamto” – powiedziałem, uśmiechając się jak najzwyczajniej.
+244|Po chwili przychodzi po nas ktoś z dorosłych w białym kitlu.
+245|„Już czas” – usłyszeliśmy chłodnym tonem i przeszliśmy do sali nauki. Jak zawsze uczymy się w pokoju otoczonym szkłem, pod nadzorem dorosłych w białych kitlach. To codzienność, która trwa od bardzo dawna, i dla nas jest to „normalne”.
+246|Nie jest to przyjemne otoczenie, ale samo uczenie się czegoś mi nie przeszkadza.
+247|Pani Malice jest surowa i często się złości, ale w przeciwieństwie do innych dorosłych nie patrzy na nas zimnymi oczami zza szkła.
+248|Traktuje nas jak takich samych ludzi.
+249|— Kolejny dzień, taki jak zawsze, dobiega końca.
+250|We czwórkę z jednej sali świetnie się dogadujemy, jak prawdziwa rodzina.
+251|Zapada nocna cisza. Nie mogłem zasnąć, więc cicho wymknąłem się z pokoju.
+252|...Pegaz umarł, bo jego życie dobiegło kresu.
+253|Zrozumiałem to i nie mogę już bardziej martwić innych. Ale chciałem ostatni raz spojrzeć w nocne niebo i się pożegnać. Idę na dziedziniec i bezmyślnie patrzę w niebo.
+254|„Hare, wszystko w porządku?”
+255|Na ten nagły głos odwróciłem się i zobaczyłem Yuki.
+256|„Tak, dzięki, Yuki. Już wszystko dobrze”.
+257|A jednak ją zmartwiłem. Mówię to z najlepszym uśmiechem, na jaki mnie stać.
+258|— Yuki wstała, jakby podjęła decyzję. Patrzy na mnie prostym spojrzeniem i mówi.
+259|„...Hare, cały czas to ukrywałam, ale tak naprawdę umiem używać magii”.
+260|Magii? Słyszałem o niej, ale naprawdę? Już miałem o to zapytać, gdy Yuki mi przerwała.
+261|„To magia, która pozwala tylko raz porozmawiać ze zmarłym człowiekiem albo zwierzęciem. W świecie poza szpitalem magowie są podobno prześladowani, więc dorośli mówili mi, że nie wolno mi tego nikomu zdradzić. Ale kiedy patrzyłam, jak cierpisz, nie mogłam już wytrzymać...”
+262|Yuki miała poważną twarz i chciałem uwierzyć w jej słowa.
+263|Jeśli mogę jeszcze choć raz porozmawiać z Pegazem, chcę mu powiedzieć „dziękuję”.
+264|Yuki wypowiada coś w rodzaju zaklęcia.
+265|...Powtarza je wiele razy, ale nic się nie dzieje.
+266|„...Już wystarczy, Yuki”.
+267|To nie wina Yuki, wiem o tym. Chciała mnie pocieszyć. Ale nie mogłem wybaczyć jej tego kłamstwa.
+268|Spojrzałem na nią ze złością i odszedłem z dziedzińca.
+269|Z jakiegoś powodu na korytarzu byli Hoshino i Taiyo, ale nie byłem w nastroju do rozmowy i wróciłem prosto do sali chorych.
+270|Rozdział 2: Yuki
+271|Hare wybiegł z biblioteki. Jest przecież najstarszy. Na pewno nie chce, żeby wszyscy widzieli jego łzy.
+272|Gdy po chwili wróciliśmy do sali chorych, Hare uśmiechał się jak zwykle. „Przepraszam za tamto”.
+273|Po chwili przychodzi po nas ktoś z dorosłych w białym kitlu.
+274|„Już czas” – usłyszeliśmy chłodnym tonem i przeszliśmy do sali nauki. Jak zawsze uczymy się w pokoju otoczonym szkłem, pod nadzorem dorosłych w białych kitlach. To codzienność, która trwa od bardzo dawna, i dla nas jest to „normalne”.
+275|Ale oczywiście mam dość zimnych spojrzeń dorosłych i chciałam wiedzieć, dlaczego tylko nas nie chcą wypisać.
+276|Ile razy pytam o to panią Malice, robi tylko przepraszającą minę i nic mi nie mówi.
+277|Naukę lubię, bo jestem w niej dobra, ale tego jednego, tego otoczenia, polubić nie potrafię.
+278|— Nadchodzi noc i kolejny dzień, taki jak zawsze, dobiega końca.
+279|Kiedy przed snem rozmawiamy we czwórkę, jestem naprawdę szczęśliwa.
+280|Późno w nocy Hare cicho wymknął się z pokoju.
+281|...Że z Hare dzieje się coś dziwnego, jakoś tam zauważyłam, wiesz?
+282|Gdy poszłam na dziedziniec, Hare patrzył w nocne niebo.
+283|Kiedy się odzywam, patrzy na mnie zaskoczony, a zaraz potem jego twarz łagodnieje.
+284|Widząc jego smutny uśmiech, podjęłam decyzję.
+285|— Użyję magii.
+286|Słysząc moje słowa, Hare chciał o coś dopytać, ale mu przerwałam i mówiłam dalej.
+287|„To magia, która pozwala tylko raz porozmawiać ze zmarłym człowiekiem albo zwierzęciem. W świecie poza szpitalem magowie są podobno prześladowani, więc dorośli mówili mi, że nie wolno mi tego nikomu zdradzić. Ale kiedy patrzyłam, jak cierpisz, nie mogłam już wytrzymać...
+288|Dawno temu użyłam tej magii i jeden jedyny raz porozmawiałam ze swoją zmarłą mamą”.
+289|Wypowiadam zaklęcie.
+290|...Dusza Pegaza się nie zjawia. Dlaczego?!
+291|Powtarzam je wiele razy, ale nic się nie dzieje.
+292|Hare spojrzał na mnie ze złością i odszedł z dziedzińca.
+293|Dlaczego tak na mnie patrzysz? Uwierz mi, Hare, ja naprawdę umiałam używać magii. To nie było kłamstwo.
+294|Chciałam szybko za nim pobiec, ale na korytarzu odezwali się do mnie Hoshino i Taiyo.
+295|Co oni robią w takim miejscu o tej porze?
+296|Jednak silniejszy od tego pytania był strach, że Hare mnie znienawidził, i postanowiłam opowiedzieć tej dwójce, co się stało na dziedzińcu.
+297|Rozdział 2: Taiyo
+298|Hare wybiegł z biblioteki. Bo Pegaz umarł... Facet nie chce pokazywać łez przy dziewczynach, jasna sprawa!
+299|Jak po chwili wróciliśmy do sali chorych, Hare uśmiechnął się, jakby nic się nie stało. „Przepraszam za tamto”.
+300|Po chwili przyszedł po nas ktoś z dorosłych w białym kitlu.
+301|„Już czas” – słyszymy beznamiętnym tonem i przechodzimy do sali nauki. Uczymy się w pokoju otoczonym szkłem, pod nadzorem dorosłych w białych kitlach. To codzienność, która trwa od bardzo dawna, i dla nas jest to „normalne”.
+302|Z nauką mi tak sobie idzie, a jak ciągle się na mnie gapią, to mnie to męczy.
+303|Tylko pani Malice nie patrzy na nas takimi oczami. Surowa jest, ale... to dobra nauczycielka.
+304|Najfajniej jest, jak przed snem gadamy sobie we czwórkę w łóżkach. I tak sobie powoli zasnąłem.
+305|„...Taiyo, Taiyo!!”
+306|Śnił mi się trochę niefajny sen. Słyszę głos Hoshino. Uchyliłem oczy, a ona szarpała mnie za ramię.
+307|Niebo za oknem było zupełnie czarne, więc uznałem, że to jeszcze środek nocy.
+308|„Czego... o tej porze?” – pytam, a Hoshino mówi mi, że Hare i Yuki zniknęli z sali.
+309|Przypominam sobie sen sprzed chwili. Śniło mi się, że zniknął „kamień filozoficzny”, skarb, który po cichu ukrywamy ja i Hoshino.
+310|„A może poszli zabrać ‚kamień filozoficzny’, który ukrywamy!?”
+311|Palnąłem tak, bo byłem zaspany. Jakby pomyśleć na spokojnie, to przecież Hare i Yuki w życiu by nic nie ukradli.
+312|Hoshino chyba też się przez to zaniepokoiła, bo w końcu idziemy na dziedziniec.
+313|Szliśmy ciemnawym korytarzem w stronę dziedzińca, kiedy ktoś nadbiegł.
+314|To Hare. Minął nas bez słowa i wrócił do sali chorych.
+315|Wyglądał na trochę wkurzonego, a to u niego rzadkość. Stoję skołowany i myślę, co się stało, a tu z dziedzińca wychodzi jeszcze Yuki.
+316|„Hare chyba mnie teraz nie znosi... Ja nie kłamię, chcę, żebyście mi uwierzyli.
+317|Pomóżcie mi to udowodnić”.
+318|Tak nam powiedziała Yuki, z wilgotnymi oczami, takim głosem, jakby zaraz miała się rozpłakać.
+319|Hare miałby doprowadzić dziewczynę do płaczu? Nie wyobrażam sobie.
+320|Przecież sam mi ciągle truje, że dla dziewczyn zawsze trzeba być miłym.
+321|Co się stało?
+322|Poczekaliśmy z Hoshino chwilę, aż Yuki się uspokoi, i postanowiliśmy jej wysłuchać.
+323|Bo nie chcę patrzeć, jak Hare i Yuki się kłócą.
+324|Rozdział 2: Hoshino
+325|Hare wybiegł z biblioteki. Dowiedział się, że jego przyjaciel Pegaz umarł.
+326|Gdy po chwili wróciliśmy do sali chorych, Hare uśmiechnął się, jakby nic się nie stało. „Przepraszam za tamto”.
+327|Po chwili przychodzi po nas ktoś z dorosłych w białym kitlu.
+328|„Już czas” – usłyszeliśmy beznamiętnym tonem i przeszliśmy do sali nauki. Uczymy się w pokoju otoczonym szkłem, pod nadzorem dorosłych w białych kitlach. To codzienność, która trwa od bardzo dawna, i dla nas jest to „normalne”.
+329|Te normalne dni mnie męczą, a jeśli mimo to było mi wesoło, to dlatego, że byli ze mną wszyscy.
+330|I dlatego, że wśród dorosłych była pani Malice, która złości się i śmieje razem z nami, jak równa z równymi.
+331|Uwielbiam też tworzyć różne rzeczy z Taiyo, a tak naprawdę mamy również sekret, o którym wiemy tylko my dwoje.
+332|Kiedy przed snem rozmawiamy we czwórkę w łóżkach, jestem szczęśliwa.
+333|Tego dnia z jakiegoś powodu czułam niepokój i obudziłam się późno w nocy.
+334|Spojrzałam na łóżka, a Hare i Yuki w nich nie było. Pomyślałam, żeby ich poszukać, ale trochę bałam się iść sama, więc obudziłam Taiyo.
+335|„Czego... o tej porze?” – Taiyo z początku był niezadowolony, ale gdy wyjaśniłam mu, o co chodzi, wstał.
+336|Taiyo mówi to w popłochu.
+337|Niemożliwe. Hare i Yuki nigdy nie ukradliby naszego skarbu.
+338|Ale gdy to usłyszałam, jednak nie dawało mi to spokoju i wyszłam z Taiyo z sali chorych, żeby sprawdzić kamień filozoficzny, który zakopaliśmy na dziedzińcu.
+339|...Bo to przecież sekret tylko mój i Taiyo.
+340|Szliśmy ciemnawym korytarzem w stronę dziedzińca, kiedy ktoś nadbiegł. To był Hare, który minął nas biegiem i wrócił do sali chorych.
+341|Hare wyglądał na rozgniewanego. Stałam zmieszana, zastanawiając się, co się stało, gdy z dziedzińca wyszła Yuki.
+342|„Hare chyba mnie teraz nie znosi... Ja nie kłamię, pomóżcie mi to udowodnić”.
+343|Yuki mówi to do nas głosem, jakby zaraz miała się rozpłakać.
+344|Poczekaliśmy z Taiyo chwilę, aż Yuki się uspokoi, i postanowiliśmy jej wysłuchać.

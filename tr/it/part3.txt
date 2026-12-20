@@ -1,0 +1,364 @@
+# Italian translation, part 3 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | text
+#
+#
+#
+#
+#
+#
+#
+625|Archivio 1
+626|La porta dell’archivio era aperta.
+627|Qualcuno ha messo a soqquadro l’archivio.
+628|A terra c’era un biglietto.
+629|“Mari Sumizora ha rubato dei documenti ed è fuggita.
+630|...Potrebbero esserci altri danni.”
+631|Sala del personale 1
+632|La porta della sala del personale era aperta.
+633|Dentro non c’era nessuno, quindi si entra di nascosto.
+634|C’è uno scaffale da ripostiglio.
+635|Sopra c’erano vari attrezzi: pale, martelli, piedi di porco e così via.
+636|...La pala sembra un po’ sporca.
+637|Anche in fondo alla sala del personale c’è una porta, ma era chiusa a chiave.
+638|Biblioteca
+639|C’era un’enciclopedia illustrata delle gemme, nuova.
+640|La si apre alla pagina della pietra filosofale.
+641|Una pietra splendente, chiamata pietra filosofale.
+642|La si può creare soltanto quando un artigiano di prim’ordine compie un miracolo.
+643|Che esaudisca qualsiasi desiderio non è altro che una favola, ma come gemma la pietra filosofale ha un grande valore e viene scambiata a caro prezzo.
+644|Vendendola si ottiene abbastanza denaro da vivere di rendita per tutta la vita.
+645|Archivio 2
+646|Qualcuno ha messo a soqquadro l’archivio.
+647|Sullo scaffale c’era una pianta dell’ospedale.
+648|A quanto pare l’ospedale ha un sotterraneo.
+649|Non è chiaro da dove vi si acceda.
+650|Sala del personale 2
+651|C’è un registro delle presenze.
+652|Il 6 luglio, del personale, sembra che fossero in servizio soltanto “Kazu Honda” e “Mari Sumizora”.
+653|Kazu Honda è probabilmente l’adulto in camice bianco che c’era ieri.
+654|In effetti, sulla targhetta che portava al petto c’era scritto “Kazu Honda”.
+655|Sala del personale 3
+656|Sulla scrivania c’era un foglio nuovo con la scritta “Rapporto d’indagine”.
+657|“Su Mari Sumizora: ultimamente dalla sala del personale spariscono spesso degli oggetti.
+658|Fatte svolgere indagini su Mari Sumizora da un investigatore, risulta che sia oberata da un grosso debito.”
+659|Sala del personale 4
+660|Ci sono molti monitor, e uno solo era acceso.
+661|Trasmette le immagini di una telecamera di sorveglianza.
+662|Si vede la camera, ed era possibile guardare anche la registrazione del 6 luglio.
+663|Il 6 luglio, dalle 12:00 alle 17:00, Hoshino sembra non essere mai uscita dalla camera.
+664|Mentre i 4 bambini parlavano in camera, la porta si aprì.
+665|Un adulto in camice bianco... è Kazu Honda.
+666|{“Mari Sumizora ha rubato documenti e altro materiale dell’ospedale ed è fuggita.”}
+667|{“Si comportava in modo molto sospetto e stavamo indagando, ma ha agito prima che potessimo metterla di fronte alle prove.”}
+668|{“Anche la pietra filosofale è senza dubbio opera di Mari Sumizora.”}
+669|Mette in fila le parole, piatto, senza emozione. I 4 bambini ascoltavano con la mente altrove.
+670|Detto questo, l’uomo in camice bianco lascia la camera.
+671|La signorina Malice ha rubato la pietra filosofale.
+672|Le prove emerse indagando nell’ospedale e il fatto che la signorina Malice, presente ogni giorno, fosse sparita all’improvviso erano più che sufficienti per credere a quelle parole.
+673|Il Pegaso di Hare era sparito, Yuki non riusciva più a usare la magia, la pietra filosofale di Taiyo e Hoshino era stata rubata... E ora era scomparsa perfino la signorina Malice.
+674|Quel giorno i 4 bambini si addormentarono senza dire una sola parola.
+675|Tac tac tac tac.
+676|Nella sala del personale, illuminato dalla luce dei monitor, l’uomo in camice bianco batte sulla tastiera.
+677|Sui tanti schermi, le telecamere di sorveglianza mostravano ogni angolo dell’ospedale.
+678|Soggetto n. 028 “Hare”
+679|L’illusione del Pegaso scompare.
+680|Predisposto vario materiale in biblioteca, si è riusciti a fargli credere che il Pegaso fosse morto al termine dei suoi giorni.
+681|6 luglio. Liberato dall’illusione senza incidenti.
+682|Soggetto n. 055 “Yuki”
+683|Nutre l’illusione di saper usare la magia. Esortata a non usarla mai più, senza successo.
+684|Si passa al piano B. Il piano procede senza problemi: si è riusciti a farle credere che a 10 anni i maghi non possano più usare la magia.
+685|Soggetto n. 099 “Hoshino”, soggetto n. 100 “Taiyo”
+686|Nutrono un’illusione condivisa. Danno vita a un oggetto immaginario, la pietra filosofale.
+687|Le illusioni condivise generano facilmente incongruenze nei racconti, e in passato ogni tentativo di liberarne i soggetti è fallito.
+688|Si è riusciti a far loro credere che la pietra filosofale sia stata rubata da Mari Sumizora.
+689|7 luglio. Liberati dall’illusione senza incidenti.
+690|Finito di scrivere, l’uomo in camice bianco fece un respiro profondo e si lasciò andare contro lo schienale.
+691|— Un istante dopo, risuonò un’esplosione.
+692|Al capitolo finale →
+693|Capitolo finale “I bambini e l’illusione”
+694|Capitolo finale “I bambini e l’illusione”
+695|All’improvviso, un’esplosione e una scossa vi fecero balzare in piedi.
+696|Che cosa è successo? I 4 bambini si precipitano in corridoio.
+697|Lampade e altro erano cadute e il corridoio era un disastro, ma l’edificio in sé sembra intatto.
+698|Si sente un leggero odore di bruciato.\nForse qualcosa sta andando a fuoco: l’origine dell’odore non è chiara, ma di questo passo probabilmente morirete tutti.
+699|Dove saranno gli adulti?\nAd ogni modo, dovete collaborare e fuggire da qui.
+700|In questi pochi giorni avete perso tante cose, ma voi siete... una famiglia.
+701|I 4 bambini decisero di esplorare l’ospedale e tentare la fuga.
+702|Nel capitolo finale potete entrare e uscire da ogni luogo.
+703|Esplorate spostandovi tutti insieme negli stessi luoghi e cercate un modo per fuggire.
+704|Potete cominciare da qualsiasi stanza.
+705|Qui sotto sono riportate anche le prove trovate finora (dal Capitolo 1 al Capitolo 3), cioè le informazioni esclusive e quelle emerse dalle indagini: potete usare anche queste.
+706|Il tempo limite è di 10 minuti. Entro quel tempo discutete tutti insieme e decidete come fuggire.
+707|Camera
+708|Cortile
+709|Sala studio
+710|Pianta dell’ospedale (con la stanza ???)
+711|[Capitolo 1: elenco delle prove]
+712|Un libro illustrato vecchio e logoro. Mi pare che l’abbiamo letto tutti e quattro da piccoli. È una storia sulla pietra filosofale, che si dice esaudisca qualsiasi desiderio.
+713|[Capitolo 2: elenco delle prove]
+714|・Biblioteca 1 “I maghi”
+715|“Ogni mago può usare un solo tipo di magia. È una capacità innata, che non si può acquisire con l’addestramento o simili: può anche accadere che un giorno, all’improvviso, il potere si risvegli.”
+716|・Biblioteca 2 “I maghi 2”
+717|“A 10 anni i maghi non riescono più a usare la magia.”
+718|・Camera 1 “Il diario di qualcuno”
+719|Un diario scritto su carta vecchia e logora. Era caduto sotto il letto.
+720|“All’improvviso non riesco più a usare la magia. Chissà perché?”
+721|Sul foglio c’era scritto “Miyabi”. È il nome di uno dei bambini dimessi molto tempo fa.
+722|・Camera 2 “Il diario di Yuki 1”
+723|“Ho usato la magia per la prima volta. Ho potuto parlare con la mia mamma, che non avevo mai incontrato. Con la stessa anima si può parlare una volta sola, quindi non la rivedrò più, ma anche solo per una volta sono stata felice.”
+724|・Camera 3 “Il diario di Yuki 2”
+725|“Un uomo in camice bianco mi ha detto che non devo più usare la magia, e di non dire mai e poi mai a nessuno che so usarla. Se si venisse a sapere, pare che sarebbe un disastro. A meno che non succeda qualcosa di davvero grave, non dirò che so usare la magia...”
+726|・Archivio 1 “Cartella clinica: Yuki”
+727|La porta dell’archivio era aperta e si poteva entrare. Un documento nuovo.
+728|“La paziente Yuki si è risvegliata come maga. Poiché i maghi sono perseguitati, bisogna che tenga nascosto di essere una maga.”
+729|・Archivio 2 “Cartella clinica: Hare”
+730|“Il paziente Hare sembra essere amato dagli animali. Gli si era affezionato un Pegaso, animale che difficilmente si affeziona alle persone.”
+731|・Archivio 3 “Cartella clinica: Hoshino e Taiyo”
+732|“I pazienti Hoshino e Taiyo sono abili con le mani e sanno creare qualsiasi cosa. Il loro futuro promette bene.”
+733|[Capitolo 3: elenco delle prove]
+734|・Sala del personale: la porta della sala del personale era aperta. Dentro non c’era nessuno, quindi si entra di nascosto.
+735|C’è uno scaffale da ripostiglio. Sopra c’erano vari attrezzi: pale, martelli, piedi di porco e così via.
+736|C’è un registro delle presenze. Il 6 luglio, del personale, sembra che fossero presenti soltanto “Kazu Honda” e “Mari Sumizora”.
+737|Kazu Honda è probabilmente l’adulto in camice bianco che c’era ieri.
+738|In effetti, sulla targhetta che portava al petto c’era scritto “Kazu Honda”.
+739|“Su Mari Sumizora: ultimamente dalla sala del personale spariscono spesso degli oggetti. Fatte svolgere indagini su Mari Sumizora da un investigatore, è risultato che era oberata da un grosso debito.”
+740|Ci sono molti monitor, e uno solo era acceso. Mostra le immagini di una telecamera di sorveglianza.
+741|Si vede la camera, ed era possibile guardare anche la registrazione del 6 luglio.
+742|Il 6 luglio, dalle 12:00 alle 17:00, Hoshino sembra non essere uscita dalla camera.
+743|・Archivio: la porta dell’archivio era aperta.
+744|L’archivio è stato messo a soqquadro. A terra c’era il biglietto di qualcuno.
+745|“Mari Sumizora ha rubato dei documenti ed è fuggita. Potrebbero esserci altri danni.”
+746|L’archivio è stato messo a soqquadro. Sullo scaffale c’era una pianta dell’ospedale. A quanto pare l’ospedale ha un sotterraneo. Non è chiaro da dove vi si acceda.
+747|・Biblioteca: enciclopedia illustrata delle gemme: un libro nuovo. La si apre alla pagina della pietra filosofale. Una pietra splendente, chiamata pietra filosofale. La si può creare soltanto quando un artigiano di prim’ordine compie un miracolo.
+748|Che esaudisca qualsiasi desiderio non è altro che una favola, ma come gemma la pietra filosofale ha un grande valore e viene scambiata a caro prezzo. Vendendola si ottiene abbastanza denaro da vivere di rendita per tutta la vita.
+749|...Trascorsi 10 minuti, decidete insieme come fuggire e andate avanti.
+750|Camera
+751|La camera dei 4 bambini.
+752|Lo scaffale è caduto e le lampade sono rotte.
+753|Per fortuna sembra che nessuno sia ferito.
+754|In camera c’è una finestra da cui si vede il cortile, ma non c’è nessuna finestra che sembri portare all’esterno.
+755|[Il cadavere di Kazu Honda]
+756|L’uomo in camice bianco è morto, schiacciato sotto uno scaffale. Dev’essere stato l’urto di poco fa.
+757|[Monitor]
+758|I tanti monitor sono caduti per l’urto e sono tutti rotti.
+759|[Documenti]
+760|Lo scaffale si era rotto e a terra c’erano dei fogli con la scritta “Dati dei soggetti”.
+761|Soggetto n. 010 “Yuu”. Nutriva l’illusione di una fenice; morte.
+762|Soggetto n. 011 “Miyabi”. Nutriva l’illusione della magia; morte.
+763|[Porta]
+764|In fondo alla sala del personale c’è una porta. Ma è chiusa a chiave e non si può aprire.
+765|Cortile
+766|È un pozzo aperto da cui si vede il cielo.
+767|Ma il tetto è troppo alto, quindi uscire da qui è impossibile.
+768|Sala studio
+769|La sala studio, che era circondata da vetri.
+770|L’urto di poco fa ha mandato in frantumi tutti i vetri.
+771|In fondo c’è una porta.
+772|...Era aperta.
+773|???
+774|Dalla pianta dell’ospedale che era in archivio, i 4 bambini capirono che c’era un sotterraneo e cercano un passaggio per scendere.
+775|La storia dell’architettura che era in biblioteca.\n“Ogni edificio è costruito sulla base di calcoli perfetti. È interessante chiedersi perché sia strutturato in un certo modo.
+776|In una stanza costruita in modo particolarmente robusto si nasconderà qualcosa.”
+777|I vetri della sala studio si erano rotti e ora si poteva entrare nella stanza in fondo.
+778|Entrati nella stanza in fondo, notano qualcosa di strano nel pavimento.
+779|Si ricordano che sullo scaffale della sala del personale c’erano vari attrezzi, pale, martelli, piedi di porco, e li portano lì.
+780|Fuori c’è uno strano trambusto. ...Hanno un brutto presentimento.
+781|Quando i 4 bambini, unendo le forze, sfondarono il pavimento, trovarono una scala a pioli che portava sottoterra.\nDavanti a quel buio che non si sapeva dove conducesse, loro, che non erano mai usciti dall’ospedale, esitavano.
+782|{“Scappate!”}
+783|— Si sentì la voce della signorina Malice.
+784|Naturalmente era solo un’impressione: si guardano intorno, ma la signorina Malice non c’è.\nEppure quella voce diede loro coraggio, e i 4 bambini decisero di scendere la scala.
+785|Scendono con cautela la lunghissima scala che porta nel buio.
+786|— Dalla superficie rimbomba un gran fragore. Da quel rumore intuirono che l’ospedale era crollato.
+787|Tac tac tac tac
+788|Nella sala del personale, illuminato dalla luce dei monitor, l’uomo in camice bianco batte sulla tastiera.\nSui tanti schermi, le telecamere di sorveglianza mostravano ogni angolo dell’ospedale.
+789|— Sto collaborando alle ricerche del diavolo.
+790|Presto il mio paese entrerà in guerra. Per questo servono armi superiori a quelle degli altri paesi.\nCreare esseri umani dalla mente superiore per sviluppare armi superiori: era questo l’incarico che mi era stato affidato.
+791|...Stimolare uno sviluppo anomalo del cervello, soprattutto del lobo frontale, e creare artificialmente dei “geni”.
+792|Operare bambini ignari di tutto e crescerli in questo ospedale fino a farne dei geni.
+793|Tutto per il mio paese. Il mio cuore è morto da un pezzo.
+794|Le operazioni sembravano riuscite, ma un giorno emerse un effetto collaterale degli interventi al cervello.
+795|{“Dottore, nel cortile c’è una fata!!!”}
+796|Il soggetto n. 001 “Akane”, quando stava per compiere 7 anni, cominciò all’improvviso a dire queste cose.\nAndai nel cortile e, come previsto, non c’era nulla del genere. È ovvio: le fate esistono solo nelle favole.\nQuando glielo spiegai, Akane si strinse la testa tra le mani... e morì.
+797|Soggetto n. 002 “Masami”, soggetto n. 003 “Tamai”, soggetto n. 004 “Airi”.\nTutti videro qualcosa che non esiste e, nel momento stesso in cui capirono che non esisteva, morirono stringendosi la testa.
+798|Decisi di chiamare questo fenomeno [sindrome dell’illusione].
+799|Un giorno, all’improvviso, i bambini operati al cervello cominciano a nutrire un’illusione. Si convincono che esista qualcosa che non c’è.\nE quando capiscono che quell’illusione non esiste, muoiono.
+800|Per liberare i bambini dalle illusioni elaborai un piano.\nFar loro credere che l’illusione che vedevano esistesse davvero e che fosse scomparsa per un altro motivo.\nHo fallito innumerevoli volte, e tanti, tanti bambini sono morti.
+801|...Non posso più tornare indietro: ho il mio orgoglio di ricercatore.
+802|I bambini sopravvissuti sono soltanto 4.\nHo venduto l’anima al diavolo: se non ottengo un successo con almeno uno di loro, sono davvero soltanto un assassino.
+803|Soggetto n. 028 “Hare”\nL’illusione del Pegaso scompare.\nPredisposto vario materiale in biblioteca, si è riusciti a fargli credere che il Pegaso fosse morto al termine dei suoi giorni.\n6 luglio. Liberato dall’illusione senza incidenti.
+804|Soggetto n. 055 “Yuki”\nNutre l’illusione di saper usare la magia. Esortata a non usarla mai più, senza successo.\nSi passa al piano B. Il piano procede senza problemi: si è riusciti a farle credere che a 10 anni i maghi non possano più usare la magia.\n6 luglio. Liberata dall’illusione senza incidenti.
+805|Soggetto n. 099 “Hoshino”, soggetto n. 100 “Taiyo”\nNutrono un’illusione condivisa. Danno vita a un oggetto immaginario, la pietra filosofale.\nLe illusioni condivise generano facilmente incongruenze nei racconti, e in passato ogni tentativo di liberarne i soggetti è fallito.\nSi è riusciti a far loro credere che la pietra filosofale sia stata rubata da Mari Sumizora.\n7 luglio. Liberati dall’illusione senza incidenti.
+806|— Le illusioni che i bambini vedono scompaiono un giorno all’improvviso, senza alcun preavviso.
+807|Per farvi fronte ho installato telecamere di sorveglianza in tutto l’ospedale e li ho tenuti costantemente d’occhio.
+808|Un giorno Hare cominciò a nutrire l’illusione del Pegaso, poi all’improvviso non lo vide più.\nAvevo già fatto realizzare volumi su cose inesistenti, come l’enciclopedia degli animali fantastici.
+809|Quando accadde, bastò metterli in biblioteca: i bambini dedussero da soli che il Pegaso era morto al termine dei suoi giorni.
+810|Yuki sognava la magia.
+811|Pensavo che bastasse proibirle di usarla, ma fu lei stessa a tentare di farlo.\nPer non farle capire che la magia era un’illusione, l’ho portata a dedurre, e a credere, che a 10 anni non si possa più usare la magia.
+812|E poi la cosa più difficile: l’illusione condivisa. Taiyo espresse a parole l’illusione che {“la pietra brilla”}, e anche Hoshino cominciò a vedere la stessa cosa. In un’illusione condivisa ciascuno costruisce ciò che vede a partire da un’immagine vaga, perciò nascono facilmente incongruenze nei racconti, e sono molti i casi in cui ci si accorge dell’illusione.
+813|Taiyo e Hoshino tenevano la pietra filosofale in una scatola nascosta nel cortile, perciò a quanto pare non notarono nulla di strano.
+814|Li ho portati a dedurre che Mari Sumizora avesse rubato la pietra filosofale e li ho liberati dall’illusione condivisa senza incidenti.
+815|E poi...
+816|Con la scomparsa di Mari Sumizora, si è risolto anche il problema più grande.
+817|È svanita l’illusione condivisa che nutrivano tutti e 4: [Mari Sumizora].
+818|Che aspetto aveva Mari Sumizora agli occhi dei bambini?
+819|Lei esiste solo nell’illusione dei bambini, e io non so nemmeno con quali caratteri si scriva il suo nome.
+820|Ma solo quando parlavano di lei i bambini sembravano davvero felici.
+821|...Con questo, 4 geni sono completi.
+822|Che ne sarà di questo paese, di questo mondo? Quello che ho fatto è stato giusto?
+823|Mi auguro che nel futuro dei bambini ci sia speranza.
+824|Epilogo “Malice dell’illusione”
+825|???
+826|Una stanza misteriosa tra la sala del personale e la sala studio.
+827|Nemmeno le lampade sono rotte: si può supporre che sia stata costruita in modo particolarmente robusto.
+828|Ci sono scrivanie e scaffali, ma niente che sembri particolarmente utile.
+829|Il pavimento di ???
+830|Epilogo “Malice dell’illusione”
+831|Piano e con cautela, i 4 bambini scendono sottoterra.
+832|Anche la scala, che sembrava non finire mai, giunse finalmente al termine.
+833|Sottoterra sembra esserci elettricità: qua e là ci sono delle luci accese.
+834|{Hare: “E adesso che cosa facciamo? È anche la prima volta che esco dall’ospedale...”}\nHare sussurrò, inquieto, e la sua voce riecheggiò nel passaggio sotterraneo.
+835|{Yuki: “Tranquillo, se sono con te... se siamo noi, in qualche modo ce la faremo.”}\nYuki avanza timorosa nel passaggio sotterraneo.
+836|{Hoshino: “Dove siamo? L’ospedale, la signorina Malice... staranno bene?”}\ndisse Hoshino guardando Taiyo.
+837|{Taiyo: “Lascia perdere quella là! Ci ha rubato il tesoro!!”}\nTaiyo alzò la voce, come se se ne fosse appena ricordato.
+838|— Dal fondo del passaggio sotterraneo si sentono dei passi.
+839|E non di una o due persone: saranno almeno una decina.
+840|L’istinto avverte: scappate. Si guardano intorno in cerca di un rifugio, ma non c’è altra via che la scala da cui sono arrivati.
+841|C’è una cassa abbandonata in cui potrebbe entrare un bambino piccolo.\nSenza nemmeno consultarsi, Hare e Yuki pensarono che, essendo i più grandi, fosse la cosa naturale da fare.
+842|Spingono Hoshino e Taiyo nella cassa, dicono soltanto {“Non fiatate, per nessun motivo”} e chiudono il coperchio.
+843|Pochi secondi dopo, davanti a Hare e Yuki comparvero delle persone vestite da soldati.
+844|Taiyo e Hoshino, senza poter fare nulla, tremavano nel buio.
+845|2035: un centro di ricerca di un certo paese viene bombardato.
+846|Viene scoperta una vasta struttura sotterranea, e i due soggetti che vi si trovavano (Hare e Yuki) vengono portati via dal paese nemico.
+847|2036: nella vasta struttura sotterranea, Taiyo e Hoshino scoprono un centro di ricerca.
+848|2038: assumono il controllo del centro di ricerca sotterraneo e continuano ad ampliare il sottosuolo.
+849|2039: scoppia la terza guerra mondiale.
+850|2042: la popolazione mondiale si dimezza.
+851|2044: Taiyo e Hoshino portano a compimento una nazione sotterranea.
+852|2045: una fabbrica per lo sviluppo di armi biologiche viene bombardata e si diffonde un virus.
+853|2046: la popolazione mondiale si riduce a un decimo.
+854|2047: il virus non accenna a indebolirsi e si propaga in tutto il mondo.
+855|2048: ciò che resta dell’umanità si trasferisce sottoterra.
+856|2050: tutti gli accessi alla superficie tranne uno vengono chiusi e il rifugio sotterraneo viene ampliato.
+857|2070: viene completata “Hyperion”, la torre che conduce in superficie.
+858|3000: trascorre un’epoca di pace.
+859|3048:
+860|Continua in “Malice del cielo stellato”.
+861|Immagine principale del sottosuolo con logo
+862|{“E adesso che cosa facciamo? È anche la prima volta che esco dall’ospedale...”}\nHare sussurrò, inquieto, e la sua voce riecheggiò nel passaggio sotterraneo.
+863|{“Tranquillo, se sono con te... se siamo noi, in qualche modo ce la faremo.”}\nYuki avanza timorosa nel passaggio sotterraneo.
+864|{“Dove siamo? L’ospedale, la signorina Malice... staranno bene?”}\ndisse Hoshino guardando Taiyo.
+865|{“Lascia perdere quella là! Ci ha rubato il tesoro!!”}\nTaiyo alzò la voce, come se se ne fosse appena ricordato.
+866|Non parlano la stessa lingua, ma non sembrano avere intenzione di fare del male.\nI soldati immobilizzarono i due e lasciarono il passaggio sotterraneo.
+867|2035: un centro di ricerca di un certo paese viene bombardato. Viene scoperta una vasta struttura sotterranea e vengono presi in custodia i due soggetti che vi si trovavano.
+868|2036: i due soggetti (Hare e Yuki) entrano in un gruppo di ricerca e sviluppo di armi biologiche.
+869|2044: Hare e Yuki completano un virus.
+870|2045: una fabbrica per lo sviluppo di armi biologiche viene bombardata e il virus si diffonde.
+871|2048: l’economia di tutto il mondo si ferma completamente.
+872|2049: in varie zone del Giappone compaiono persone con anticorpi contro il virus.
+873|2050: la popolazione del Giappone si riduce a circa 100.000 persone.
+874|2100: il virus, diffusosi in tutto il Giappone, viene chiamato “Malice” e fa risplendere l’aria di viola.
+875|2101: gli esseri umani rimasti fondano insediamenti in varie zone del Giappone e progrediscono poco a poco.
+876|2500: la popolazione del Giappone raggiunge 1.000.000 di persone; mettendo a frutto la scienza dell’antica civiltà, la civiltà viene a poco a poco recuperata.
+877|2800: a “Fukuoka”, “Osaka”, “Hokkaido”, “Nagoya” e “Tokyo” vengono fondati altrettanti Stati sovrani.
+878|2850: la popolazione della [Nazione di Tokyo], fondata nell’antica “Tokyo”, raggiunge le 200.000 persone.
+879|3000: nella [Nazione di Tokyo] si svolgono ricerche di ogni genere per debellare “Malice” e recuperare la durata naturale della vita.
+880|Ne nasce una nazione razionale, specializzata nella potenza scientifica.
+881|3048
+882|Continua in “Malice della desolazione”.
+883|Immagine principale della superficie con logo
+884|[Domande e risposte]
+885|Chiamarla spiegazione... è troppo, ma ecco qualche semplice chiarimento su Malice dell’illusione.
+886|Sono contenuti aggiuntivi, scritti senza badare all’atmosfera della storia: se vi interessa, date un’occhiata!
+887|Domande e risposte
+888|Sceneggiatura: Ibara Yugi
+889|Illustrazioni: Erisaki
+890|Collaborazione: Orange
+891|Ringraziamenti speciali: tutti i partecipanti alle partite di prova (senza titoli, in ordine sparso)
+892|Tamai, Zakuro, Miyabi (responsabile di negozio), Nyanko
+893|Asuka, ATS, Tsumiki, Yuki
+894|SHO, Karakuro, Sogabe, Demi
+895|Shiro, Ugetsu, Shion, Hiroha Kanzashi
+896|Per finire.
+897|Grazie di cuore per aver giocato al murder mystery “Malice dell’illusione”.
+898|Sullo stesso sito trovate altri murder mystery gratuiti: se vi va, provateli!
+899|Inoltre, poiché a un murder mystery si può giocare una volta sola, è vietato pubblicare spoiler sui social e altrove.
+900|Leggete qui sotto [Dopo il murder mystery].
+901|Da qui in poi, pubblicità!
+902|Se avete tempo, ci farebbe piacere che deste un’occhiata.
+903|Il mondo 1000 anni dopo Malice dell’illusione.
+904|“Malice del cielo stellato” e “Malice della desolazione”, le storie del sottosuolo e della superficie, sono in scena!
+905|Si possono giocare nei locali specializzati in murder mystery di tutto il Giappone: se vi interessa, provateli!
+906|Malice del cielo stellato è in vendita anche in edizione in scatola: se vorrete sostenere anche quella, ne saremo felici!
+907|Pubblichiamo le ultime notizie anche su Twitter e altrove: se vi va, seguiteci.
+908|Se arrivano commenti o un retweet, l’autore fa i salti di gioia!
+909|Ibara Yugi
+910|[Dopo il murder mystery]
+911|Il pavimento di ???
+912|Esaminando il pavimento, ci si accorge che sotto c’è una cavità.
+913|Con degli attrezzi sembra possibile sfondarlo.
+914|— Un giorno, dal cielo cadde la conoscenza.
+915|Giocatori: 7 giocatori + 1 game master, 8 persone in totale
+916|Durata: da 4 a 5 ore
+917|Difficoltà: per principianti
+918|In scena nei locali specializzati in murder mystery di tutto il Giappone.
+919|Per l’edizione in scatola, consultate BOOTH.
+920|Acquista qui
+921|Immagine 24
+922|— Il cielo non si vede.
+923|Durata: 4 ore
+924|Difficoltà: da intermedia ad avanzata
+925|Per le licenze di rappresentazione e simili, contattateci tramite la pagina dei contatti.
+926|“Domande e risposte su Malice dell’illusione”
+927|“Domande e risposte su Malice dell’illusione”
+928|L’angolo delle domande e risposte, che in realtà non volevo scrivere.
+929|È un extra.
+930|D. Come si fa ad accorgersi che Mari Sumizora è un’illusione?
+931|R. Chi se ne accorge muore, quindi non ci si può accorgere. Mari Sumizora è la prima illusione nutrita da Hare, e anche il nome è una sua invenzione. Sentite le sue parole, tutti si sono convinti che esistesse.
+932|Perciò il nome è stato condiviso solo a voce, e ognuno immagina in modo diverso i kanji (i caratteri scritti) di “Mari Sumizora”. (Vedi le schede del Capitolo 1.)
+933|Se un giocatore geniale se ne accorgesse... morirebbe!
+934|D. Qual è il percorso di deduzione del Capitolo 3?
+935|R. Nella prima parte del Capitolo 3 si cerca chi potrebbe aver rubato la pietra filosofale dal cortile.
+936|Per rubare la pietra filosofale bisogna prendere la pala in camera e andare nel cortile.
+937|Cioè: restare da soli in camera → restare da soli nel cortile.
+938|Può essere stato soltanto chi era in grado di farlo.
+939|Esaminando a fondo i movimenti di tutti il 6 luglio, l’unica che può aver rubato la pietra filosofale è Hoshino.
+940|Hoshino è stata messa alle strette? Scusa, eh?
+941|D. Che cosa stava succedendo nella seconda parte del Capitolo 3?
+942|R. Nella prima parte del Capitolo 3, Kazu Honda, guardando le telecamere di sorveglianza nella sala del personale, si accorge che l’illusione della pietra filosofale è svanita e che i bambini cercano il colpevole. Poiché Taiyo pensa che qualcuno l’abbia rubata, se la pietra filosofale non si trova nell’ospedale, si accorgeranno dell’illusione.
+943|Così Kazu Honda ha ideato un piano: addossare il furto a Mari Sumizora e far credere che l’avesse portata via lei. Ha preparato in fretta il rapporto d’indagine e il resto, ha aperto la sala del personale, ha messo a soqquadro l’archivio e si è nascosto.
+944|D. Le cose descritte come “nuove” lo sono perché le ha preparate Kazu Honda?
+945|R. Esatto. Tutti i materiali preparati da Kazu Honda sono descritti come “nuovi”.
+946|D. Come si fa ad accorgersi che sotto il pavimento c’è una scala?
+947|R. Scorrete verso il basso la pagina [???]!
+948|D. I Pegasi esistono?
+949|R. No.
+950|D. La magia esiste?
+951|R. No.
+952|D. La pietra filosofale esiste?
+953|R. No.
+954|Dopo il murder mystery
+955|□ Dopo il murder mystery
+956|Complimenti a tutti! Grazie per il bel tempo passato insieme!
+957|Come sapete, a un murder mystery si può giocare una sola volta nella vita.
+958|Perciò, pubblicare spoiler sui social e altrove toglie il divertimento agli altri giocatori.
+959|× Guida agli spoiler: che cosa non si può scrivere.
+960|In linea di massima, non si può scrivere nulla sul contenuto del gioco.
+961|“Il colpevole ero io” va da sé, ma è uno spoiler anche “Non sono riuscito ad arrivare al colpevole”.
+962|Per come funzionano i social, i post dei partecipanti compaiono in tempo reale.
+963|Un post del genere fa capire che il personaggio di chi l’ha scritto non è il colpevole: fate molta attenzione anche a questo.
+964|Anche solo dire che “c’era un colpevole” può essere uno spoiler: per stare tranquilli, evitate di scrivere qualsiasi cosa sul colpevole!
+965|〇 Guida agli spoiler: che cosa si può scrivere.
+966|“L’ambientazione era splendida!” “I murder mystery sono il massimo!” “Ve lo consiglio!”
+967|“I murder mystery sono il massimo♪” “Adoro Ibara Yugi!”
+968|Tutta questa attenzione agli spoiler può sembrare rigida, ma di cose così potete scriverne quante ne volete!
+969|Per la natura stessa dei murder mystery, non possiamo rivelare assolutamente nulla sul contenuto della storia.
+970|Perciò la pubblicità migliore è il passaparola di chi ha giocato.
+971|Se vi siete divertiti, sarebbe per me un grande incoraggiamento se scriveste un post su Twitter o altrove con l’hashtag #イバラユーギ o con il nome dello scenario giocato come hashtag.
+972|Grazie per aver giocato a un murder mystery.
+973|Se ho potuto contribuire anche solo un po’ alla storia che avete creato, se ho potuto essere uno dei vostri compagni, come autore dello scenario ne sono felice.
+974|Ci rivediamo in un’altra storia.
+975|[Ibara Yugi]
+976|[Capitolo 1: elenco delle prove]
+977|[Capitolo 2: elenco delle prove]
+978|[Capitolo 3: elenco delle prove]

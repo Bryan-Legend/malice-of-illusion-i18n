@@ -1,0 +1,290 @@
+# Turkish translation, part 2 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | text
+#
+#
+#
+#
+#
+#
+#
+345|—6 Temmuz 2035. Gecenin geç saatleri.
+346|Sessizliğe gömülmüş uzun koridorda Hoshino ile Taiyo, Yuki’nin anlattıklarını dinliyordu.
+347|{“Pegasus gidince üzgün görünüyordu. Ona destek olmak istedim ve Pegasus’u son bir kez görmesini sağlayacak büyüyü yaptım.”}
+348|{“Ama nedense artık büyü yapamıyorum. Hare herhâlde beni yalancı sandı. Gerçekten büyü yapabildiğimi kanıtlamak istiyorum.”}
+349|{“Bir de neden büyü yapamaz olduğumu öğrenmek istiyorum.”}
+350|Yuki’nin duygularını dinleyen 3 çocuk koğuşa döndü.
+351|Durumu Hare’ye anlattıklarında elbette yarı inanır yarı inanmaz bir hâldeydi; ama Yuki’nin sözlerine inanma isteği ağır bastı ve hep birlikte büyüyü araştırmaya karar verdiler.
+352|2. Bölüm’de hastanenin tamamını araştırabilirsiniz.
+353|Her oyuncu aşağıdaki araştırılabilecek yerler listesinden 2 yeri araştırabilir.
+354|Başkasının seçtiği bir yeri seçemezsiniz.
+355|Kimin nereyi araştıracağına hep birlikte konuşarak karar verin.
+356|2. Bölüm’de de yalnızca toplu görüşme (herkesin birlikte konuşması) yapılabilir.
+357|Herkesin hedefi:
+358|[Yuki’nin eskiden büyü yapabildiğini kanıtlamak]
+359|[Neden büyü yapamaz olduğunu araştırmak]
+360|Hedefler bunlardır.
+361|Haydi, 10 dakikalık 2. Bölüm başlıyor.
+362|[Araştırılabilecek Yerler]
+363|Koğuş 1
+364|Arşiv 1
+365|Kütüphane 1
+366|Koğuş 2
+367|Koğuş 3
+368|Arşiv 2
+369|Arşiv 3
+370|Kütüphane 2
+371|Hastane Planı
+372|...10 dakika dolunca devam edin.
+373|Koğuş 1 “Birinin Günlüğü”
+374|Koğuş 1 “Birinin Günlüğü”
+375|Eski ve yıpranmış bir kâğıda yazılmış günlük.
+376|Yatağın altına düşmüştü.
+377|“Birdenbire büyü yapamaz oldum.
+378|Neden acaba?”
+379|Kâğıtta “Miyabi” yazıyordu.
+380|...Çok önce taburcu olan bir çocuğun adı.
+381|Arşiv 1 “Hasta Dosyası”
+382|Arşiv 1 “Hasta Dosyası”
+383|Arşivin kilidi açıktı, içeri girebildiniz.
+384|Üzerinde “Hasta Dosyası: Yuki Hakkında” yazan yeni bir belge.
+385|“Hasta Yuki bir büyücü olarak uyandı.
+386|Büyücüler zulüm gördüğünden, büyücü olduğunu saklamasını sağlamalıyız.”
+387|Kütüphane 1 “Büyü Hakkında”
+388|Kütüphane 1 “Büyü Hakkında”
+389|Yeni bir kitap. Büyücüleri anlatıyor.
+390|“Her büyücü yalnızca tek bir tür büyü yapabilir.
+391|Bu doğuştan gelen bir yetenektir; eğitimle veya benzeri yollarla kazanılamaz. Bu güç bir gün ansızın uyanır.”
+392|Koğuş 2 “Yuki’nin Günlüğü”
+393|Koğuş 2 “Yuki’nin Günlüğü”
+394|Eski ve yıpranmış bir günlük. Yuki’nin el yazısıyla yazılmış.
+395|“İlk kez büyü yaptım.
+396|Hiç tanışmadığım annemle konuşabildim.
+397|Aynı ruhla yalnızca bir kez konuşulabildiği için onu bir daha göremeyeceğim, ama bir kez bile olsa çok mutlu oldum.”
+398|Koğuş 3 “Yuki’nin Günlüğü”
+399|Koğuş 3 “Yuki’nin Günlüğü”
+400|“Beyaz önlüklü bir adam artık büyü yapmamamı, yapabildiğimi de kesinlikle kimseye söylemememi istedi.
+401|Dışarıda büyücüler zulüm görüyormuş, öğrenilirse çok kötü şeyler olurmuş.
+402|Çok önemli bir şey olmadıkça büyü yapabildiğimi kendime saklayacağım...”
+403|Arşiv 2 “Hasta Dosyası”
+404|Arşiv 2 “Hasta Dosyası”
+405|Üzerinde “Hasta Dosyası: Hare Hakkında” yazan yeni bir belge.
+406|“Hasta Hare’yi hayvanlar seviyor gibi görünüyor.
+407|İnsanlara kolay kolay alışmayan Pegasus ona alışmıştı.”
+408|Arşiv 3 “Hasta Dosyası”
+409|Arşiv 3 “Hasta Dosyası”
+410|Üzerinde “Hasta Dosyası: Hoshino ve Taiyo Hakkında” yazan yeni bir belge.
+411|“Hasta Hoshino ve Taiyo’nun elleri çok becerikli, her şeyi yapabiliyorlar.
+412|Geleceklerini merakla bekliyoruz.”
+413|Kütüphane 2 “Büyü Hakkında”
+414|Kütüphane 2 “Büyü Hakkında”
+415|“Yalnızca küçük kızlar büyü yapabilir.
+416|10 yaşına girince artık büyü yapamaz olurlar.”
+417|{“Hey! Ne yapıyorsunuz siz?! Bu saatte dışarıda dolaşılmaz!”}
+418|{Hare: “Mari... Öğretmenim! Özür dilerim, mutlaka araştırmam gereken bir şey vardı. En büyükleri ben olduğum hâlde izinsiz dolaştık... Onların suçu yok!”}
+419|{Yuki: “Mari... Öğretmenim. Bunu ben istedim. Yalan söylemediğimi kanıtlamak için çırpınıyordum.”}
+420|{Hoshino: “Mari... Öğretmenim. Azarınızı sonra dinleriz. Yuki’nin yalan söylemediğini bizimle birlikte kanıtlamanızı istiyoruz.”}
+421|{Taiyo: “Malice... yok yani, Mari Öğretmenim!! Hare’yle Yuki’nin arası bozulsa siz de istemezsiniz, değil mi!? Ne olur yardım edin!!”}
+422|4 çocuğun bu hâlini gören Malice Öğretmen, pes etmiş gibi güldü.
+423|{“Kimmiş o Malice?! Sonra bana 2 sayfa özür yazısı yazacaksınız, tamam mı? ...Neyse, önce Yuki’nin anlatacaklarını dinleyelim.”}
+424|Yuki’nin büyü yapabildiğini söyleyip yapamaması. Arşivdeki, Yuki’yle ilgili hasta dosyası. Kütüphanedeki, büyücüleri anlatan kitap.
+425|4 çocuğun hastanede topladığı bilgilerden cevap çoktan belliydi.
+426|Yuki gerçekten bir büyücüydü ve 10 yaşına girince büyü yapamaz olmuştu.
+427|Malice Öğretmen takılarak {“Yanlış anlaşılma ortadan kalktı mı? Yuki, Hare’ye hiç yalan söyler mi?”} dedi.
+428|Yuki yanakları kızararak koğuşa döner. Bu kez 4 çocuk gerçekten uykuya daldı.
+429|3. Bölüm “Hoshino, Taiyo ve Felsefe Taşı”
+430|3. Bölüm “Hoshino, Taiyo ve Felsefe Taşı”
+431|—7 Temmuz 2035. Sabahın erken saatleri.
+432|{“Felsefe Taşı çalınmış!!”} diye bağırıyor Taiyo koğuşta.
+433|İki gün önce, 5 Temmuz gecesi Felsefe Taşı yerindeymiş; Taiyo ile Hoshino bunu birlikte kontrol etti.
+434|Yani çalındıysa bu ancak 6 Temmuz günü içinde olmuş olabilir.
+435|Kim, ne için?
+436|4 çocuk suçluyu aramaya koyuldu.
+437|3. Bölüm’de ek karakter kâğıtları dağıtılır.
+438|3. Bölüm: Hare
+439|Taiyo koğuşta “Felsefe Taşı çalınmış!!” diye bağırıyor. Taiyo’nun getirdiği kutunun içi boştu.
+440|Kutunun üstü toprak içinde. Bir yere mi gömülüydü?
+441|Düşününce, üç gün önce Taiyo avluda bir şey kazıyordu gibi geliyor bana.
+442|Felsefe Taşı’nın ne olduğunu pek bilmiyorum ama Taiyo öfkeden köpürüyor, Hoshino da çok sarsılmış görünüyordu.
+443|Taiyo’nun dediği gibi onu biri çaldıysa mutlaka bir nedeni vardır.
+444|Onca zaman bir aile gibi birlikte yaşadık, böyle bir şey yüzünden bitsin istemiyorum.
+445|Bunun için Taiyo’yu doğru düzgün dinleyip taşı çalan suçluyu bulmalıyım.
+446|Dün yanlış anlayıp Yuki’ye kızmıştım; onu da hep birlikte çözebilmiştik.
+447|Çalanı bulup düzgünce özür dilemesini sağlayalım... Eminim her şey yoluna girecek.
+448|Felsefe Taşı’nı çalan suçluyu bul.
+449|[Dün (6 Temmuz) olanlar]
+450|◆ Saat 6 civarından itibaren
+451|Benim için dördümüz Pegasus’u araştırdık. Pegasus... artık yok.
+452|◆ Saat 8
+453|Beyaz önlüklü adam bizi çağırıyor, çalışma odasında ders çalışıyoruz. Bugün bizi gözetleyen yalnızca o adamdı.
+454|◆ Saat 12
+455|Dersi bitirip dördümüz koğuşa dönüyor, öğle yemeği yiyoruz.
+456|◆ Saat 13’ten itibaren
+457|Biraz sakinleşmek istediğim için koğuştan çıkıp avluya gidiyorum.
+458|Pegasus’un artık olmadığını hatırlayıp ağlayacak gibi oldum, ama gökyüzüne bakıp gözyaşlarımı tuttum.
+459|◆ Saat 15’ten itibaren
+460|Gözlerimi kapatınca Pegasus’la anılarım durmadan gözümün önünden geçiyor. Olmuyor, burada kalırsam hemen ağlayacağım.
+461|Çalışma odasına gidip biraz ders çalışayım diye avludan ayrıldım.
+462|Koğuşta Hoshino tek başınaydı. Bir şey arıyor gibiydi.
+463|Çalışma odasına girip ders çalışıyorum. Zaten benden küçük olan Yuki’ye değerlendirme puanında yeniliyorum, çok çalışmam lazım.
+464|◆ Saat 16’dan itibaren
+465|Tek başıma çalışmayı bitirip koğuşa döndüğümde Hoshino, Taiyo ve Yuki oradaydı.
+466|◆ Saat 17’den itibaren
+467|Beyaz önlüklü yetişkin bizi çağırıyor, hep birlikte çalışma odasına gidip beyaz önlüklü adamın gözetiminde ders çalışıyoruz.
+468|◆ Saat 21’den itibaren
+469|Hep birlikte koğuşa dönüp akşam yemeği yedik.
+470|◆ Saat 24 (gece yarısı)
+471|Uyuyamadım ve gizlice koğuştan çıktım.
+472|Bunu anladım, herkesi daha fazla endişelendiremem. Ama son bir kez gece göğüne bakıp veda etmek istedim. Avluya gidip dalgın dalgın gökyüzüne bakarken Yuki geldi.
+473|Pegasus’la konuşturan bir büyü yapabildiğini söyleyerek bana yalan attığını sandım ve Yuki’ye kızdım.
+474|Herkes bana Yuki’nin yalan söylemediğini kanıtladı.
+475|◆ Saat 25 civarı (gece 1)
+476|Hep birlikte koğuşa dönüp uyuduk.
+477|3. Bölüm: Yuki
+478|Taiyo koğuşta “Felsefe Taşı çalınmış!!” diye bağırıyor.
+479|Taiyo’nun getirdiği kutunun içi boştu.
+480|Düşününce, bir hafta önce Hoshino avluda bir şey kazıyordu gibi geliyor bana.
+481|Taiyo’yu hiç bu kadar kızgın görmemiştim, Hoshino’da da bir tuhaflık var.
+482|Onu gerçekten biri çaldıysa bir nedeni olmalı.
+483|Dün gece Hare yalan söylediğimden şüphelenince herkes el birliğiyle bana yardım etti.
+484|Felsefe Taşı’nı çalan suçlu böyle bulunmadan kalırsa birbirimizden hep şüphe edip duracağız.
+485|...Bunu istemiyorum.
+486|Suçluyu bulup dürüstçe anlatmasını sağlayalım.
+487|Eminim biz her şeye baştan başlayabiliriz. Sonuçta hep birlikte yaşadık, aile gibiyiz.
+488|Hare için dördümüz Pegasus’u araştırdık. Pegasus’un ömrü dolmuş ve ölmüş. Hare üzülünce ben de üzülüyorum.
+489|Hare koğuştan çıktı. Ben de koğuştan çıkıp kütüphaneye gidiyorum.
+490|Yolda, koridordan Hare’nin avluda olduğunu gördüm. ...Şimdilik onu rahat bırakayım.
+491|Kütüphaneye girip ders kitabı okuyorum.
+492|Dikkatimi vermiş okurken Taiyo kütüphaneye girdi.
+493|Yapılarla ilgili bir kitap okuyor galiba. Anlaşıldı, erkek çocuklar böyle şeyleri sever herhâlde.
+494|Ben de kendi kitabıma dönüyorum.
+495|Kitabı bitirip Taiyo’yla koğuşa dönüyorum.
+496|Koğuşta Hoshino tek başınaydı. Bir süre sonra Hare çalışma odasından döndü.
+497|Koğuştan çıkan Hare’nin peşinden avluya gidiyorum.
+498|Büyü yapamaz oldum ve Hare az kalsın beni yalancı sanıyordu, ama herkesin sayesinde yanlış anlaşılma ortadan kalktı.
+499|...Gerçekten çok sevindim.
+500|3. Bölüm: Taiyo
+501|Sabah her zamankinden erken uyandım.
+502|Dün gördüğüm o saçma rüya aklıma geldi, tek başıma koğuştan çıkıp avluya gittim.
+503|Felsefe Taşı’nı bir kutuya koyup avludaki büyük ağacın altına gömmüştük.
+504|Felsefe Taşı dediğin, her dileği gerçekleştirdiği söylenen efsanevi bir taş. Ama bizimki tabii ki sahte.
+505|Hoshino’yla Felsefe Taşı yapmak istiyoruz diye konuşup avludaki bir taşı parlattık, ona benzer bir şey yaptık.
+506|Daha doğrusu, tesadüfen oldu.
+507|Tabii her dileği falan gerçekleştirmiyor. ...Yalnızca karanlıkta çok güzel parlıyor. Böyle bir şey yapabildiğimize göre belki de biz müthişiz.
+508|“Yalnızca ikimizin hazinesi olsun!” diyerek onu avluya gömmeye karar verdik.
+509|Koğuştan getirdiğim kürekle avludaki büyük ağacın altını kazınca kutuyu buluyorum.
+510|Kutuyu açınca... Felsefe Taşı yok olmuştu. İki gün önce gece kesinlikle yerindeydi, Hoshino’yla kontrol etmiştik.
+511|Kim, neden böyle bir şey yapar?
+512|Felsefe Taşı’nın yerini yalnızca ben ve Hoshino biliyor olmalıyız.
+513|...Yok, dur. Üç gün önce Felsefe Taşı’na bakmak için avluda gizlice çukur kazarken Hare beni gördü gibi geliyor. O sırada fark edilmediğimi sanmıştım ama...
+514|Öyle ya da böyle, taşın yok olduğu kesin. Başkasının hazinesini çalanı asla affetmem!
+515|Hare için dördümüz Pegasus’u araştırıyoruz. Eceliyle bile olsa, arkadaşın ölünce... üzülürsün tabii.
+516|Beyaz önlüklü adam bizi çağırdı, çalışma odasında ders çalıştık. Bugün bizi gözetleyen yalnızca o adamdı.
+517|Dersi bitirip dördümüz koğuşa dönüyor, yemek yiyoruz. Bu sırada küreğim kesinlikle koğuştaydı.
+518|Hare’yle Yuki koğuştan çıktı.
+519|Hoshino’yla origami yapıp oynuyorum. Hoshino hep “Origamiyle bu da mı yapılıyormuş!?” dedirten şeyler yapıyor. Ondan geri kalamam!
+520|Bir şey yaparken zamanı unutuyorum. Hoshino origamiyle “Samanyolu” yapıyordu. Bu artık sanat sayılmaz mı ya?
+521|Ş-şey, benim yaptığım “Eyfel Kulesi” de ondan aşağı kalmaz gerçi.
+522|Tuvaletim geldi, koğuştan çıktım.
+523|Tuvalete giderken koridordan Hare’nin avluda olduğunu gördüm. Hâlâ Pegasus’u mu düşünüyor acaba?
+524|Tuvalete varıyorum. Hoshino her zamanki gibi müthiş. Bir dahakine ne yapsam? Kütüphaneye gidip ansiklopediye falan bakayım da yapmak istediğim bir şey bulayım.
+525|Kütüphaneye girince Yuki tek başına kitap okuyordu. Zor görünen bir kitap okuyor. Sınavlardan neredeyse hep tam puan almasına şaşmamalı.
+526|Eski bir yapı ansiklopedisi açıp çeşit çeşit ülkenin yapılarına baktım. Bir dahakine Güneş Kulesi’ni yapsam mı?
+527|◆ Saat 16
+528|Koğuşa dönüyorum. Hoshino koğuşta tek başınaydı.
+529|Sonra Hare çalışma odasından döndü.
+530|Beyaz önlüklü yetişkin bizi çağırıyor, hep birlikte çalışma odasına gidip ders çalışıyoruz.
+531|Hep birlikte koğuşa dönüp akşam yemeğini yiyor, uyuyoruz.
+532|◆ Saat 24 civarı (gece yarısı)
+533|Hoshino beni uyandırdı; avluya giderken Hare koğuşa döndü.
+534|Yuki için, büyü yapabildiğini hep birlikte kanıtlıyoruz.
+535|Hep birlikte koğuşa dönüp uyuduk.
+536|3. Bölüm: Hoshino
+537|Felsefe Taşı’nı bir kutuya koyup avludaki büyük ağacın altına gömmüştük. Bu yalnızca Taiyo ile benim sırrımız.
+538|Ama yaklaşık bir hafta önce Felsefe Taşı’nı görmek isteyip tek başıma kazarken Yuki beni görmüş olabilir.
+539|Yuki fark etmiş gibi değildi ama yakalandım mı diye endişeleniyorum.
+540|Felsefe Taşı, her dileği gerçekleştirdiği söylenen efsanevi bir taştır.
+541|Taiyo’yla Felsefe Taşı yapmak istediğimizi konuştuk ve avludaki bir taşı parlatarak yaptık.
+542|Daha doğrusu, tesadüfen oldu. Aynısını bir daha yapabileceğimizi de hiç sanmıyorum.
+543|Elbette her dileği gerçekleştirdiği falan yok... Yalnızca karanlıkta çok güzel parlıyor.
+544|Taiyo bana “Hoshino, şuna bak! Resimli kitapta gördüğümüz Felsefe Taşı gibi parlıyor!” diye haber verdi.
+545|Taşa bakınca gerçekten güzelce parlıyordu. “Yalnızca ikimizin hazinesi olsun!” diyerek onu avluya gömmeye karar verdik.
+546|Kolayca kazılıp çıkarılamasın diye Taiyo’nun küreğini kullanarak biraz derine gömdük.
+547|Taiyo koğuşta “Felsefe Taşı çalınmış!!” diye bağırıyor. Taiyo’nun getirdiği kutunun içinden Felsefe Taşı gerçekten yok olmuştu. Oysa iki gün önce gece kesinlikle yerindeydi.
+548|Felsefe Taşı’nın yerini yalnızca Taiyo ve ben biliyor olmalıyız... Yok, belki Yuki de biliyordur.
+549|Yalnızca Taiyo ile benim olan hazineyi çalmak da ne demek... Kesinlikle affetmeyeceğim!!!
+550|Hare için dördümüz Pegasus’u araştırdık. Eceliyle bile olsa, bir arkadaşın ölmesi... üzücüdür.
+551|Beyaz önlüklü adam bizi çağırdı, çalışma odasında ders çalıştık. Bugün bizi gözetleyen yalnızca o adamdı.
+552|Dersi bitirip öğle yemeği için dördümüz koğuşa dönüyoruz.
+553|Hare ile Yuki koğuştan çıktı.
+554|Taiyo’yla origami yapıp oynuyorum. Taiyo hep “Origamiyle bu da mı yapılıyormuş!?” dedirten şeyler yapıyor. Ondan geri kalamam!
+555|Bir şey yaparken zamanı unutuyorum. Taiyo origamiyle “Eyfel Kulesi” yapıyordu. Ne kadar müthiş, Taiyo çok havalı.
+556|Benim yaptığım “Samanyolu” da güzel oldu.
+557|Origami oyunu bitince Taiyo koğuştan çıktı. Yapacak özel bir işim olmadığından koğuşta tek başıma ortalığı topluyorum.
+558|Ortalığı toplarken Hare’nin koridordan çalışma odasına doğru yürüdüğünü gördüm.
+559|Ders mi çalışacak acaba? Her zamanki gibi çok çalışkan.
+560|Yuki ile Taiyo koğuşa döndü.
+561|Sonra Hare çalışma odasından döndü.
+562|Beyaz önlüklü yetişkin bizi çağırıyor, hep birlikte çalışma odasına gidip ders çalışıyoruz.
+563|Hep birlikte koğuşa dönüp akşam yemeğini yedik ve uyuduk.
+564|Taiyo’yu uyandırıyorum; avluya giderken Hare’yle karşılaştık.
+565|Yuki için, büyü yapabildiğini hep birlikte kanıtladık.
+566|Hep birlikte koğuşa dönüp uyuduk.
+567|[3. Bölüm “Hoshino, Taiyo ve Felsefe Taşı”]
+568|3. Bölüm’de hastanenin tamamını araştırabilirsiniz.
+569|3. Bölüm’de toplu görüşmenin yanı sıra en fazla iki kişilik gizli görüşmeler de yapılabilir.
+570|Belirli biriyle baş başa da konuşabilirsiniz.
+571|3. Bölüm 20 dakika sürer.
+572|20 dakika dolunca her biriniz [Hare, Yuki, Taiyo, Hoshino] arasından suçlunun kim olduğuna oy vereceksiniz.
+573|Haydi, 3. Bölüm başlıyor.
+574|Avlu 1
+575|Personel Odası
+576|Avlu 2
+577|Kütüphane
+578|Arşiv
+579|Giriş
+580|...20 dakika dolunca suçlu oylamasına geçin.
+581|[Suçlu Oylaması]
+582|Felsefe Taşı’nın varlığından haberdar olan “Hare, Yuki, Taiyo, Hoshino” arasından “Felsefe Taşı’nı çalan suçlu” olduğunu düşündüğünüz kişiyi seçin ve 4 oyuncu aynı anda oy verin (örneğin sohbete yazıp aynı anda göndererek).
+583|En çok oyu alan oyuncu belli olunca devam edin.
+584|Oylar eşitse her ikisini de en çok oyu almış sayarak devam edin.
+585|Avlu 1
+586|Avluya büyük bir kürek bırakılmıştı.
+587|Taiyo’nun bu sabah çukuru kazmak için kullandığı kürek.
+588|Kürek Taiyo’nun eşyası; normalde koğuşta durur.
+589|Koğuş 1
+590|Üstünde toprak olan küçük bir kutu var.
+591|Taiyo’nun avludan getirdiği kutu bu ve içi boş.
+592|Felsefe Taşı ne 4 çocuğun ceplerinde ne de koğuşta bulundu.
+593|Personel Odası
+594|Personel Odası kilitliydi.
+595|Avlu 2
+596|Kutunun gömülü olduğu çukur var.
+597|Bu çukuru çıplak elle kazmak imkânsız olurdu.
+598|Kürek olsa 30 dakika kadar bir sürede kazılabilir gibi.
+599|Koğuş 2
+600|Koğuşun dip tarafında bir raf var.
+601|Kürek normalde burada duruyor.
+602|Koğuşta başka biri varken küreği dışarı çıkarmak imkânsız olurdu.
+603|Kütüphane
+604|Kütüphanede dikkat çekici bir kitap yoktu.
+605|Arşiv
+606|Arşiv kilitliydi.
+607|Giriş
+608|Hastanenin giriş çıkış kapısı. Sağlam bir kapı.
+609|Giriş kilitliydi.
+610|[3. Bölüm “Hoshino, Taiyo ve Felsefe Taşı” – İkinci Yarı]
+611|4 çocuk, çıkarımlarının sonucunda suçlunun kim olabileceğine dair bir kanıya vardı.
+612|En çok oyu alan kişi {“Felsefe Taşı’nı falan çalmadım!”} diye reddediyor.
+613|...Nahoş bir sessizlik çöküyor.
+614|Birden, hastanede birinin varlığını hissettiler.
+615|4 çocuk araştırmayı biraz daha sürdürmeye karar verdi.
+616|3. Bölüm’ün ikinci yarısında hastanenin tamamını bir kez daha araştırabilirsiniz.
+617|3. Bölüm’ün ikinci yarısında da toplu görüşmenin yanı sıra en fazla iki kişilik gizli görüşmeler yapılabilir.
+618|Belirli biriyle baş başa da konuşabilirsiniz.
+619|Haydi, 3. Bölüm’ün 10 dakikalık ikinci yarısı başlıyor.
+620|Personel Odası 1
+621|Personel Odası 2
+622|Personel Odası 3
+623|Personel Odası 4
+624|...10 dakika dolunca devam edin.

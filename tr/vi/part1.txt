@@ -1,0 +1,355 @@
+# Vietnamese translation, part 1 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | Vietnamese text
+#
+#
+#
+#
+#
+#
+#
+0|Kịch bản sát “Malice của ảo ảnh”
+1|Hình ảnh chính của Malice của ảo ảnh kèm logo
+2|Kịch bản sát “Malice của ảo ảnh”
+3|Số người chơi: đúng 4 người, không cần GM (quản trò).
+4|Thời gian chơi: khoảng 2 giờ 30 phút
+5|Đây là kịch bản sát dành cho người chơi lần đầu và người mới bắt đầu.
+6|Chỉ cần có ứng dụng gọi thoại (LINE, Discord…) là có thể chơi hoàn toàn bằng điện thoại thông minh.
+7|Khi chơi không có GM, hãy cử một người làm người dẫn dắt.
+8|Khi tất cả người chơi đã mở trang này, các bạn nên đọc qua phần “Trước khi bắt đầu chơi kịch bản sát” bên dưới để trò chơi diễn ra suôn sẻ.
+9|[Trước khi bắt đầu chơi kịch bản sát]
+10|Tường trắng, trần trắng, hành lang dài hun hút.
+11|Lớp kính trong suốt, những người lớn mặc áo blouse trắng, ánh mắt lạnh lùng.
+12|Căn phòng vô cảm, bốn chiếc giường.
+13|…Cô Malice.
+14|—Với bọn trẻ, đó là cả thế giới.
+15|[Malice của ảo ảnh]
+16|(Giới thiệu nhân vật)
+17|“Hare”
+18|11 tuổi, nam. Lớn tuổi nhất bệnh viện. Đặc điểm là mái tóc đen xoăn.
+19|“Yuki”
+20|10 tuổi, nữ. Thông minh, luôn đứng nhất trong các bài kiểm tra.
+21|“Hoshino”
+22|9 tuổi, nữ. Nhỏ tuổi nhất nhưng lễ phép và chững chạc. Khéo tay.
+23|“Taiyo”
+24|9 tuổi, nam. Cậu bé hiếu động, khéo tay và mê làm đồ thủ công.
+25|Hãy cùng bàn bạc và chọn nhân vật cho từng người trong 4 nhân vật trên.
+26|Khi đã chọn xong, mời các bạn đi tiếp.
+27|Hare
+28|Yuki
+29|Hoshino
+30|Taiyo
+31|Đi tiếp →
+32|Trước khi bắt đầu chơi kịch bản sát
+33|□ Kịch bản sát là gì?
+34|Trong trò chơi kịch bản sát, có thể có người chết, có thể có đồ bị trộm, hoặc có thể là một chuyện hoàn toàn khác; nói chung, hẳn sẽ có một sự việc nào đó xảy ra.
+35|Mỗi người trong các bạn sẽ vào vai một nhân vật có liên quan đến sự việc ấy.
+36|Nói là “vào vai”, nhưng không hề khó đến mức phải hóa thân hoàn toàn thành nhân vật đâu!
+37|Cứ chơi theo cách bạn thấy thoải mái: “Nếu mình là nhân vật này thì mình sẽ làm gì nhỉ?”
+38|Mong các bạn chơi với tâm thế nhẹ nhàng như vậy.
+39|Ngoài ra, mỗi kịch bản sát chỉ có thể chơi một lần duy nhất trong đời.
+40|Vì thế, để các bạn tận hưởng trò chơi trọn vẹn nhất, xin lưu ý một số điều sau.
+41|・Thứ nhất, hạn chế tối đa các phát ngôn “meta”.
+42|Meta là gì? Nói đơn giản, đó là “suy luận dựa trên những thứ nằm ngoài thông tin xuất hiện trong tác phẩm”.
+43|Ví dụ: “Bạn hỏi GM nhiều thế thì chắc là thủ phạm!” hay “Bạn đọc phiếu nhân vật lâu thế thì chắc là thủ phạm!”
+44|Tức là kết luận vội vàng bằng kiểu suy luận như vậy.
+45|Nảy ra những suy nghĩ ấy trong đầu thì không tránh được, nhưng nếu nói ra với người chơi khác như một suy luận thì sẽ làm giảm niềm vui của trò chơi, nên hãy cố gắng giữ chúng trong đầu mình.
+46|Các bạn cũng tránh đọc to nguyên văn thông tin ghi trên phiếu nhân vật.
+47|Những gì viết trên phiếu nhân vật chính là ký ức của các bạn.
+48|Đừng nói “Ở đây có ghi này!”, mà hãy cố gắng diễn đạt bằng lời của mình khi kể cho người khác.
+49|・Thứ hai, đừng để cảm xúc lấn át.
+50|Vì kịch bản sát đòi hỏi phải nói dối, nên khó tránh khỏi những lúc nghi ngờ người khác hay bị người khác nghi ngờ.
+51|Hãy cùng hiểu rằng đó chỉ là hành động trong trò chơi, và cố gắng không lớn tiếng, quát tháo, gạt phăng ý kiến của nhau hay làm ai khó chịu.
+52|Dù bạn lớn tiếng vì đang diễn, người khác cũng không thể biết đó có phải là diễn hay không.
+53|Sẽ rất lịch sự nếu bạn báo trước: “Giờ mình sẽ hét lên, nhưng là diễn thôi nhé!”
+54|・Cuối cùng, hãy chơi thật vui.
+55|Không phát ngôn meta! Không để cảm xúc lấn át! Cả một loạt điều cấm có thể khiến bạn thấy gò bó, nhưng tất cả đều là lời khuyên để trò chơi vui hơn.
+56|Có thể các bạn sẽ đối đầu, nghi ngờ lẫn nhau, và cũng có thể khi nhìn lại hành động của mình, bạn sẽ nghĩ “Hỏng mất rồi!”
+57|Nhưng trong kịch bản sát không có gì gọi là thất bại cả.
+58|Gộp tất cả lại, đó là “một câu chuyện” do chính các bạn cùng tạo nên, chỉ có một lần và không giống bất kỳ câu chuyện nào khác.
+59|Là những người bạn đồng hành cùng tạo nên một câu chuyện, hãy cùng nhau tận hưởng nhé!
+60|Mở đầu
+61|[Luật chơi]
+62|Đây là phần giải thích luật chơi của kịch bản sát “Malice của ảo ảnh”.
+63|Về cơ bản, các bạn chỉ cần làm theo hướng dẫn trên từng trang là có thể chơi mà không gặp trở ngại gì.
+64|Mọi người đều được tự do nói dối, nhưng hãy hạn chế những lời nói dối không cần thiết.
+65|Ngoài ra, chúng tôi khuyến khích các bạn chơi sát với tâm tư của nhân vật, như vậy sẽ càng thú vị hơn.
+66|Có thể các bạn còn thắc mắc khác, nhưng càng chơi các bạn sẽ càng hiểu cách chơi, nên hãy tận hưởng câu chuyện chỉ có một lần này.
+67|Vậy thì, mời các bạn kiểm tra lại nhân vật mình đã chọn, và tuyệt đối không nhầm lẫn, hãy mở phiếu của nhân vật mình đảm nhận rồi đọc thật kỹ.
+68|Phiếu nhân vật sẽ mở trong một cửa sổ nhỏ riêng. Bạn cũng có thể mở trong thẻ trình duyệt khác. Bạn có thể đọc lại bất cứ lúc nào, bao nhiêu lần cũng được.
+69|Đọc xong phiếu nhân vật, hãy quay lại đây.
+70|Thời gian đọc khoảng 5 phút.
+71|Khi mọi người đều đã đọc xong, hãy bấm “Đi tiếp” ở bên dưới để tiếp tục.
+72|Phiếu nhân vật “Hare”
+73|Phiếu nhân vật “Taiyo”
+74|Phiếu nhân vật “Yuki”
+75|Phiếu nhân vật “Hoshino”
+76|Chương 1: Hare
+77|“Hare”
+78|Phiếu nhân vật
+79|Nếu chắc chắn bạn là Hare, hãy cuộn xuống dưới.
+80|“Hare”
+81|Mình là Hare, 11 tuổi. Nghe nói mình là người lớn tuổi nhất ở bệnh viện này.
+82|Trước đây cũng có nhiều bạn trạc tuổi mình, nhưng tất cả đều đã xuất viện.
+83|Ba người cùng phòng với mình là Yuki, Hoshino và Taiyo, bọn mình đã ở bên nhau nhiều năm rồi.
+84|Yuki là cô bé kém mình một tuổi. Em ấy học xuất sắc, nhỏ tuổi hơn mà điểm đánh giá lại cao hơn mình.
+85|Hoshino và Taiyo đều 9 tuổi. Dĩ nhiên mình không thể thua điểm đánh giá trước hai đứa kém mình tới hai tuổi được.
+86|Nhưng cả hai đều khéo tay, từ những mẩu giấy được phát mà gấp ra được những thứ tinh xảo đến kinh ngạc.
+87|…Mình có một chuyện đang giấu mọi người. Mình vẫn lén gặp một Pegasus ở sân trong.
+88|Pegasus là loài vật giống ngựa, có đôi cánh trắng và một chiếc sừng. Khoảng 3 năm trước, mình thấy cậu ấy ngã gục ở sân trong và đã cứu.
+89|Từ đó, mỗi khi mình ở sân trong một mình, thỉnh thoảng cậu ấy lại từ trên trời xuống gặp mình.
+90|Càng ngày mình càng hay lẻn khỏi phòng bệnh vào ban đêm để ra sân trong gặp Pegasus.
+91|Tất nhiên mình không trò chuyện được với Pegasus, nhưng không hiểu sao mình có cảm giác nếu kể cho ai thì cậu ấy sẽ không đến gặp mình nữa, nên mình vẫn giữ bí mật suốt.
+92|Tất cả người lớn đều nhìn bọn mình bằng ánh mắt lạnh lùng như máy móc.
+93|Nhưng có một người lớn khác hẳn. Đó là cô Mari Sumizora (炭空マリ), người phụ trách hướng dẫn bọn mình.
+94|Khác với những người lớn khác, hễ bọn mình làm gì là cô nổi giận ngay: “Không được làm thế!”
+95|Mình tình cờ thấy từ “malice” trong từ điển tiếng Anh. Nghe nói nó có nghĩa là ác ý.
+96|Cả bốn đứa cười phá lên: “Đúng là cô Sumizora lúc nào cũng nổi giận rồi!”
+97|Từ đó, theo kiểu liên tưởng “Mari Sumizora → Mari-Su → Malice”, bọn mình bắt đầu gọi cô là cô Malice.
+98|Cứ gọi như thế trước mặt cô là y như rằng cô nổi giận.
+99|Từ khoảng một tuần trước, Pegasus không đến gặp mình nữa.
+100|Trước giờ chưa từng có chuyện này, không biết có chuyện gì xảy ra không?
+101|Nếu Pegasus đang gặp khó khăn, mình muốn giúp cậu ấy. Dù cho không bao giờ được gặp lại cậu ấy nữa.
+102|…Thử nói với mọi người xem sao. Yuki, Hoshino và Taiyo nhất định sẽ giúp mình.
+103|(Mục tiêu)
+104|Tìm ra nguyên nhân Pegasus biến mất.
+105|[Thông tin riêng]
+106|・Sách hướng dẫn “Về bệnh viện”
+107|Một cuốn sách mới. Trong đó viết về bệnh viện này.
+108|“Bệnh viện được xây dựng cho những đứa trẻ mất cha mẹ từ thuở nhỏ. Ở đây, cả những đứa trẻ không có tiền cũng được chữa trị.”
+109|・Truyện tranh “Cô bé và phép thuật”
+110|Một cuốn truyện tranh cũ kỹ. Hình như hồi nhỏ cả bốn đứa từng cùng đọc. Truyện kể về một cô bé mơ ước trở thành pháp sư.
+111|Mỗi pháp sư chỉ học được một phép thuật duy nhất. Câu chuyện kể về nỗi trăn trở của cô bé khi chọn phép thuật để học.
+112|Chương 1: Taiyo
+113|“Taiyo”
+114|Nếu chắc chắn bạn là Taiyo, hãy cuộn xuống dưới.
+115|Taiyo 9 tuổi đây! Hoshino bằng tuổi tớ, nhưng tớ sinh trước 2 tháng nên đứa bé nhất là Hoshino.
+116|Trước đây cũng có cả đống bạn trạc tuổi bọn tớ, nhưng xuất viện hết sạch rồi.
+117|Ba người cùng phòng là anh Hare, chị Yuki và Hoshino, bọn tớ ở bên nhau từ lúc mới sinh.
+118|Anh Hare lớn nhất, 11 tuổi. Cứ như anh ruột ấy, hiền, thông minh, hễ tớ gặp rắc rối là anh ấy giúp liền.
+119|Chị Yuki 10 tuổi. Siêu xinh luôn, lại còn là thiên tài lúc nào cũng đứng nhất điểm đánh giá. Hoshino nên học tập đi chứ.
+120|Hoshino với tớ bằng tuổi… mà thật ra tớ lớn hơn đấy nhé? Nhưng tính tuổi thì bằng nhau, nên bọn tớ hay chơi chung.
+121|Cậu ấy khéo tay, lúc cùng gấp giấy toàn làm ra mấy thứ đỉnh khủng khiếp.
+122|Tớ cũng mê làm đồ, nên chơi với Hoshino vui lắm. …Không phải là tớ thích cậu ấy hay gì đâu nhé.
+123|…Dạo này hình như anh Hare có tâm sự. Thỉnh thoảng anh ấy lại ngước nhìn trời rồi thở dài.
+124|Có chuyện gì à? Nếu cần thì tớ sẵn sàng giúp bất cứ lúc nào!
+125|Tất cả người lớn đều nhìn bọn tớ bằng ánh mắt lạnh lùng như máy móc. Mà tớ quen rồi.
+126|Nhưng có đúng một người lớn kỳ lạ. Cô Mari Sumizora (隅空マリ), người phụ trách hướng dẫn bọn tớ.
+127|Khác với những người lớn khác, hễ bọn tớ làm gì là cô nổi giận ngay: “Không được làm thế!”
+128|Anh Hare kể: “Anh thấy từ ‘malice’ trong từ điển tiếng Anh. Nghe nói nó có nghĩa là ác ý.”
+129|Cả bốn đứa cười phá lên: “Đúng là cô Sumizora lúc nào cũng nổi giận rồi!” Từ đó, theo kiểu liên tưởng “Mari Sumizora → Mari-Su → Malice”, bọn tớ bắt đầu gọi cô là cô Malice.
+130|Mà gọi thế trước mặt cô thì còn bị mắng dữ hơn nữa.
+131|—Một hôm, anh Hare mặt mày ủ rũ đến tâm sự với ba đứa bọn tớ.
+132|“Thật ra, có một chuyện anh vẫn giấu mấy đứa.”
+133|Chuyện gì vậy ta? Có liên quan đến chuyện anh ấy phiền lòng dạo này không nhỉ?
+134|“Anh vẫn lén gặp Pegasus ở sân trong. Nhưng dạo này cậu ấy không đến nữa… Nếu Pegasus đang gặp khó khăn thì anh muốn giúp. Anh muốn biết đã có chuyện gì, mấy đứa giúp anh được không?”
+135|Tớ không hiểu lắm, nhưng anh Hare gặp khó khăn thì đương nhiên phải giúp rồi!
+136|Cứ để đó cho tớ!
+137|(Mục tiêu)
+138|Tìm ra nguyên nhân Pegasus biến mất.
+139|・Thư viện: Lịch sử kiến trúc
+140|“Mọi tòa nhà đều được xây dựng dựa trên những tính toán hoàn hảo. Thử nghĩ xem vì sao nó lại có kết cấu như vậy là một điều thú vị.
+141|Trong căn phòng được xây kiên cố đặc biệt, hẳn có thứ gì đó được cất giấu.”
+142|・Truyện tranh “Cậu bé và thiên mã”
+143|Một cuốn truyện tranh cũ kỹ. Hình như hồi nhỏ cả bốn đứa từng cùng đọc. Truyện kể về một cậu bé cứu một Pegasus bị thương rồi trở thành bạn của nó.
+144|Đứa nào cũng mê cảnh cưỡi Pegasus bay giữa bầu trời rộng lớn.
+145|Chương 1: Yuki
+146|“Yuki”
+147|Nếu chắc chắn bạn là Yuki, hãy cuộn xuống dưới.
+148|Tớ là Yuki, 10 tuổi. Ở bệnh viện này tớ thuộc hàng lâu năm rồi.
+149|Trước đây cũng có nhiều bạn trạc tuổi tớ, nhưng tất cả đều đã xuất viện.
+150|Ba người cùng phòng là anh Hare, Hoshino và Taiyo, bọn tớ đã ở bên nhau nhiều năm rồi.
+151|Anh Hare hơn tớ một tuổi, là người hiền lành. Hễ tớ gặp khó khăn là anh ấy luôn giúp.
+152|Hoshino và Taiyo đều 9 tuổi. Hai đứa khéo tay, từ những mẩu giấy được phát mà gấp ra được những thứ tinh xảo đến kinh ngạc. Biết đâu sau này hai đứa sẽ làm nghề chế tác đồ vật nhỉ?
+153|Tớ chỉ được mỗi cái học giỏi. Điểm đánh giá lúc nào cũng nhất, nhưng ngoài ra chẳng có tài gì khác.
+154|…Dạo này anh Hare hơi lạ. Ban đêm anh ấy lẻn khỏi phòng bệnh một mình, rồi những chuyện kiểu thế.
+155|Nhưng anh Hare không nói gì với tớ, mà tự mình hỏi thì cũng kỳ, nên tớ vờ như không để ý.
+156|Anh Hare lúc nào cũng giúp tớ. Nếu anh ấy đang gặp khó khăn, tớ muốn giúp lại.
+157|Nhưng trông anh ấy có vẻ vui, nên chắc không phải đang gặp khó khăn.
+158|Tất cả người lớn đều nhìn bọn tớ bằng ánh mắt lạnh lùng như máy móc.
+159|Nhưng có một người lớn khác hẳn. Đó là cô Mari Sumizora (住空マリ), người phụ trách hướng dẫn bọn tớ.
+160|Khác với những người lớn khác, hễ bọn tớ làm gì là cô nổi giận ngay: “Không được làm thế!”
+161|Anh Hare kể: “Anh tình cờ thấy từ ‘malice’ trong từ điển tiếng Anh. Nghe nói nó có nghĩa là ác ý.”
+162|Cả bốn đứa cười phá lên: “Đúng là cô Sumizora lúc nào cũng nổi giận rồi!” Từ đó, theo kiểu liên tưởng “Mari Sumizora → Mari-Su → Malice”, bọn tớ bắt đầu gọi cô là cô Malice.
+163|Cứ gọi như thế trước mặt cô là y như rằng cô nổi giận. Cô Malice lúc giận thì đáng sợ, nhưng cô luôn nhìn thẳng vào bọn tớ bằng đôi mắt đen tuyệt đẹp.
+164|—Một hôm, anh Hare mặt mày ủ rũ đến tâm sự với ba đứa bọn tớ.
+165|Tớ biết rồi, nhưng vẫn vờ như không biết mà lắng nghe.
+166|Có vẻ anh Hare vẫn như mọi khi, lại đang muốn giúp ai đó. Anh Hare luôn giúp tớ, nên tớ muốn giúp anh ấy.
+167|Tất nhiên là em sẽ giúp.
+168|・Mảnh ghi chú “Phượng hoàng”
+169|Một mảnh ghi chú cũ kỹ. Khi tớ mở một cuốn sách trong thư viện, có một tờ ghi chú kẹp bên trong.
+170|“Phượng hoàng đột nhiên biến mất. Có nguyên nhân gì không nhỉ? Thử tìm hiểu xem sao.”
+171|Trên mảnh ghi chú có viết tên “Yuu”. Đó là tên của một bạn đã xuất viện 4 năm trước.
+172|・Sách y học “Chữa trị huyễn thú”
+173|Một cuốn sách y học mới. Trong đó có cách chữa trị cho nhiều loài vật. Khi tớ mở trang về Pegasus, có đoạn viết về loài này.
+174|“Pegasus không mắc bệnh. Khả năng tự lành cũng cao, hầu hết vết thương đều lành trong chớp mắt nên không cần chữa trị.”
+175|Chương 1: Hoshino
+176|“Hoshino”
+177|Nếu chắc chắn bạn là Hoshino, hãy cuộn xuống dưới.
+178|Em là Hoshino, 9 tuổi ạ. Em nhỏ tuổi nhất bệnh viện.
+179|Trước đây cũng có nhiều bạn trạc tuổi em, nhưng tất cả đều đã xuất viện rồi ạ. Buồn ghê.
+180|Ba người cùng phòng là anh Hare, chị Yuki và Taiyo luôn ở bên em.
+181|Anh Hare lớn tuổi nhất, 11 tuổi. Anh ấy hiền và đáng tin cậy, giống như anh trai vậy.
+182|Chị Yuki 10 tuổi, giống như chị gái của em. Chị ấy thông minh lắm, lúc nào cũng đứng nhất điểm đánh giá.
+183|So với hai anh chị thì Taiyo vẫn còn trẻ con lắm. Cùng 9 tuổi, chỉ hơn kém nhau vài tháng, vậy mà cậu ấy cứ lên mặt là lớn hơn em.
+184|Cậu ấy khéo tay, hay gấp giấy chơi cùng em, và tất nhiên cũng có rất nhiều điểm tốt nữa.
+185|…Dạo này anh Hare hơi lạ. Anh ấy cứ thẫn thờ suốt, rồi chỉ toàn ngước nhìn trời.
+186|Có lẽ vì em nhỏ tuổi hơn nên anh ấy khó nhờ cậy, nhưng anh Hare, chị Yuki và Taiyo đã ở bên em từ khi em chào đời, với em họ giống như gia đình vậy.
+187|Nếu anh ấy đang gặp khó khăn, em muốn giúp.
+188|Tất cả người lớn đều nhìn chúng em bằng ánh mắt lạnh lùng như máy móc.
+189|Nhưng có một người lớn khác hẳn. Đó là cô Mari Sumizora (澄空マリ), người phụ trách hướng dẫn chúng em.
+190|Khác với những người lớn khác, hễ chúng em làm gì là cô nổi giận ngay: “Không được làm thế!”
+191|Anh Hare kể với chúng em: “Anh thấy từ ‘malice’ trong từ điển tiếng Anh. Nghe nói nó có nghĩa là ác ý.”
+192|Cả bốn chúng em cười phá lên: “Đúng là cô Sumizora lúc nào cũng nổi giận rồi!” Từ đó, theo kiểu liên tưởng “Mari Sumizora → Mari-Su → Malice”, chúng em bắt đầu gọi cô là cô Malice.
+193|Cứ gọi như thế trước mặt cô là y như rằng cô nổi giận ạ.
+194|Em cũng lờ mờ nhận ra rồi, nhưng khó mở lời hỏi, nên khi anh ấy chịu tâm sự, em thật lòng thấy vui.
+195|Tất nhiên, ai trong chúng em gặp khó khăn thì em cũng muốn giúp. Đó là chuyện đương nhiên mà.
+196|・Truyện tranh “Điều ước và Hòn đá Triết gia”
+197|Một cuốn truyện tranh cũ kỹ. Hình như hồi nhỏ cả bốn đứa từng cùng đọc.
+198|Truyện kể về Hòn đá Triết gia, thứ được cho là có thể biến mọi điều ước thành hiện thực.
+199|Câu chuyện khắc họa khéo léo muôn vàn điều ước và những gì xảy ra sau cùng, cả mặt đẹp lẫn mặt xấu của con người.
+200|・Sách tranh tra cứu “Cẩm nang huyễn thú”
+201|Một cuốn sách tra cứu mới. Trong đó có nhiều loài vật. Khi em mở trang về Pegasus, có đoạn viết về loài này.
+202|“Pegasus là loài sinh vật đoản mệnh, tuổi thọ chỉ khoảng 3 năm. Để những ai chúng đã mở lòng không biết đến cái chết của mình, chúng có tập tính bay đến nơi không ai nhìn thấy và lặng lẽ yên nghỉ.”
+203|Chương 1 “Hare và Pegasus”
+204|Chương 1 “Hare và Pegasus”
+205|—Ngày 6 tháng 7 năm 2035. Sáng sớm.
+206|Trong bệnh viện ngập nắng sớm, 4 đứa trẻ thức giấc. Với vẻ nghiêm trọng hơn mọi khi một chút, Hare bắt đầu kể.
+207|{“Có thể Pegasus đã gặp chuyện gì đó, phải làm sao bây giờ?”}
+208|Hare gặp khó khăn thì đương nhiên cả nhóm muốn giúp.
+209|Nhưng 4 đứa trẻ lớn lên trong bệnh viện từ khi chào đời hầu như chẳng biết gì về Pegasus.
+210|May thay, bệnh viện này có thư viện với đủ loại sách.
+211|Hãy tìm hiểu về Pegasus và làm rõ nguyên nhân.
+212|Trong Chương 1, các bạn có thể đọc sách trong thư viện.
+213|Những cuốn sách mỗi người đã đọc trong thư viện được ghi ở mục [Thông tin riêng].
+214|Chương 1 là phần hướng dẫn làm quen. Hãy cố gắng trao đổi toàn bộ thông tin và luyện tập trò chuyện với nhau.
+215|Trong Chương 1, chỉ được thảo luận chung (tất cả cùng trò chuyện). Hãy cùng bàn xem chuyện gì đã xảy ra với Pegasus.
+216|Vậy thì, Chương 1 kéo dài 7 phút, bắt đầu.
+217|…Khi hết 7 phút, mời các bạn đi tiếp.
+218|{“Này! Các em làm gì thế! Không được tự tiện vào thư viện chứ!”}
+219|—Là giọng của cô Malice!
+220|4 đứa trẻ cuống cuồng định bỏ chạy, nhưng tất nhiên chẳng có chỗ nào để chạy, và bị phát hiện một cách dễ dàng.
+221|{Hare: “Cô Ma… Mari! Em xin lỗi, chính em đã nhờ các em ấy giúp. Các em ấy không có lỗi gì đâu ạ!”}
+222|Hare cúi đầu xin lỗi.
+223|{Yuki: “Cô Ma… Mari. Anh Hare gặp khó khăn nên em muốn giúp. Em cũng tự ý vào thư viện, em cũng có lỗi ạ.”}
+224|Yuki cũng thành thật xin lỗi.
+225|{Hoshino: “Cô Ma… Mari. Chúng em xin chịu mắng sau ạ, nên mong cô nghe anh Hare nói. Em xin cô ạ.”}
+226|Hoshino cũng đứng thẳng người rồi cúi đầu.
+227|{Taiyo: “Cô Malice… à nhầm, cô Mari!! Em cũng xin cô đấy!! Anh Hare đang gặp khó khăn mà!”}
+228|Taiyo chắp hai tay lại van nài.
+229|Nhìn 4 đứa trẻ như thế, cô Malice khẽ cười, rồi cất lời như để giấu nụ cười ấy.
+230|{“Ai là Malice hả! Lát nữa phải viết bản kiểm điểm đấy nhé? …Trước mắt, hãy nghe Hare kể đã.”}
+231|Pegasus đã biến mất. Pegasus không bị thương cũng không mắc bệnh. Đã khoảng 3 năm kể từ khi Hare gặp Pegasus lần đầu… Và tuổi thọ của Pegasus là khoảng 3 năm, nó sẽ lặng lẽ đón nhận cái chết để không ai hay biết.
+232|Từ những thông tin tìm được trong thư viện, 4 đứa trẻ đã biết câu trả lời.
+233|Nhưng chúng không muốn thừa nhận, nên vẫn hỏi, tin rằng cô Malice sẽ cho chúng một câu trả lời đẹp đẽ hơn.
+234|Cô Malice lặng lẽ lắc đầu và nói với Hare: {“Mình làm mộ cho Pegasus nhé.”}
+235|Hare thông minh, nên tất nhiên hiểu ý nghĩa trong lời cô Malice, nhưng cậu không đáp gì mà chạy vụt đi.
+236|Chương 2 “Yuki và phép thuật cuối cùng”
+237|Chương 2 “Yuki và phép thuật cuối cùng”
+238|Trong Chương 2, các bạn sẽ được phát thêm phiếu nhân vật.
+239|Hãy mở phiếu của nhân vật mình đảm nhận và đọc thật kỹ.
+240|Phiếu nhân vật sẽ mở trong một cửa sổ nhỏ riêng. Bạn cũng có thể mở trong thẻ trình duyệt khác. Bạn có thể đọc lại bất cứ lúc nào, bao nhiêu lần cũng được.
+241|Chương 2: Hare
+242|Mình để mặc cảm xúc, lao ra khỏi thư viện và trở về phòng bệnh. Khóc một chút, lòng mình cũng dần lắng lại.
+243|Mọi người trở về phòng bệnh. “Lúc nãy xin lỗi nhé,” mình cười nói, cố tỏ ra như mọi khi.
+244|Một lát sau, một người lớn mặc áo blouse trắng đến đón bọn mình.
+245|“Đến giờ rồi,” người đó nói bằng giọng lạnh lùng, và bọn mình chuyển sang phòng học. Như thường lệ, bọn mình học trong căn phòng vây quanh bằng kính, dưới sự giám sát của người lớn mặc áo blouse trắng. Đó là cuộc sống thường ngày kéo dài từ xưa đến nay, với bọn mình đó là “chuyện đương nhiên”.
+246|Môi trường này chẳng dễ chịu gì, nhưng bản thân việc học hỏi thì mình không ghét.
+247|Cô Malice nghiêm khắc và hay nổi giận, nhưng khác với những người lớn khác, cô không nhìn bọn mình bằng ánh mắt lạnh lùng từ bên kia lớp kính.
+248|Cô đối xử với bọn mình như những con người với nhau.
+249|—Một ngày như mọi ngày sắp kết thúc.
+250|4 đứa cùng phòng rất hợp nhau, cứ như một gia đình thật sự.
+251|Đêm lặng dần. Không ngủ được, mình lén ra khỏi phòng.
+252|…Pegasus đã hết tuổi thọ và chết rồi.
+253|Mình hiểu điều đó, và không thể để mọi người lo lắng thêm nữa. Nhưng mình muốn ngước nhìn bầu trời đêm lần cuối để nói lời từ biệt. Mình ra sân trong, thẫn thờ nhìn trời.
+254|“Anh Hare, anh ổn không?”
+255|Nghe tiếng gọi bất ngờ, mình quay lại thì thấy Yuki.
+256|“Ừ, cảm ơn Yuki. Anh ổn rồi.”
+257|Vậy là vẫn làm em ấy lo rồi. Mình nói với nụ cười gượng hết sức.
+258|—Yuki đứng dậy như đã hạ quyết tâm. Em ấy nhìn mình bằng ánh mắt thẳng thắn rồi cất lời.
+259|“…Anh Hare, em vẫn giấu suốt, nhưng thật ra em dùng được phép thuật.”
+260|Phép thuật? Mình có nghe nói đến, nhưng thật sao? Mình định hỏi thì Yuki ngắt lời.
+261|“Đó là phép thuật giúp trò chuyện một lần duy nhất với người hoặc con vật đã chết. Nghe nói ở thế giới bên ngoài bệnh viện, pháp sư bị ngược đãi, nên người lớn dặn em không được nói với ai. Nhưng thấy anh đau khổ như vậy, em không chịu nổi…”
+262|Gương mặt Yuki rất nghiêm túc, khiến mình muốn tin lời em ấy.
+263|Nếu được nói chuyện với Pegasus thêm một lần nữa, mình muốn nói “cảm ơn”.
+264|Yuki đọc gì đó giống như câu thần chú.
+265|…Em ấy lặp đi lặp lại nhiều lần, nhưng không có gì xảy ra.
+266|“…Thôi được rồi, Yuki.”
+267|Yuki không có lỗi, mình biết chứ. Em ấy chỉ muốn an ủi mình. Nhưng mình không thể tha thứ cho lời nói dối ấy.
+268|Mình lườm em ấy rồi rời khỏi sân trong.
+269|Không hiểu sao Hoshino và Taiyo lại ở hành lang, nhưng mình chẳng còn tâm trạng nào để bắt chuyện, nên cứ thế về thẳng phòng bệnh.
+270|Chương 2: Yuki
+271|Anh Hare chạy khỏi thư viện. Vì anh ấy là người lớn tuổi nhất mà. Chắc anh ấy không muốn mọi người thấy mình khóc.
+272|Một lát sau bọn tớ về phòng bệnh, anh Hare mỉm cười như không có gì khác thường: “Lúc nãy xin lỗi nhé.”
+273|Một lát sau, một người lớn mặc áo blouse trắng đến đón bọn tớ.
+274|“Đến giờ rồi,” người đó nói bằng giọng lạnh lùng, và bọn tớ chuyển sang phòng học. Như thường lệ, bọn tớ học trong căn phòng vây quanh bằng kính, dưới sự giám sát của người lớn mặc áo blouse trắng. Đó là cuộc sống thường ngày kéo dài từ xưa đến nay, với bọn tớ đó là “chuyện đương nhiên”.
+275|Nhưng tất nhiên tớ chán ngấy ánh mắt lạnh lùng của người lớn, và muốn biết vì sao chỉ có bọn tớ là không được xuất viện.
+276|Dù tớ hỏi cô Malice bao nhiêu lần, cô cũng chỉ lộ vẻ áy náy mà không cho biết gì cả.
+277|Tớ học giỏi nên thích học, nhưng riêng môi trường này thì tớ không sao thích nổi.
+278|—Đêm xuống, một ngày như mọi ngày sắp kết thúc.
+279|Những lúc 4 đứa trò chuyện trước khi ngủ, tớ thật sự hạnh phúc.
+280|Đêm khuya, anh Hare lén ra khỏi phòng.
+281|…Tớ cũng lờ mờ nhận ra anh Hare có gì đó lạ mà.
+282|Tớ ra sân trong thì thấy anh Hare đang ngước nhìn bầu trời đêm.
+283|Tớ lên tiếng gọi, anh ấy nhìn sang với vẻ ngạc nhiên, rồi gương mặt dịu lại ngay.
+284|Nhìn anh Hare cười buồn bã, tớ đã hạ quyết tâm.
+285|—Dùng phép thuật thôi.
+286|Nghe tớ nói, anh Hare định hỏi lại gì đó, nhưng tớ ngắt lời và nói tiếp.
+287|“Đó là phép thuật giúp trò chuyện một lần duy nhất với người hoặc con vật đã chết. Nghe nói ở thế giới bên ngoài bệnh viện, pháp sư bị ngược đãi, nên người lớn dặn em không được nói với ai. Nhưng thấy anh đau khổ như vậy, em không chịu nổi…
+288|Ngày xưa, em đã dùng phép thuật này để nói chuyện một lần duy nhất với người mẹ đã mất.”
+289|Tớ đọc thần chú.
+290|…Linh hồn của Pegasus không hiện ra. Tại sao chứ!?
+291|Tớ lặp đi lặp lại nhiều lần, nhưng không có gì xảy ra.
+292|Anh Hare lườm tớ rồi rời khỏi sân trong.
+293|Sao anh lại nhìn em như vậy? Tin em đi anh Hare, em thật sự đã dùng được phép thuật, em không nói dối đâu.
+294|Tớ vội vàng định đuổi theo thì Hoshino và Taiyo gọi tớ ở hành lang.
+295|Sao giờ này hai đứa lại ở đây?
+296|Nhưng nỗi sợ bị anh Hare ghét lớn hơn thắc mắc đó, và tớ quyết định kể cho hai đứa nghe chuyện vừa xảy ra ở sân trong.
+297|Chương 2: Taiyo
+298|Anh Hare chạy khỏi thư viện. Vì Pegasus chết rồi… Đàn ông thì không muốn cho con gái thấy mình khóc, tớ hiểu mà!
+299|Một lát sau bọn tớ về phòng bệnh, anh Hare cười với vẻ mặt như không có chuyện gì: “Lúc nãy xin lỗi nhé.”
+300|Một lát sau, một người lớn mặc áo blouse trắng đến đón bọn tớ.
+301|“Đến giờ rồi,” người đó nói bằng giọng đều đều, và bọn tớ chuyển sang phòng học. Bọn tớ học trong căn phòng vây quanh bằng kính, dưới sự giám sát của người lớn mặc áo blouse trắng. Đó là cuộc sống thường ngày kéo dài từ xưa đến nay, với bọn tớ đó là “chuyện đương nhiên”.
+302|Tớ học không giỏi lắm, mà cứ bị nhìn chằm chằm suốt thì mệt phờ.
+303|Chỉ có cô Malice là không nhìn bọn tớ bằng ánh mắt đó. Cô nghiêm khắc, nhưng… là một cô giáo tốt.
+304|Lúc 4 đứa nằm trên giường nói chuyện trước khi ngủ là vui nhất trần đời. Rồi tớ từ từ chìm vào giấc ngủ.
+305|“…Taiyo, Taiyo!!”
+306|Tớ đang mơ một giấc mơ hơi tệ. Nghe thấy tiếng Hoshino. Tớ hé mắt ra thì thấy Hoshino đang lay người tớ.
+307|Nhìn ra cửa sổ, trời tối đen như mực, chắc vẫn còn nửa đêm.
+308|“Gì vậy… giờ này mà?” tớ hỏi Hoshino, thì cậu ấy bảo anh Hare với chị Yuki không còn ở phòng bệnh nữa.
+309|Tớ nhớ lại giấc mơ lúc nãy. Trong mơ, “Hòn đá Triết gia”, báu vật mà tớ và Hoshino lén giấu, đã biến mất.
+310|“Hay là hai người đó đi lấy ‘Hòn đá Triết gia’ bọn mình giấu rồi!?”
+311|Tớ còn ngái ngủ nên lỡ miệng nói vậy. Nghĩ cho kỹ thì làm gì có chuyện anh Hare với chị Yuki đi ăn trộm.
+312|Chắc nghe tớ nói mà Hoshino cũng thấy lo, nên cuối cùng bọn tớ ra sân trong.
+313|Đang đi trên hành lang mờ tối để ra sân trong thì có ai đó chạy tới.
+314|Là anh Hare. Anh ấy chẳng nói gì, lướt qua bọn tớ rồi về phòng bệnh.
+315|Trông anh ấy như đang giận, hiếm thấy ghê. Tớ còn đang hoang mang không biết có chuyện gì thì chị Yuki cũng từ sân trong đi ra.
+316|“Có lẽ anh Hare ghét chị mất rồi… Chị không nói dối đâu, chị muốn hai em tin chị.
+317|Hai em giúp chị chứng minh điều đó nhé.”
+318|Chị Yuki rơm rớm nước mắt, nói với bọn tớ bằng giọng như sắp khóc.
+319|Tớ không thể tưởng tượng nổi anh Hare lại làm con gái khóc.
+320|Anh ấy lúc nào cũng cằn nhằn tớ là phải tử tế với con gái cơ mà.
+321|Có chuyện gì vậy?
+322|Tớ và Hoshino đợi một chút cho chị Yuki bình tĩnh lại rồi nghe chị ấy kể.
+323|Vì tớ đâu có muốn thấy anh Hare với chị Yuki cãi nhau.
+324|Chương 2: Hoshino
+325|Anh Hare chạy khỏi thư viện. Vì anh ấy biết bạn mình là Pegasus đã chết rồi ạ.
+326|Một lát sau chúng em về phòng bệnh, anh Hare cười với vẻ mặt như không có chuyện gì: “Lúc nãy xin lỗi nhé.”
+327|Một lát sau, một người lớn mặc áo blouse trắng đến đón chúng em.
+328|“Đến giờ rồi,” người đó nói bằng giọng đều đều, và chúng em chuyển sang phòng học. Chúng em học trong căn phòng vây quanh bằng kính, dưới sự giám sát của người lớn mặc áo blouse trắng. Đó là cuộc sống thường ngày kéo dài từ xưa đến nay, với chúng em đó là “chuyện đương nhiên” ạ.
+329|Những ngày đương nhiên ấy cũng làm em mệt mỏi, nhưng em vẫn thấy vui vì có mọi người ở bên.
+330|Và cũng vì trong số người lớn có cô Malice, người biết giận, biết cười cùng tầm mắt với chúng em.
+331|Em cũng rất thích làm đồ với Taiyo, và thật ra hai đứa còn có một bí mật riêng.
+332|Những lúc 4 đứa nằm trên giường trò chuyện trước khi ngủ, em thấy hạnh phúc.
+333|Hôm đó không hiểu sao em thấy bồn chồn, nên tỉnh giấc lúc đêm khuya.
+334|Nhìn sang giường thì không thấy anh Hare và chị Yuki đâu. Em định đi tìm, nhưng đi một mình thì hơi sợ, nên em gọi Taiyo dậy.
+335|“Gì vậy… giờ này mà?” Lúc đầu Taiyo có vẻ khó chịu, nhưng khi em giải thích thì cậu ấy cũng chịu dậy.
+336|Taiyo hốt hoảng nói vậy.
+337|Không thể nào, anh Hare và chị Yuki không đời nào ăn trộm báu vật của chúng em.
+338|Nhưng nghe nói vậy thì em vẫn thấy lo, nên em cùng Taiyo ra khỏi phòng bệnh để kiểm tra Hòn đá Triết gia đã chôn ở sân trong.
+339|…Vì đó là bí mật chỉ của riêng em và Taiyo.
+340|Đang đi trên hành lang mờ tối để ra sân trong thì có ai đó chạy tới. Anh Hare chạy lướt qua chúng em rồi về phòng bệnh.
+341|Trông anh Hare như đang giận. Em còn đang hoang mang không biết có chuyện gì thì chị Yuki từ sân trong đi ra.
+342|“Có lẽ anh Hare ghét chị mất rồi… Chị không nói dối đâu, hai em giúp chị chứng minh điều đó nhé.”
+343|Chị Yuki nói với chúng em bằng giọng như sắp khóc.
+344|Em và Taiyo đợi một chút cho chị Yuki bình tĩnh lại rồi nghe chị ấy kể.

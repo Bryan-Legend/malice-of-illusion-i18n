@@ -1,0 +1,364 @@
+# Dutch translation, part 3 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | text
+#
+#
+#
+#
+#
+#
+#
+625|Archief 1
+626|Het archief was van het slot.
+627|Iemand heeft het archief overhoopgehaald.
+628|Er lag een briefje op de grond.
+629|“Mari Sumizora heeft documenten gestolen en is gevlucht.
+630|... Misschien is er nog meer schade.”
+631|Personeelskamer 1
+632|De personeelskamer was van het slot.
+633|Er was niemand, dus je sluipt stiekem naar binnen.
+634|Er staat een opbergkast.
+635|Daarin lagen allerlei gereedschappen, zoals een schop, een hamer en een koevoet.
+636|... De schop lijkt een beetje vuil te zijn.
+637|Achter in de personeelskamer is ook een deur, maar die was op slot.
+638|Bibliotheek
+639|Er lag een nieuw naslagwerk over edelstenen.
+640|Je slaat de bladzijde over de Steen der Wijzen op.
+641|Een stralende steen die de Steen der Wijzen wordt genoemd.
+642|Alleen een meestervakman kan hem maken, en dan nog alleen als er een wonder gebeurt.
+643|Dat hij elke wens vervult, is niet meer dan een sprookje, maar als edelsteen is de Steen der Wijzen zeer waardevol en hij wordt voor grote bedragen verhandeld.
+644|Wie hem verkoopt, krijgt genoeg geld om de rest van zijn leven niet meer te hoeven werken.
+645|Archief 2
+646|Iemand heeft het archief overhoopgehaald.
+647|In de kast lag een plattegrond van het ziekenhuis.
+648|Het ziekenhuis schijnt een kelder te hebben.
+649|Waar je erin komt, is niet duidelijk.
+650|Personeelskamer 2
+651|Er ligt een aanwezigheidsregister.
+652|Op 6 juli zijn van het personeel zo te zien alleen “Kazu Honda” en “Mari Sumizora” komen werken.
+653|Kazu Honda is waarschijnlijk de volwassene in de witte jas die er gisteren was.
+654|Inderdaad stond er “Kazu Honda” op het naamplaatje op zijn borst.
+655|Personeelskamer 3
+656|Op het bureau lag een nieuw vel papier met het opschrift “Onderzoeksrapport”.
+657|“Over Mari Sumizora: de laatste tijd verdwijnen er vaak dingen uit de personeelskamer.
+658|Een detective heeft Mari Sumizora onderzocht. Zij schijnt een enorme schuld te hebben.”
+659|Personeelskamer 4
+660|Er staan veel beeldschermen, en maar één daarvan stond aan.
+661|Er zijn beelden van een bewakingscamera te zien.
+662|De ziekenzaal is in beeld, en ook de opname van 6 juli was te bekijken.
+663|Op 6 juli heeft Hoshino van 12:00 tot 17:00 de ziekenzaal zo te zien geen enkele keer verlaten.
+664|Toen de 4 op de zaal zaten te praten, ging de deur open.
+665|Een volwassene in een witte jas... Het is Kazu Honda.
+666|{“Mari Sumizora heeft onder meer documenten van het ziekenhuis gestolen en is gevlucht.”}
+667|{“Ze gedroeg zich vaak verdacht en er liep een onderzoek naar haar, maar voor we haar met het bewijs konden confronteren, was ze ons te snel af.”}
+668|{“Ook de Steen der Wijzen is zonder enige twijfel het werk van Mari Sumizora.”}
+669|Vlak en zonder gevoel somt hij het op. De 4 hoorden het afwezig aan.
+670|Als de man in de witte jas dit heeft verteld, verlaat hij de zaal.
+671|Juf Malice heeft de Steen der Wijzen gestolen.
+672|De bewijsstukken die ze in het ziekenhuis hadden gevonden, en het feit dat juf Malice, die er elke dag was, ineens was verdwenen, waren meer dan genoeg om die woorden te geloven.
+673|De Pegasus van Hare verdween, Yuki kon geen magie meer gebruiken, de Steen der Wijzen van Taiyo en Hoshino werd gestolen... en nu was ook juf Malice weg.
+674|Die dag vielen de 4 in slaap zonder nog een woord te zeggen.
+675|Tik tik tik tik.
+676|In de personeelskamer zit de man in de witte jas op een toetsenbord te typen, verlicht door het schijnsel van de beeldschermen.
+677|Op de vele schermen was via bewakingscamera’s elke hoek van het ziekenhuis te zien.
+678|Proefpersoon nr. 028 “Hare”
+679|De illusie van de Pegasus verdwijnt.
+680|In de bibliotheek allerlei materiaal klaargelegd en hem met succes laten geloven dat de Pegasus aan het eind van zijn leven is gestorven.
+681|6 juli. Veilig uit de illusie bevrijd.
+682|Proefpersoon nr. 055 “Yuki”
+683|Heeft de illusie dat ze magie kan gebruiken. Geprobeerd haar ervan te weerhouden het ooit nog te doen, maar dat mislukte.
+684|Overgestapt op plan B. Het plan verliep zonder problemen en ze gelooft nu dat magiërs op hun 10e geen magie meer kunnen gebruiken.
+685|Proefpersoon nr. 099 “Hoshino”, proefpersoon nr. 100 “Taiyo”
+686|Hebben een gedeelde illusie. Ze creëren een denkbeeldig voorwerp, de Steen der Wijzen.
+687|Bij gedeelde illusies ontstaan makkelijk tegenstrijdigheden in de verhalen. Tot nu toe is het bij alle proefpersonen met een gedeelde illusie mislukt om hen eruit te bevrijden.
+688|Hen met succes laten geloven dat de Steen der Wijzen door Mari Sumizora is gestolen.
+689|7 juli. Veilig uit de illusie bevrijd.
+690|Toen hij klaar was met typen, blies de man in de witte jas diep zijn adem uit en liet hij zich achterover in zijn stoel zakken.
+691|— Het volgende moment klonk er een explosie.
+692|Naar het laatste hoofdstuk →
+693|Laatste hoofdstuk “De kinderen en de illusie”
+694|Laatste hoofdstuk “De kinderen en de illusie”
+695|Door de plotselinge explosie en het schudden schoten jullie overeind.
+696|De 4 rennen de gang op om te zien wat er gebeurd is.
+697|Lampen en andere dingen waren naar beneden gevallen en de gang was een puinhoop, maar het gebouw zelf lijkt nog heel.
+698|Het ruikt een beetje verbrand.\nMisschien staat er ergens iets in brand. Waar de geur vandaan komt, is niet duidelijk, maar als dit zo doorgaat, sterven jullie waarschijnlijk allemaal.
+699|Waar zouden de volwassenen zijn?\nHoe dan ook, jullie moeten samenwerken en hier zien weg te komen.
+700|De afgelopen dagen hebben jullie veel verloren, maar jullie zijn... een familie.
+701|De 4 besloten het ziekenhuis te doorzoeken en te proberen te ontsnappen.
+702|In het laatste hoofdstuk kunnen jullie overal in en uit.
+703|Ga steeds met z’n allen samen naar dezelfde plek, doorzoek die en zoek een manier om te ontsnappen.
+704|Het maakt niet uit met welke kamer jullie beginnen.
+705|Hieronder staan ook de bewijsstukken die jullie tot nu toe (hoofdstuk 1 tot en met 3) hebben gevonden, zoals de unieke informatie en wat jullie hebben onderzocht. Die mogen jullie ook gebruiken.
+706|De tijdslimiet is 10 minuten. Overleg binnen die tijd met z’n allen en besluit hoe jullie ontsnappen.
+707|Ziekenzaal
+708|Binnenplaats
+709|Studiezaal
+710|Plattegrond van het ziekenhuis (met de kamer ???)
+711|[Hoofdstuk 1: overzicht van bewijsstukken]
+712|Een oud en versleten prentenboek. Volgens mij hebben we het met z’n vieren gelezen toen we klein waren. Het verhaal draait om de Steen der Wijzen, waarvan gezegd wordt dat hij elke wens vervult.
+713|[Hoofdstuk 2: overzicht van bewijsstukken]
+714|・Bibliotheek 1 “Over magiërs”
+715|“Elke magiër kan maar één soort magie gebruiken. Het is een aangeboren vermogen dat je niet door training of iets dergelijks kunt leren. Soms ontwaakt die kracht op een dag ineens.”
+716|・Bibliotheek 2 “Over magiërs 2”
+717|“Als magiërs 10 worden, kunnen ze geen magie meer gebruiken.”
+718|・Ziekenzaal 1 “Iemands dagboek”
+719|Een dagboek, geschreven op oud en versleten papier. Het lag onder het bed.
+720|“Ineens kan ik geen magie meer gebruiken. Hoe zou dat komen?”
+721|Op het papier stond de naam “Miyabi”. Zo heette een kind dat lang geleden uit het ziekenhuis is ontslagen.
+722|・Ziekenzaal 2 “Dagboek van Yuki 1”
+723|“Ik heb voor het eerst magie gebruikt. Ik kon praten met mijn moeder, die ik nog nooit had ontmoet. Met dezelfde ziel kun je maar één keer praten, dus ik kan haar niet meer zien. Maar ook al was het maar één keer, ik was blij.”
+724|・Ziekenzaal 3 “Dagboek van Yuki 2”
+725|“Een man in een witte jas heeft gezegd dat ik geen magie meer mag gebruiken, en dat ik ook absoluut aan niemand mag vertellen dat ik het kan. Als mensen erachter komen, schijnt er iets vreselijks te gebeuren. Als het niet echt heel dringend is, houd ik maar stil dat ik magie kan gebruiken...”
+726|・Archief 1 “Medisch dossier: Yuki”
+727|De deur van het archief was niet op slot, dus je kon naar binnen. Een nieuw document.
+728|“Patiënt Yuki is ontwaakt als magiër. Omdat magiërs vervolgd worden, moet ze geheimhouden dat ze een magiër is.”
+729|・Archief 2 “Medisch dossier: Hare”
+730|“Patiënt Hare lijkt geliefd te zijn bij dieren. Een Pegasus, die zich niet snel aan mensen hecht, was aan hem gehecht geraakt.”
+731|・Archief 3 “Medisch dossier: Hoshino en Taiyo”
+732|“De patiënten Hoshino en Taiyo zijn heel handig en kunnen alles maken. Hun toekomst belooft veel.”
+733|[Hoofdstuk 3: overzicht van bewijsstukken]
+734|・Personeelskamer: De personeelskamer was van het slot. Er was niemand, dus je sluipt stiekem naar binnen.
+735|Er staat een opbergkast. Daarin lagen allerlei gereedschappen, zoals een schop, een hamer en een koevoet.
+736|Er ligt een aanwezigheidsregister. Op 6 juli waren van het personeel zo te zien alleen “Kazu Honda” en “Mari Sumizora” er.
+737|Kazu Honda is waarschijnlijk de volwassene in de witte jas die er gisteren was.
+738|Inderdaad stond er “Kazu Honda” op het naamplaatje op zijn borst.
+739|“Over Mari Sumizora: de laatste tijd verdwijnen er vaak dingen uit de personeelskamer. Een detective heeft Mari Sumizora onderzocht. Zij had een enorme schuld.”
+740|Er staan veel beeldschermen, en maar één daarvan stond aan. Er zijn beelden van een bewakingscamera op te zien.
+741|De ziekenzaal is in beeld, en ook de opname van 6 juli was te bekijken.
+742|Op 6 juli heeft Hoshino van 12:00 tot 17:00 de ziekenzaal zo te zien niet verlaten.
+743|・Archief: Het archief was van het slot.
+744|Het archief is overhoopgehaald. Er lag een briefje van iemand op de grond.
+745|“Mari Sumizora heeft documenten gestolen en is gevlucht. Misschien is er nog meer schade.”
+746|Het archief is overhoopgehaald. In de kast lag een plattegrond van het ziekenhuis. Het ziekenhuis schijnt een kelder te hebben. Waar je erin komt, is niet duidelijk.
+747|・Bibliotheek: naslagwerk over edelstenen: Een nieuw boek. Je slaat de bladzijde over de Steen der Wijzen op. Een stralende steen die de Steen der Wijzen wordt genoemd. Alleen een meestervakman kan hem maken, en dan nog alleen als er een wonder gebeurt.
+748|Dat hij elke wens vervult, is niet meer dan een sprookje, maar als edelsteen is de Steen der Wijzen zeer waardevol en hij wordt voor grote bedragen verhandeld. Wie hem verkoopt, krijgt genoeg geld om de rest van zijn leven niet meer te hoeven werken.
+749|... Zijn de 10 minuten om? Spreek dan af hoe jullie ontsnappen en ga verder.
+750|Ziekenzaal
+751|De zaal van de 4.
+752|De kast is omgevallen en de lampen zijn kapot.
+753|Gelukkig lijkt niemand gewond te zijn.
+754|De ziekenzaal heeft een raam met uitzicht op de binnenplaats, maar er is geen enkel raam waardoor je naar buiten zou kunnen.
+755|[Het lichaam van Kazu Honda]
+756|De man in de witte jas ligt dood onder een kast. Dat zal door de schok van daarnet komen.
+757|[Beeldschermen]
+758|De vele beeldschermen zijn door de schok naar beneden gevallen en allemaal kapot.
+759|[Documenten]
+760|De kast is stukgegaan en er lagen papieren op de grond met het opschrift “Dossiers proefpersonen”.
+761|Proefpersoon nr. 010 “Yuu”. Had de illusie van een feniks, overleden.
+762|Proefpersoon nr. 011 “Miyabi”. Had de illusie van magie, overleden.
+763|[Deur]
+764|Achter in de personeelskamer is een deur. Maar die is op slot en gaat niet open.
+765|Binnenplaats
+766|Een open schacht waardoor je de lucht kunt zien.
+767|Maar het dak is te hoog, dus van hieruit naar buiten komen is onmogelijk.
+768|Studiezaal
+769|De studiezaal, die rondom van glas was.
+770|Door de schok van daarnet is al het glas gebroken.
+771|Achterin is een deur.
+772|... Die was niet op slot.
+773|???
+774|Door de plattegrond van het ziekenhuis in het archief wisten de 4 dat er een kelder is. Ze zoeken een weg naar beneden.
+775|De geschiedenis van bouwwerken, uit de bibliotheek.\n“Elk gebouw wordt gebouwd op basis van perfecte berekeningen. Het is boeiend om te bedenken waarom het juist zo in elkaar zit.
+776|In een kamer die bijzonder stevig gebouwd is, zal wel iets verborgen zijn.”
+777|Het glas van de studiezaal was gebroken, en nu konden ze de achterste kamer in.
+778|In die achterste kamer valt hun iets vreemds op aan de vloer.
+779|Ze herinneren zich dat er in de opbergkast in de personeelskamer allerlei gereedschappen lagen, zoals een schop, een hamer en een koevoet, en halen die op.
+780|Buiten is het vreemd rumoerig. ... Ze hebben een slecht voorgevoel.
+781|Toen de 4 met vereende krachten de vloer hadden opengebroken, vonden ze een ladder naar beneden.\nBij het zien van het donker, zonder te weten waar het heen leidde, aarzelden de 4, die nog nooit buiten het ziekenhuis waren geweest.
+782|{“Vlucht!”}
+783|— Ze hoorden de stem van juf Malice.
+784|Natuurlijk was dat verbeelding. Ze kijken om zich heen, maar juf Malice is er niet.\nToch gaf die stem de 4 moed, en ze besloten de ladder af te gaan.
+785|Voorzichtig klimmen ze de lange, lange ladder af, het donker in.
+786|— Van boven klinkt een hard geluid. Aan het geluid konden ze raden dat het ziekenhuis was ingestort.
+787|Tik tik tik tik
+788|In de personeelskamer zit de man in de witte jas op een toetsenbord te typen, verlicht door het schijnsel van de beeldschermen.\nOp de vele schermen was via bewakingscamera’s elke hoek van het ziekenhuis te zien.
+789|— Ik werk mee aan het onderzoek van de duivel.
+790|Mijn land begint binnenkort een oorlog. Daarvoor zijn wapens nodig die beter zijn dan die van andere landen.\nMensen maken met een superieur verstand, om superieure wapens te ontwikkelen: dat was de taak die ik kreeg.
+791|... De grote hersenen, vooral de frontaalkwab, aanzetten tot abnormale ontwikkeling en zo kunstmatig “genieën” creëren.
+792|Kinderen die van niets weten opereren, en ze in dit ziekenhuis tot genieën opvoeden.
+793|Alles voor het vaderland. Mijn hart is allang dood.
+794|De operaties leken geslaagd, maar op een dag werd ontdekt dat een hersenoperatie een bijwerking had.
+795|{“Meester, er is een fee op de binnenplaats!!!”}
+796|Toen proefpersoon nr. 001 “Akane” bijna 7 werd, begon ze ineens zulke dingen te zeggen.\nIk ging op de binnenplaats kijken, en zoals verwacht was daar niets van dien aard. Natuurlijk niet, feeën bestaan alleen in sprookjes.\nToen ik Akane dat vertelde, greep ze naar haar hoofd... en stierf.
+797|Proefpersoon nr. 002 “Masami”, proefpersoon nr. 003 “Tamai”, proefpersoon nr. 004 “Airi”.\nAllemaal zagen ze iets wat niet bestaat, en op het moment dat ze begrepen dat het niet bestond, stierven ze met hun handen om hun hoofd.
+798|Ik besloot dit verschijnsel [illusieziekte] te noemen.
+799|Kinderen die een hersenoperatie hebben ondergaan, krijgen op een dag ineens een illusie. Ze raken ervan overtuigd dat iets bestaat wat er niet is.\nEn als ze begrijpen dat die illusie niet bestaat, sterven ze.
+800|Ik maakte een plan om de kinderen uit hun illusies te bevrijden.\nEen plan om hen te laten geloven dat de illusie die ze zien echt bestaat, en dat ze om een andere reden verdwenen is.\nHet mislukte keer op keer, en heel veel kinderen zijn gestorven.
+801|... Ik kan niet meer terug. Ik heb mijn trots als onderzoeker.
+802|Er zijn maar 4 kinderen in leven gebleven.\nIk heb mijn ziel aan de duivel verkocht. Als het niet bij minstens één van hen lukt, ben ik echt niets meer dan een moordenaar.
+803|Proefpersoon nr. 028 “Hare”\nDe illusie van de Pegasus verdwijnt.\nIn de bibliotheek allerlei materiaal klaargelegd en hem met succes laten geloven dat de Pegasus aan het eind van zijn leven is gestorven.\n6 juli. Veilig uit de illusie bevrijd.
+804|Proefpersoon nr. 055 “Yuki”\nHeeft de illusie dat ze magie kan gebruiken. Geprobeerd haar ervan te weerhouden het ooit nog te doen, maar dat mislukte.\nOvergestapt op plan B. Het plan verliep zonder problemen en ze gelooft nu dat magiërs op hun 10e geen magie meer kunnen gebruiken.\n6 juli. Veilig uit de illusie bevrijd.
+805|Proefpersoon nr. 099 “Hoshino”, proefpersoon nr. 100 “Taiyo”\nHebben een gedeelde illusie. Ze creëren een denkbeeldig voorwerp, de Steen der Wijzen.\nBij gedeelde illusies ontstaan makkelijk tegenstrijdigheden in de verhalen. Tot nu toe is het bij alle proefpersonen met een gedeelde illusie mislukt om hen eruit te bevrijden.\nHen met succes laten geloven dat de Steen der Wijzen door Mari Sumizora is gestolen.\n7 juli. Veilig uit de illusie bevrijd.
+806|— De illusies die de kinderen zien, verdwijnen op een dag ineens, zonder voorteken.
+807|Om daarop voorbereid te zijn, had ik in het hele ziekenhuis bewakingscamera’s opgehangen en hield ik alles voortdurend in de gaten.
+808|Hare kreeg op een dag de illusie van een Pegasus, en toen kon hij hem ineens niet meer zien.\nIk had van tevoren naslagwerken over dingen die niet bestaan laten maken, zoals de Encyclopedie van fabeldieren.
+809|Toen het zover was, hoefde ik ze alleen maar in de bibliotheek te leggen, en de kinderen leidden er zelf uit af dat de Pegasus aan het eind van zijn leven was gestorven.
+810|Yuki droomde van magie.
+811|Ik dacht dat een verbod op het gebruik van magie genoeg zou zijn, maar ze probeerde uit zichzelf magie te gebruiken.\nOm te voorkomen dat ze zou merken dat de magie een illusie was, liet ik haar afleiden en geloven dat je op je 10e geen magie meer kunt gebruiken.
+812|En dan het lastige geval: de gedeelde illusie. Taiyo bracht de illusie {“de steen geeft licht”} onder woorden, en Hoshino ging hetzelfde zien. Bij een gedeelde illusie bouwt ieder vanuit een vaag beeld op wat hij of zij ziet. Daardoor ontstaan makkelijk tegenstrijdigheden, en vaak merken ze dan dat het een illusie is.
+813|Taiyo en Hoshino hadden de Steen der Wijzen in een doosje op de binnenplaats verstopt, dus hun leek niets vreemds op te vallen.
+814|Ik liet hen afleiden dat Mari Sumizora de Steen der Wijzen had gestolen en bevrijdde hen zo veilig uit de gedeelde illusie.
+815|En toen —.
+816|Nu Mari Sumizora weg is, is ook het grootste probleem opgelost.
+817|De gedeelde illusie van de 4, [Mari Sumizora], is verdwenen.
+818|Hoe zou Mari Sumizora er in de ogen van de kinderen uitgezien hebben?
+819|Ze bestaat alleen in de illusie van de kinderen, en ik weet niet eens met welke tekens je haar naam schrijft.
+820|Maar alleen als ze het over haar hadden, leken de kinderen echt gelukkig.
+821|... Hiermee zijn 4 genieën voltooid.
+822|Wat zal er van dit land worden, van deze wereld? Was het juist wat ik gedaan heb?
+823|Ik hoop dat er hoop is in de toekomst van de kinderen.
+824|Slot “Malice van de illusie”
+825|???
+826|Een raadselachtige kamer tussen de personeelskamer en de studiezaal.
+827|De lampen en andere dingen zijn niet kapot. Waarschijnlijk is deze kamer bijzonder stevig gebouwd.
+828|Er staan tafels en kasten, maar er lijkt niets bij te zijn waar je veel aan hebt.
+829|De vloer van ???
+830|Slot “Malice van de illusie”
+831|Langzaam en voorzichtig klimmen de 4 naar beneden.
+832|Aan de ladder, die eindeloos leek, kwam dan toch een eind.
+833|Onder de grond lijkt er stroom te zijn, want hier en daar brandt licht.
+834|{Hare: “Wat moeten we nu doen? Ik ben zelfs voor het eerst buiten het ziekenhuis...”}\nHare fluisterde het onzeker, en zijn stem weergalmde door de ondergrondse gang.
+835|{Yuki: “Het komt goed. Met Hare erbij... met ons samen redden we het wel.”}\nAarzelend loopt Yuki verder door de ondergrondse gang.
+836|{Hoshino: “Waar zouden we zijn? Zou het ziekenhuis... zou juf Malice ongedeerd zijn...?”}\nHoshino keek Taiyo aan terwijl ze dat zei.
+837|{Taiyo: “Vergeet dat mens toch! Ze heeft onze schat gestolen!!”}\nTaiyo verhief zijn stem, alsof hij er ineens weer aan dacht.
+838|— Van achter in de ondergrondse gang klinken voetstappen.
+839|En niet van één of twee mensen. Het zijn de voetstappen van zeker tien man.
+840|Hun instinct waarschuwt: vlucht. Ze zoeken een plek om heen te gaan en kijken om zich heen, maar de enige weg is de ladder waarlangs de 4 gekomen zijn.
+841|Er ligt een afgedankte kist waar een klein kind wel in zou passen.\nZonder zelfs maar te overleggen vonden Hare en Yuki dat dit was wat je als oudste hoort te doen.
+842|Ze duwen Hoshino en Taiyo in de kist, zeggen alleen nog {“Maak absoluut geen geluid”} en doen het deksel dicht.
+843|Een paar seconden later verschenen er mensen in soldatenkleding voor Hare en Yuki.
+844|Taiyo en Hoshino konden niets doen en zaten alleen maar te trillen in het donker.
+845|2035: Een onderzoekscentrum van een zeker land wordt gebombardeerd.
+846|Er wordt een uitgestrekt ondergronds complex ontdekt, en de twee proefpersonen die er waren (Hare en Yuki) worden door de vijand meegevoerd.
+847|2036: In het uitgestrekte ondergrondse complex ontdekken Taiyo en Hoshino een onderzoekscentrum.
+848|2038: Ze krijgen het ondergrondse onderzoekscentrum in handen en breiden de ondergrondse ruimte steeds verder uit.
+849|2039: De Derde Wereldoorlog breekt uit.
+850|2042: De wereldbevolking is gehalveerd.
+851|2044: Taiyo en Hoshino voltooien onder de grond een heel land.
+852|2045: Een fabriek waar biologische wapens worden ontwikkeld, wordt gebombardeerd, en een virus verspreidt zich.
+853|2046: De wereldbevolking is gedaald tot een tiende.
+854|2047: Het virus verzwakt niet en verspreidt zich over de hele wereld.
+855|2048: De overgebleven mensheid verhuist onder de grond.
+856|2050: Op één na worden alle ingangen naar de oppervlakte afgesloten, en de ondergrondse schuilplaats wordt uitgebreid.
+857|2070: “Hyperion”, de toren die naar de oppervlakte leidt, is voltooid.
+858|3000: Een tijd van vrede verstrijkt.
+859|3048:
+860|Wordt vervolgd in “Malice van de sterrenhemel”.
+861|Hoofdbeeld van het ondergrondse verhaal met logo
+862|{“Wat moeten we nu doen? Ik ben zelfs voor het eerst buiten het ziekenhuis...”}\nHare fluisterde het onzeker, en zijn stem weergalmde door de ondergrondse gang.
+863|{“Het komt goed. Met Hare erbij... met ons samen redden we het wel.”}\nAarzelend loopt Yuki verder door de ondergrondse gang.
+864|{“Waar zouden we zijn? Zou het ziekenhuis... zou juf Malice ongedeerd zijn...?”}\nHoshino keek Taiyo aan terwijl ze dat zei.
+865|{“Vergeet dat mens toch! Ze heeft onze schat gestolen!!”}\nTaiyo verhief zijn stem, alsof hij er ineens weer aan dacht.
+866|Ze verstaan elkaar niet, maar de ander lijkt hun geen kwaad te willen doen.\nDe soldaten boeiden de twee en verlieten de ondergrondse gang.
+867|2035: Een onderzoekscentrum van een zeker land wordt gebombardeerd. Er wordt een uitgestrekt ondergronds complex ontdekt, en de twee proefpersonen die er waren, worden meegenomen.
+868|2036: De twee proefpersonen (Hare en Yuki) gaan deel uitmaken van een team dat biologische wapens ontwikkelt.
+869|2044: Hare en Yuki voltooien een virus.
+870|2045: Een fabriek waar biologische wapens worden ontwikkeld, wordt gebombardeerd, en het virus verspreidt zich.
+871|2048: De economie komt wereldwijd volledig tot stilstand.
+872|2049: Op verschillende plekken in Japan duiken mensen op met antistoffen tegen het virus.
+873|2050: De bevolking van Japan is gedaald tot ongeveer 100.000.
+874|2100: Het virus, dat zich over heel Japan had verspreid, werd “Malice” genoemd en deed de lucht paars oplichten.
+875|2101: De overgebleven mensen stichten overal in Japan nederzettingen, die zich langzaam ontwikkelen.
+876|2500: Japan telt 1 miljoen inwoners. Met behulp van onder meer de wetenschap van de oude beschaving komt de beschaving langzaam terug.
+877|2800: In “Fukuoka”, “Osaka”, “Hokkaido”, “Nagoya” en “Tokio” wordt telkens een eigen staat gesticht.
+878|2850: Het [Land Tokio], gesticht in het voormalige “Tokio”, telt 200.000 inwoners.
+879|3000: In het [Land Tokio] wordt allerlei onderzoek gedaan om “Malice” uit te roeien en de levensduur van vroeger terug te krijgen.
+880|Zo ontwikkelde het zich tot een rationeel land dat gespecialiseerd is in wetenschap.
+881|3048
+882|Wordt vervolgd in “Malice van de verwoesting”.
+883|Hoofdbeeld van het bovengrondse verhaal met logo
+884|[Q&A]
+885|Een echte toelichting is het niet..., maar hier volgt een eenvoudige uitleg bij Malice van de illusie.
+886|Het is aanvullende informatie, geschreven zonder me iets aan te trekken van de sfeer van het verhaal. Kijk gerust als je het leuk vindt!
+887|Q&A
+888|Scenario: Ibara Yugi
+889|Illustraties: Erisaki
+890|Medewerking: Orange
+891|Met speciale dank aan: iedereen die heeft meegedaan aan het testspelen (zonder aanspreektitels, in willekeurige volgorde)
+892|Tamai, Zakuro, winkelmanager Miyabi, Nyanko
+893|Asuka, ATS, Tsumiki, Yuki
+894|SHO, Karakuro, Sogabe, Demi
+895|Shiro, Ugetsu, Shion, Hiroha Kanzashi
+896|Tot slot.
+897|Heel hartelijk dank voor het spelen van de murder mystery “Malice van de illusie”.
+898|Op dezelfde website staan nog meer gratis murder mystery’s. Speel die ook eens als je zin hebt!
+899|Omdat je een murder mystery maar één keer kunt spelen, is het verboden om spoilers te plaatsen op sociale media en dergelijke.
+900|Lees hieronder [Na afloop van de murder mystery].
+901|Vanaf hier is het reclame!
+902|Als je even tijd hebt, zouden we het fijn vinden als je een kijkje neemt.
+903|De wereld 1000 jaar na Malice van de illusie.
+904|“Malice van de sterrenhemel” en “Malice van de verwoesting”, verhalen over de wereld onder en boven de grond, worden nu gespeeld!
+905|Je kunt ze spelen bij gespecialiseerde murder mystery-locaties in heel Japan. Doe vooral mee als je interesse hebt!
+906|Malice van de sterrenhemel is ook als doosversie te koop. We zouden blij zijn als je die ook wilt steunen!
+907|Het laatste nieuws plaatsen we onder meer op Twitter. Volg ons gerust.
+908|Als je je mening deelt of een retweet stuurt, springt de maker een gat in de lucht!
+909|Ibara Yugi
+910|[Na afloop van de murder mystery]
+911|De vloer van ???
+912|Toen je de vloer onderzocht, merkte je dat er een holte onder zit.
+913|Met gereedschap lijkt de vloer open te breken.
+914|— Op een dag viel er kennis uit de hemel.
+915|Aantal spelers: 7 spelers + spelleider, in totaal 8 personen
+916|Speelduur: 4 tot 5 uur
+917|Moeilijkheid: voor beginners
+918|Nu te spelen bij gespecialiseerde murder mystery-locaties in heel Japan.
+919|Kijk voor de doosversie op BOOTH.
+920|Hier kopen
+921|Afbeelding 24
+922|— De hemel is niet te zien.
+923|Speelduur: 4 uur
+924|Moeilijkheid: voor gevorderden en experts
+925|Neem voor onder meer speellicenties contact op via het contactformulier.
+926|“Malice van de illusie – Q&A”
+927|“Malice van de illusie – Q&A”
+928|De Q&A-rubriek die ik eigenlijk niet wilde schrijven.
+929|Het is een extraatje.
+930|Q: Hoe kun je ontdekken dat Mari Sumizora een illusie is?
+931|A: Wie het ontdekt, gaat dood, dus je kunt het niet ontdekken. Mari Sumizora is de eerste illusie die Hare kreeg, en ook haar naam heeft hij bedacht. Iedereen hoorde zijn woorden en raakte ervan overtuigd dat ze bestond.
+932|De naam is dus alleen in gesproken vorm gedeeld, en iedereen heeft andere kanji (Japanse schrifttekens) voor Mari Sumizora in gedachten. (Zie de personagebladen van hoofdstuk 1.)
+933|Mocht een geniale speler dat doorhebben... dan gaat die dood!
+934|Q: Hoe is het speurwerk in hoofdstuk 3 opgebouwd?
+935|A: In de eerste helft van hoofdstuk 3 zoek je een dader die de Steen der Wijzen van de binnenplaats kon stelen.
+936|Om de Steen der Wijzen te stelen, moet je op de ziekenzaal de schop pakken en naar de binnenplaats gaan.
+937|Dus: alleen zijn op de ziekenzaal → alleen zijn op de binnenplaats.
+938|Alleen wie dat kon doen, komt in aanmerking.
+939|Als je nauwkeurig nagaat wat iedereen op 6 juli deed, blijkt dat alleen Hoshino de Steen der Wijzen kon stelen.
+940|Is Hoshino in het nauw gedreven? Sorry, hè?
+941|Q: Wat gebeurde er eigenlijk in de tweede helft van hoofdstuk 3?
+942|A: In de eerste helft van hoofdstuk 3 kijkt Kazu Honda in de personeelskamer naar de bewakingscamera’s en merkt hij dat de illusie van de Steen der Wijzen is verdwenen en dat de kinderen de dader zoeken. Taiyo denkt dat iemand hem gestolen heeft. Als de Steen der Wijzen nergens in het ziekenhuis is, zullen ze merken dat het een illusie was.
+943|Daarom maakte Kazu Honda een plan om Mari Sumizora de schuld te geven en het te laten lijken alsof zij de steen had meegenomen. Haastig maakte hij onder meer het onderzoeksrapport, haalde hij de personeelskamer van het slot, haalde hij het archief overhoop en verborg hij zich.
+944|Q: Staat er ergens “een nieuw ...” bij omdat Kazu Honda het heeft klaargelegd?
+945|A: Klopt. Al het materiaal dat Kazu Honda heeft klaargelegd, wordt omschreven als “een nieuw ...”.
+946|Q: Hoe kun je ontdekken dat er een ladder onder de vloer zit?
+947|A: Scrol naar beneden bij [???]!
+948|Q: Bestaan Pegasussen?
+949|A: Nee.
+950|Q: Bestaat magie?
+951|A: Nee.
+952|Q: Bestaat de Steen der Wijzen?
+953|A: Nee.
+954|Na afloop van de murder mystery
+955|□ Na afloop van de murder mystery
+956|Goed gespeeld! Bedankt voor de leuke tijd!
+957|Zoals je weet, kun je een murder mystery maar één keer in je leven spelen.
+958|Met spoilers op sociale media en dergelijke ontneem je andere spelers dus hun plezier.
+959|× Spoilergids: wat je niet mag schrijven.
+960|Over de inhoud van het spel mag je in principe niets plaatsen.
+961|“Ik was de dader” mag natuurlijk niet, maar ook “Ik heb de dader niet gevonden” is een spoiler.
+962|Op sociale media verschijnen berichten van deelnemers meteen.
+963|Uit zo’n bericht blijkt dat het personage van die speler niet de dader is. Wees dus ook met zulke berichten heel voorzichtig.
+964|Zelfs dat “er een dader was” kan een spoiler zijn. Schrijf voor de zekerheid dus liever niets over een dader!
+965|〇 Spoilergids: wat je wel mag schrijven.
+966|“Wat een prachtige wereld!” “Murder mystery’s zijn top!” “Echt een aanrader voor iedereen!”
+967|“Murder mystery’s zijn top♪” “Ik ben gek op Ibara Yugi!”
+968|Dat gehamer op spoilers voelt misschien stijf, maar zulke dingen mag je zo veel schrijven als je wilt!
+969|Door de aard van murder mystery’s kunnen we helemaal niets over de inhoud van het scenario verklappen.
+970|Mond-tot-mondreclame van iedereen die meespeelde, is daarom de allerbeste reclame.
+971|Vond je het leuk? Dan zou het een enorme aanmoediging zijn als je er iets over schrijft op bijvoorbeeld Twitter, met de hashtag #イバラユーギ of de naam van het scenario dat je hebt gespeeld als hashtag.
+972|Bedankt voor het spelen van een murder mystery.
+973|Als ik een klein beetje heb kunnen helpen bij het verhaal dat jullie samen hebben gemaakt, en als ik een van jullie medespelers mocht zijn, dan ben ik daar als schrijver van het scenario blij om.
+974|Tot ziens in een nieuw verhaal.
+975|[Ibara Yugi]
+976|[Hoofdstuk 1: overzicht van bewijsstukken]
+977|[Hoofdstuk 2: overzicht van bewijsstukken]
+978|[Hoofdstuk 3: overzicht van bewijsstukken]

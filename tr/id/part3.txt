@@ -1,0 +1,366 @@
+# Indonesian translation, part 3 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | Indonesian text
+#
+#
+#
+#
+#
+#
+#
+#
+#
+625|Ruang Arsip 1
+626|Ruang arsip tidak terkunci.
+627|Ruang arsip sudah diacak-acak seseorang.
+628|Selembar catatan tergeletak di lantai.
+629|“Mari Sumizora mencuri dokumen dan melarikan diri.
+630|...Mungkin ada kerugian lain juga.”
+631|Ruang Staf 1
+632|Ruang staf tidak terkunci.
+633|Di dalam tidak ada siapa-siapa, jadi kamu menyelinap masuk.
+634|Ada rak penyimpanan.
+635|Di sana ada berbagai perkakas seperti sekop, palu, dan linggis.
+636|...Rasanya sekopnya agak kotor.
+637|Di bagian dalam ruang staf juga ada pintu, tetapi terkunci.
+638|Perpustakaan
+639|Ada ensiklopedia batu permata yang baru.
+640|Kamu membuka halaman tentang Batu Bertuah.
+641|Batu berkilau cemerlang yang disebut Batu Bertuah.
+642|Batu ini hanya bisa tercipta ketika perajin kelas satu menghasilkan keajaiban.
+643|Konon bisa mengabulkan permohonan apa pun, tetapi itu hanya dongeng. Meski begitu, Batu Bertuah bernilai tinggi sebagai permata dan diperjualbelikan dengan harga mahal.
+644|Jika dijual, uangnya cukup untuk hidup bersenang-senang seumur hidup.
+645|Ruang Arsip 2
+646|Ruang arsip sudah diacak-acak seseorang.
+647|Di rak ada denah rumah sakit.
+648|Rupanya rumah sakit ini punya ruang bawah tanah.
+649|Tidak jelas dari mana jalan masuknya.
+650|Ruang Staf 2
+651|Ada buku presensi.
+652|Pada 6 Juli, sepertinya staf yang masuk kerja hanya “Kazu Honda” dan “Mari Sumizora”.
+653|Kazu Honda mungkin orang dewasa berjas putih yang ada kemarin.
+654|Memang, di papan nama di dadanya tertulis “Kazu Honda”.
+655|Ruang Staf 3
+656|Di atas meja ada kertas baru bertuliskan “Laporan Penyelidikan”.
+657|“Tentang Mari Sumizora: akhir-akhir ini barang di ruang staf sering hilang.
+658|Setelah meminta detektif menyelidiki Mari Sumizora, rupanya wanita itu menanggung utang dalam jumlah besar.”
+659|Ruang Staf 4
+660|Ada banyak monitor, dan hanya satu yang menyala.
+661|Monitor itu menayangkan rekaman kamera pengawas.
+662|Yang terlihat adalah kamar rawat, dan rekaman tanggal 6 Juli juga bisa ditonton.
+663|Pada 6 Juli dari pukul 12.00 sampai 17.00, tampaknya Hoshino sama sekali tidak keluar dari kamar rawat.
+664|Saat mereka berempat mengobrol di kamar, pintu terbuka.
+665|Orang dewasa berjas putih... Kazu Honda.
+666|{“Mari Sumizora mencuri dokumen rumah sakit dan barang-barang lain, lalu melarikan diri.”}
+667|{“Gerak-geriknya banyak yang mencurigakan dan aku sedang menyelidikinya, tetapi dia keburu bertindak sebelum aku sempat menyodorkan bukti.”}
+668|{“Batu Bertuah itu pun tidak salah lagi ulah Mari Sumizora.”}
+669|Dia merangkai kata-kata dengan datar tanpa emosi. Mereka berempat mendengarkannya dengan pikiran melayang.
+670|Setelah menyampaikan itu, pria berjas putih meninggalkan kamar.
+671|Bu Malice mencuri Batu Bertuah.
+672|Bukti-bukti yang ditemukan di rumah sakit, dan kenyataan bahwa Bu Malice yang setiap hari ada di sana tiba-tiba menghilang, sudah lebih dari cukup untuk memercayai kata-kata itu.
+673|Pegasus milik Hare menghilang, Yuki tidak bisa menggunakan sihir lagi, Batu Bertuah milik Taiyo dan Hoshino dicuri... dan kini Bu Malice pun lenyap.
+674|Hari itu, mereka berempat tidur tanpa mengucapkan sepatah kata pun.
+675|Tak tak tak tak.
+676|Di ruang staf, pria berjas putih mengetik di keyboard, diterangi cahaya monitor.
+677|Di banyak layar, setiap sudut rumah sakit terlihat lewat kamera pengawas.
+678|Subjek No. 028 “Hare”
+679|Ilusi Pegasus menghilang.
+680|Berbagai bahan disiapkan di perpustakaan, dan subjek berhasil dibuat percaya bahwa Pegasus mati karena habis masa hidupnya.
+681|6 Juli. Berhasil lepas dari ilusi dengan selamat.
+682|Subjek No. 055 “Yuki”
+683|Mengalami ilusi bahwa ia bisa menggunakan sihir. Sudah diarahkan agar tidak pernah menggunakannya lagi, tetapi gagal.
+684|Beralih ke Rencana B. Rencana berjalan tanpa masalah, dan subjek berhasil dibuat percaya bahwa penyihir tidak bisa menggunakan sihir lagi pada usia 10 tahun.
+685|Subjek No. 099 “Hoshino”, Subjek No. 100 “Taiyo”
+686|Mengalami ilusi bersama. Menciptakan benda rekaan bernama Batu Bertuah.
+687|Pada ilusi bersama, cerita para subjek mudah saling bertentangan. Semua upaya di masa lalu untuk melepaskan subjek yang mengalami ilusi bersama berakhir dengan kegagalan.
+688|Kedua subjek berhasil dibuat percaya bahwa Batu Bertuah dicuri oleh Mari Sumizora.
+689|7 Juli. Berhasil lepas dari ilusi dengan selamat.
+690|Selesai mengetik, pria berjas putih mengembuskan napas panjang dan bersandar lemas di kursi.
+691|—Sesaat kemudian, suara ledakan menggelegar.
+692|Lanjut ke Bab Terakhir →
+693|Bab Terakhir “Anak-Anak dan Ilusi”
+694|Bab Terakhir “Anak-Anak dan Ilusi”
+695|Karena suara ledakan dan guncangan yang tiba-tiba, kalian terlonjak bangun.
+696|Bertanya-tanya apa yang terjadi, mereka berempat berlari ke lorong.
+697|Lampu-lampu dan benda lain berjatuhan dan lorong berantakan, tetapi bangunannya sendiri tampaknya masih utuh.
+698|Tercium sedikit bau hangus.\nMungkin ada yang terbakar di suatu tempat. Asal bau itu tidak diketahui, tetapi kalau begini terus, kemungkinan besar kalian semua akan mati.
+699|Di mana orang-orang dewasa?\nYang jelas, kalian harus bekerja sama dan keluar dari sini.
+700|Dalam beberapa hari ini kalian kehilangan begitu banyak hal, tetapi kalian adalah... keluarga.
+701|Mereka berempat memutuskan menjelajahi rumah sakit dan berusaha keluar.
+702|Dalam Bab Terakhir, kalian bisa keluar masuk semua tempat.
+703|Jelajahilah dengan berpindah bersama-sama ke tempat yang sama, dan temukan cara untuk keluar.
+704|Kalian boleh mulai dari ruangan mana pun.
+705|Bukti-bukti yang sudah kalian temukan sejauh ini (Bab 1 sampai Bab 3), seperti informasi khusus dan hasil penyelidikan, juga tercantum di bawah dan bisa kalian manfaatkan.
+706|Batas waktunya 10 menit. Dalam waktu itu, berundinglah bersama dan tentukan cara untuk keluar.
+707|Kamar Rawat
+708|Halaman Tengah
+709|Ruang Belajar
+710|Denah Rumah Sakit (dengan ruangan ???)
+711|[Bab 1: Daftar Bukti]
+712|Buku bergambar yang tua dan usang. Rasanya waktu kecil kami berempat pernah membacanya. Kisah seputar Batu Bertuah yang konon bisa mengabulkan permohonan apa pun.
+713|[Bab 2: Daftar Bukti]
+714|・Perpustakaan 1 “Tentang Penyihir”
+715|“Seorang penyihir hanya bisa menggunakan satu jenis sihir. Sihir adalah kemampuan bawaan yang tidak bisa dikuasai lewat latihan dan semacamnya. Suatu hari, kekuatan itu bisa bangkit secara tiba-tiba.”
+716|・Perpustakaan 2 “Tentang Penyihir 2”
+717|“Begitu berusia 10 tahun, penyihir tidak bisa menggunakan sihir lagi.”
+718|・Kamar Rawat 1 “Buku Harian Seseorang”
+719|Catatan harian yang ditulis di kertas yang tua dan usang. Tergeletak di bawah ranjang.
+720|“Tiba-tiba aku tidak bisa menggunakan sihir lagi. Kenapa, ya?”
+721|Di kertas itu tertulis “Miyabi”. Itu nama anak yang sudah lama sekali keluar dari rumah sakit.
+722|・Kamar Rawat 2 “Buku Harian Yuki 1”
+723|“Untuk pertama kalinya aku menggunakan sihir. Aku bisa bicara dengan Ibu yang belum pernah kutemui sekali pun. Dengan jiwa yang sama aku cuma bisa bicara sekali, jadi aku tidak bisa bertemu Ibu lagi. Tapi sekali saja pun aku senang.”
+724|・Kamar Rawat 3 “Buku Harian Yuki 2”
+725|“Seorang pria berjas putih bilang aku tidak boleh menggunakan sihir lagi, dan jangan pernah memberi tahu siapa pun bahwa aku bisa menggunakannya. Katanya akan gawat kalau sampai ketahuan. Kecuali benar-benar terpaksa, aku akan diam saja soal bisa menggunakan sihir...”
+726|・Ruang Arsip 1 “Rekam Medis: Yuki”
+727|Ruang arsip tidak terkunci, jadi kamu bisa masuk. Dokumen baru.
+728|“Pasien Yuki telah bangkit sebagai penyihir. Karena penyihir dianiaya, kita harus memintanya menyembunyikan bahwa dirinya penyihir.”
+729|・Ruang Arsip 2 “Rekam Medis: Hare”
+730|“Pasien Hare tampaknya disayangi hewan. Pegasus, yang biasanya sulit jinak pada manusia, akrab dengannya.”
+731|・Ruang Arsip 3 “Rekam Medis: Hoshino dan Taiyo”
+732|“Pasien Hoshino dan Taiyo punya tangan yang terampil dan bisa membuat apa saja. Masa depan mereka patut dinantikan.”
+733|[Bab 3: Daftar Bukti]
+734|・Ruang Staf: Ruang staf tidak terkunci. Di dalam tidak ada siapa-siapa, jadi kamu menyelinap masuk.
+735|Ada rak penyimpanan. Di sana ada berbagai perkakas seperti sekop, palu, dan linggis.
+736|Ada buku presensi. Pada 6 Juli, sepertinya staf yang masuk hanya “Kazu Honda” dan “Mari Sumizora”.
+737|Kazu Honda mungkin orang dewasa berjas putih yang ada kemarin.
+738|Memang, di papan nama di dadanya tertulis “Kazu Honda”.
+739|“Tentang Mari Sumizora: akhir-akhir ini barang di ruang staf sering hilang. Setelah meminta detektif menyelidiki Mari Sumizora, ternyata wanita itu menanggung utang dalam jumlah besar.”
+740|Ada banyak monitor, dan hanya satu yang menyala. Di situ terlihat rekaman kamera pengawas.
+741|Yang terlihat adalah kamar rawat, dan rekaman tanggal 6 Juli juga bisa ditonton.
+742|Pada 6 Juli dari pukul 12.00 sampai 17.00, tampaknya Hoshino tidak keluar dari kamar rawat.
+743|・Ruang Arsip: Ruang arsip tidak terkunci.
+744|Ruang arsip sudah diacak-acak. Catatan seseorang tergeletak di lantai.
+745|“Mari Sumizora mencuri dokumen dan melarikan diri. Mungkin ada kerugian lain juga.”
+746|Ruang arsip sudah diacak-acak. Di rak ada denah rumah sakit. Rupanya rumah sakit ini punya ruang bawah tanah. Tidak jelas dari mana jalan masuknya.
+747|・Perpustakaan: Ensiklopedia batu permata: buku baru. Kamu membuka halaman tentang Batu Bertuah. Batu berkilau cemerlang yang disebut Batu Bertuah. Batu ini hanya bisa tercipta ketika perajin kelas satu menghasilkan keajaiban.
+748|Konon bisa mengabulkan permohonan apa pun, tetapi itu hanya dongeng. Meski begitu, Batu Bertuah bernilai tinggi sebagai permata dan diperjualbelikan dengan harga mahal. Jika dijual, uangnya cukup untuk hidup bersenang-senang seumur hidup.
+749|...Setelah 10 menit berlalu, sepakatilah cara untuk keluar, lalu silakan lanjut.
+750|Kamar Rawat
+751|Kamar rawat keempat anak itu.
+752|Raknya roboh dan lampunya pecah.
+753|Untungnya, sepertinya tidak ada yang terluka.
+754|Di kamar rawat ada jendela yang menghadap halaman tengah, tetapi sama sekali tidak ada jendela yang bisa dipakai untuk keluar.
+755|[Mayat Kazu Honda]
+756|Pria berjas putih itu tewas tertimpa rak. Mungkin akibat guncangan tadi.
+757|[Monitor]
+758|Monitor yang banyak itu berjatuhan karena guncangan, dan semuanya rusak.
+759|[Dokumen]
+760|Raknya rusak, dan kertas-kertas bertuliskan “Dokumen Subjek” berserakan di lantai.
+761|Subjek No. 010 “Yuu”. Mengalami ilusi phoenix, meninggal.
+762|Subjek No. 011 “Miyabi”. Mengalami ilusi sihir, meninggal.
+763|[Pintu]
+764|Di bagian dalam ruang staf ada pintu. Namun, pintunya terkunci dan tidak bisa dibuka.
+765|Halaman Tengah
+766|Ada bagian terbuka sehingga langit bisa terlihat.
+767|Namun, atapnya terlalu tinggi, jadi mustahil keluar dari sini.
+768|Ruang Belajar
+769|Ruang belajar yang tadinya dikelilingi kaca.
+770|Semua kacanya pecah karena guncangan tadi.
+771|Di bagian dalam, ada pintu.
+772|...Pintunya tidak terkunci.
+773|???
+774|Dari denah rumah sakit di ruang arsip, mereka berempat menyadari adanya ruang bawah tanah dan mencari jalan menuju ke sana.
+775|Sejarah Bangunan yang ada di perpustakaan.\n“Bangunan apa pun didirikan berdasarkan perhitungan yang sempurna. Menarik jika kita memikirkan mengapa sebuah bangunan dibuat dengan susunan seperti itu.
+776|Di ruangan yang dibangun sangat kokoh, pasti ada sesuatu yang disembunyikan.”
+777|Kaca ruang belajar sudah pecah, dan kini ruangan di baliknya bisa dimasuki.
+778|Begitu masuk ke ruangan itu, mereka menemukan kejanggalan pada lantainya.
+779|Mereka teringat bahwa di rak penyimpanan ruang staf ada berbagai perkakas seperti sekop, palu, dan linggis, lalu mengangkutnya ke sana.
+780|Di luar ramai sekali. ...Firasat mereka tidak enak.
+781|Setelah mereka berempat bersama-sama membongkar lantai, ditemukan tangga yang mengarah ke bawah tanah.\nMenatap kegelapan yang entah menuju ke mana, mereka berempat, yang belum pernah keluar dari rumah sakit, merasa ragu.
+782|{“Larilah!”}
+783|—Terdengar suara Bu Malice.
+784|Tentu saja itu hanya perasaan mereka. Mereka menengok ke sekeliling, tetapi Bu Malice tidak ada.\nNamun, suara itu memberi mereka keberanian, dan mereka berempat memutuskan untuk menuruni tangga.
+785|Dengan hati-hati mereka menuruni tangga yang sangat, sangat panjang menuju kegelapan.
+786|—Suara keras menggema dari atas tanah. Dari suara itu, bisa ditebak bahwa rumah sakit telah runtuh.
+787|Tak tak tak tak
+788|Di ruang staf, pria berjas putih mengetik di keyboard, diterangi cahaya monitor.\nDi banyak layar, setiap sudut rumah sakit terlihat lewat kamera pengawas.
+789|—Aku ikut serta dalam penelitian iblis.
+790|Negaraku akan segera memulai perang. Untuk itu, dibutuhkan senjata yang lebih unggul dari negara lain.\nMenciptakan manusia berotak cemerlang demi mengembangkan senjata yang unggul. Itulah tugas yang diberikan kepadaku.
+791|...Memicu perkembangan abnormal pada otak besar, terutama lobus frontal, dan menciptakan “jenius” secara buatan.
+792|Kami mengoperasi anak-anak yang tidak tahu apa-apa, lalu membesarkan mereka menjadi jenius di rumah sakit ini.
+793|Semua demi negara. Hatiku sudah lama mati.
+794|Operasinya tampak berhasil, tetapi suatu hari ditemukan efek samping dari pembedahan otak.
+795|{“Pak Dokter, di halaman tengah ada peri!!!”}
+796|Menjelang usia 7 tahun, Subjek No. 001 “Akane” tiba-tiba mulai berkata begitu.\nWaktu aku pergi ke halaman tengah, tentu saja tidak ada yang seperti itu. Wajar, karena peri hanya ada di dalam dongeng.\nKetika kenyataan itu kusampaikan kepada Akane, dia memegangi kepalanya... dan meninggal.
+797|Subjek No. 002 “Masami”, Subjek No. 003 “Tamai”, Subjek No. 004 “Airi”.\nSemuanya melihat sesuatu yang tidak ada, dan begitu memahami bahwa hal itu tidak ada, mereka meninggal sambil memegangi kepala.
+798|Aku memutuskan menamai fenomena ini [Sindrom Ilusi].
+799|Anak-anak yang otaknya dioperasi, pada suatu hari, tiba-tiba mengalami ilusi. Mereka percaya bahwa sesuatu yang tidak ada itu ada.\nDan begitu memahami bahwa ilusi itu tidak ada, mereka mati.
+800|Aku menyusun rencana untuk melepaskan anak-anak dari ilusi mereka.\nRencana untuk membuat mereka percaya bahwa ilusi yang mereka lihat sungguh-sungguh ada, dan menghilang karena alasan lain.\nBerkali-kali aku gagal, dan banyak anak meninggal.
+801|...Aku sudah tidak bisa mundur lagi. Aku punya harga diri sebagai peneliti.
+802|Anak yang bertahan hidup hanya 4 orang.\nKarena jiwaku sudah kujual kepada iblis, kalau tidak berhasil pada seorang pun, aku benar-benar hanyalah seorang pembunuh.
+803|Subjek No. 028 “Hare”\nIlusi Pegasus menghilang.\nBerbagai bahan disiapkan di perpustakaan, dan subjek berhasil dibuat percaya bahwa Pegasus mati karena habis masa hidupnya.\n6 Juli. Berhasil lepas dari ilusi dengan selamat.
+804|Subjek No. 055 “Yuki”\nMengalami ilusi bahwa ia bisa menggunakan sihir. Sudah diarahkan agar tidak pernah menggunakannya lagi, tetapi gagal.\nBeralih ke Rencana B. Rencana berjalan tanpa masalah, dan subjek berhasil dibuat percaya bahwa penyihir tidak bisa menggunakan sihir lagi pada usia 10 tahun.\n6 Juli. Berhasil lepas dari ilusi dengan selamat.
+805|Subjek No. 099 “Hoshino”, Subjek No. 100 “Taiyo”\nMengalami ilusi bersama. Menciptakan benda rekaan bernama Batu Bertuah.\nPada ilusi bersama, cerita para subjek mudah saling bertentangan. Semua upaya di masa lalu untuk melepaskan subjek yang mengalami ilusi bersama berakhir dengan kegagalan.\nKedua subjek berhasil dibuat percaya bahwa Batu Bertuah dicuri oleh Mari Sumizora.\n7 Juli. Berhasil lepas dari ilusi dengan selamat.
+806|—Ilusi yang dilihat anak-anak menghilang begitu saja pada suatu hari, tanpa pertanda apa pun.
+807|Untuk mengantisipasinya, kupasang kamera pengawas di seluruh rumah sakit dan selalu kuawasi.
+808|Suatu hari Hare mengalami ilusi Pegasus, lalu tiba-tiba dia tidak bisa melihatnya lagi.\nAku sudah lebih dulu menyuruh orang membuat ensiklopedia tentang hal-hal yang tidak ada, seperti Ensiklopedia Hewan Gaib.
+809|Begitu itu terjadi, aku cukup menaruhnya di perpustakaan, dan anak-anak menyimpulkan sendiri bahwa Pegasus mati karena habis masa hidupnya.
+810|Yuki mendambakan sihir.
+811|Kukira cukup dengan melarangnya menggunakan sihir, tetapi dia sendiri mencoba menggunakannya.\nAgar dia tidak sadar bahwa sihir itu ilusi, kubuat dia menyimpulkan dan percaya bahwa pada usia 10 tahun sihir tidak bisa digunakan lagi.
+812|Dan yang merepotkan adalah ilusi bersama. Taiyo mengucapkan ilusi bahwa {“batunya bersinar”}, dan Hoshino pun jadi melihat hal yang sama. Dalam ilusi bersama, masing-masing membentuk apa yang mereka lihat dari bayangan yang samar, sehingga cerita mereka mudah saling bertentangan, dan sering kali mereka menyadari bahwa itu ilusi.
+813|Taiyo dan Hoshino memasukkan Batu Bertuah ke dalam kotak dan menyembunyikannya di halaman tengah, jadi tampaknya mereka tidak menyadari kejanggalan apa pun.
+814|Kubuat mereka menyimpulkan bahwa Mari Sumizora mencuri Batu Bertuah, dan mereka berhasil lepas dari ilusi bersama dengan selamat.
+815|Lalu—.
+816|Dengan hilangnya Mari Sumizora, masalah terbesar pun terselesaikan.
+817|Ilusi bersama yang dialami mereka berempat, [Mari Sumizora], telah menghilang.
+818|Seperti apa sosok Mari Sumizora yang terlihat di mata anak-anak itu?
+819|Nama wanita yang hanya ada di dalam ilusi anak-anak itu pun aku tidak tahu ditulis dengan huruf apa.
+820|Namun, hanya ketika membicarakan wanita itu, anak-anak terlihat sungguh bahagia.
+821|...Dengan ini, 4 orang jenius telah sempurna.
+822|Akan jadi seperti apa negara ini, dan dunia ini, mulai sekarang? Apakah yang kulakukan benar?
+823|Aku berharap ada harapan di masa depan anak-anak itu.
+824|Penutup “Malice dalam Ilusi”
+825|???
+826|Ruangan misterius di antara ruang staf dan ruang belajar.
+827|Lampu dan benda lainnya tidak rusak. Bisa ditebak bahwa ruangan ini dibangun sangat kokoh.
+828|Ada meja dan rak, tetapi sepertinya tidak ada benda yang berguna.
+829|Lantai ???
+830|Penutup “Malice dalam Ilusi”
+831|Perlahan dan hati-hati, mereka berempat turun ke bawah tanah.
+832|Tangga yang terasa tak berujung pun akhirnya habis.
+833|Rupanya ada aliran listrik di bawah tanah, karena lampu menyala di sana-sini.
+834|{Hare: “Sekarang kita harus bagaimana? Keluar dari rumah sakit saja aku belum pernah...”}\nHare bergumam cemas, dan suaranya menggema di lorong bawah tanah.
+835|{Yuki: “Tidak apa-apa. Kalau bersama Hare... kalau kita bersama, pasti bisa.”}\nDengan takut-takut Yuki melangkah menyusuri lorong bawah tanah.
+836|{Hoshino: “Ini di mana, ya? Apakah rumah sakit dan Bu Malice baik-baik saja...?”}\nHoshino berkata begitu sambil melihat ke arah Taiyo.
+837|{Taiyo: “Lupain aja orang kayak dia! Dia udah nyuri harta karun kita!!”}\nTaiyo meninggikan suara seolah teringat kembali.
+838|—Dari ujung lorong bawah tanah, terdengar suara langkah kaki.
+839|Itu pun bukan satu atau dua. Itu suara langkah kaki yang tampaknya berjumlah sepuluh orang.
+840|Naluri memperingatkan mereka untuk lari. Mereka mencari jalan untuk kabur dan melihat ke sekeliling, tetapi tidak ada jalan selain tangga yang tadi mereka lewati.
+841|Ada kotak terbuang yang sepertinya muat dimasuki anak kecil.\nTanpa berunding pun, Hare dan Yuki merasa bahwa itulah tindakan yang sewajarnya bagi yang lebih tua.
+842|Mereka mendorong Hoshino dan Taiyo masuk ke kotak, hanya berpesan, {“Jangan bersuara, apa pun yang terjadi,”} lalu menutup tutupnya.
+843|Beberapa detik kemudian, orang-orang berpakaian seperti tentara muncul di hadapan Hare dan Yuki.
+844|Taiyo dan Hoshino tidak bisa berbuat apa-apa, hanya gemetar di dalam kegelapan.
+845|2035: Fasilitas penelitian di suatu negara dibom.
+846|Fasilitas bawah tanah yang sangat luas ditemukan, dan dua subjek yang ada di sana (Hare dan Yuki) dibawa paksa oleh negara musuh.
+847|2036: Di fasilitas bawah tanah yang luas itu, Taiyo dan Hoshino menemukan fasilitas penelitian.
+848|2038: Mereka menguasai fasilitas penelitian bawah tanah dan terus memperluas ruang bawah tanah.
+849|2039: Perang Dunia Ketiga pecah.
+850|2042: Populasi dunia menjadi separuhnya.
+851|2044: Taiyo dan Hoshino merampungkan sebuah negara di bawah tanah.
+852|2045: Pabrik pengembangan senjata biologis dibom, dan virus menyebar.
+853|2046: Populasi dunia tinggal sepersepuluhnya.
+854|2047: Virus tidak juga melemah dan menjalar ke seluruh dunia.
+855|2048: Umat manusia yang tersisa pindah ke bawah tanah.
+856|2050: Semua pintu ke permukaan ditutup kecuali satu, dan tempat perlindungan bawah tanah diperluas.
+857|2070: “Hyperion”, menara yang menghubungkan ke permukaan, rampung.
+858|3000: Masa damai berlalu.
+859|3048:
+860|Berlanjut ke “Malice di Langit Berbintang”.
+861|Gambar rute bawah tanah dengan logo
+862|{“Sekarang kita harus bagaimana? Keluar dari rumah sakit saja aku belum pernah...”}\nHare bergumam cemas, dan suaranya menggema di lorong bawah tanah.
+863|{“Tidak apa-apa. Kalau bersama Hare... kalau kita bersama, pasti bisa.”}\nDengan takut-takut Yuki melangkah menyusuri lorong bawah tanah.
+864|{“Ini di mana, ya? Apakah rumah sakit dan Bu Malice baik-baik saja...?”}\nHoshino berkata begitu sambil melihat ke arah Taiyo.
+865|{“Lupain aja orang kayak dia! Dia udah nyuri harta karun kita!!”}\nTaiyo meninggikan suara seolah teringat kembali.
+866|Bahasa mereka tidak bisa dimengerti, tetapi sepertinya mereka tidak berniat mencelakai.\nPara tentara menahan mereka berdua, lalu pergi meninggalkan lorong bawah tanah.
+867|2035: Fasilitas penelitian di suatu negara dibom. Fasilitas bawah tanah yang sangat luas ditemukan, dan dua subjek yang ada di sana diamankan.
+868|2036: Dua subjek (Hare dan Yuki) bergabung dengan tim penelitian dan pengembangan senjata biologis.
+869|2044: Hare dan Yuki merampungkan virus.
+870|2045: Pabrik pengembangan senjata biologis dibom, dan virus menyebar.
+871|2048: Perekonomian di seluruh dunia berhenti total.
+872|2049: Di berbagai daerah di Jepang, muncul orang-orang yang memiliki antibodi terhadap virus.
+873|2050: Penduduk Jepang menjadi sekitar 100.000 orang.
+874|2100: Virus yang menjalar ke seluruh Jepang disebut “Malice” dan membuat udara bersinar ungu.
+875|2101: Manusia yang tersisa membangun permukiman di berbagai daerah di Jepang dan sedikit demi sedikit berkembang.
+876|2500: Penduduk Jepang mencapai 1 juta orang, dan dengan memanfaatkan ilmu pengetahuan peradaban lama, peradaban sedikit demi sedikit dipulihkan.
+877|2800: Di “Fukuoka”, “Osaka”, “Hokkaido”, “Nagoya”, dan “Tokyo”, masing-masing didirikan negara berdaulat.
+878|2850: Penduduk [Negara Tokyo], yang didirikan di bekas “Tokyo”, mencapai 200.000 orang.
+879|3000: Di [Negara Tokyo] dilakukan berbagai penelitian untuk membasmi “Malice” dan merebut kembali masa hidup manusia.
+880|Hasilnya, negara itu berkembang menjadi negara rasional yang mengkhususkan diri pada kekuatan ilmu pengetahuan.
+881|3048
+882|Berlanjut ke “Malice di Tengah Kehancuran”.
+883|Gambar rute permukaan dengan logo
+884|[Tanya Jawab]
+885|Tidak sampai bisa disebut ulasan, tapi ini penjelasan singkat tentang Malice dalam Ilusi.
+886|Isinya sekadar tambahan dan ditulis tanpa memedulikan suasana cerita, jadi silakan dibaca kalau berminat~.
+887|Tanya Jawab
+888|Skenario: Ibara Yugi
+889|Ilustrasi: Erisaki
+890|Kerja sama: Orange
+891|Terima kasih khusus: semua yang ikut uji coba permainan (tanpa gelar, urutan acak)
+892|Tamai, Zakuro, Manajer Miyabi, Nyanko
+893|Asuka, ATS, Tsumiki, Yuki
+894|SHO, Karakuro, Sogabe, Demi
+895|Shiro, Ugetsu, Shion, Hiroha Kanzashi
+896|Sebagai penutup.
+897|Terima kasih banyak telah memainkan murder mystery “Malice dalam Ilusi”.
+898|Di situs yang sama tersedia juga murder mystery gratis lainnya. Silakan dimainkan kalau berkenan!
+899|Selain itu, karena murder mystery hanya bisa dimainkan sekali, membocorkan isi cerita di media sosial dan semacamnya dilarang.
+900|Silakan baca [Setelah Murder Mystery Selesai] di bawah.
+901|Mulai dari sini promosi, ya!
+902|Kalau ada waktu, kami akan senang sekali kalau kalian mau membacanya.
+903|Dunia 1000 tahun setelah Malice dalam Ilusi.
+904|Kisah dunia bawah tanah dan permukaan, “Malice di Langit Berbintang” dan “Malice di Tengah Kehancuran”, sedang dipentaskan!
+905|Keduanya bisa dimainkan di tempat khusus murder mystery di seluruh Jepang, jadi silakan coba kalau berminat~.
+906|Malice di Langit Berbintang juga dijual dalam versi kemasan. Kami akan senang kalau kalian mendukungnya juga!
+907|Kabar terkini juga kami sampaikan lewat Twitter dan lainnya. Silakan ikuti kalau berkenan.
+908|Kalau ada yang mengirim kesan atau retweet, penulisnya bakal melompat kegirangan!
+909|Ibara Yugi
+910|[Setelah Murder Mystery Selesai]
+911|Lantai ???
+912|Saat memeriksa lantai, kamu menyadari ada rongga di bawahnya.
+913|Kalau ada perkakas, sepertinya lantai ini bisa dibongkar.
+914|—Suatu hari, pengetahuan jatuh dari langit.
+915|Jumlah pemain: 7 pemain + 1 game master, total 8 orang
+916|Durasi: 4 sampai 5 jam
+917|Tingkat kesulitan: untuk pemula
+918|Sedang dipentaskan di tempat khusus murder mystery di seluruh Jepang.
+919|Untuk versi kemasan, silakan cek BOOTH.
+920|Beli di sini
+921|Gambar 24
+922|—Langit tidak terlihat.
+923|Durasi: 4 jam
+924|Tingkat kesulitan: menengah sampai mahir
+925|Untuk kontrak lisensi pementasan dan semacamnya, silakan hubungi kami lewat formulir kontak.
+926|“Tanya Jawab Malice dalam Ilusi”
+927|“Tanya Jawab Malice dalam Ilusi”
+928|Pojok tanya jawab yang sebenarnya tidak ingin kutulis.
+929|Anggap saja bonus.
+930|T: Bagaimana caranya bisa sadar kalau Mari Sumizora itu ilusi?
+931|J: Kalau sadar kalian mati, jadi tidak bisa. Mari Sumizora adalah ilusi pertama yang dialami Hare, dan namanya pun karangan Hare. Yang lain mendengar kata-katanya dan percaya bahwa wanita itu ada.
+932|Karena itu, namanya hanya tersampaikan secara lisan, dan masing-masing membayangkan kanji (aksara) yang berbeda untuk “Sumizora Mari”. (Lihat lembar karakter Bab 1.)
+933|Kalau ada pemain jenius yang menyadarinya... dia mati!
+934|T: Bagaimana alur deduksi di Bab 3?
+935|J: Pada paruh pertama Bab 3, kalian mencari pelaku yang bisa mencuri Batu Bertuah dari halaman tengah.
+936|Untuk mencuri Batu Bertuah, pelaku harus mengambil sekop di kamar rawat dan pergi ke halaman tengah.
+937|Artinya: sendirian di kamar rawat → sendirian di halaman tengah.
+938|Pelakunya terbatas pada orang yang bisa melakukan itu.
+939|Kalau tindakan semua orang pada 6 Juli diperiksa dengan teliti, yang mungkin mencuri Batu Bertuah hanya Hoshino.
+940|Apa Hoshino sampai terpojok? Maaf, ya?
+941|T: Apa yang sebenarnya terjadi di paruh kedua Bab 3?
+942|J: Pada paruh pertama Bab 3, saat melihat kamera pengawas di ruang staf, Kazu Honda menyadari bahwa ilusi Batu Bertuah telah menghilang dan anak-anak sedang mencari pelakunya. Karena Taiyo yakin ada yang mencurinya, kalau Batu Bertuah tidak ada di dalam rumah sakit, mereka akan sadar bahwa itu ilusi.
+943|Maka Kazu Honda menyusun rencana untuk melimpahkan kejahatan itu kepada Mari Sumizora dan membuatnya seolah-olah wanita itu membawanya kabur. Dia buru-buru menyiapkan laporan penyelidikan dan lain-lain, membuka kunci ruang staf, mengacak-acak ruang arsip, lalu bersembunyi.
+944|T: Apakah benda yang disebut “baru” itu karena disiapkan oleh Kazu Honda?
+945|J: Betul. Semua bahan yang disiapkan Kazu Honda ditulis dengan kata “baru”.
+946|T: Bagaimana caranya bisa sadar kalau di bawah lantai ada tangga?
+947|J: Coba gulir [???] ke bawah!
+948|T: Apakah Pegasus itu ada?
+949|J: Tidak ada.
+950|T: Apakah sihir itu ada?
+951|J: Tidak ada.
+952|T: Apakah Batu Bertuah itu ada?
+953|J: Tidak ada.
+954|Setelah Murder Mystery Selesai
+955|□ Setelah murder mystery selesai
+956|Terima kasih atas permainannya! Waktunya sungguh menyenangkan!
+957|Seperti yang kalian tahu, murder mystery hanya bisa dimainkan sekali seumur hidup.
+958|Karena itu, membocorkan isi cerita di media sosial dan semacamnya akan merampas keseruan pemain lain.
+959|× Panduan spoiler: yang tidak boleh ditulis.
+960|Pada dasarnya, isi permainan tidak boleh ditulis.
+961|Kalimat seperti “Aku jadi pelakunya” tentu saja tidak boleh, tetapi informasi “Kami tidak berhasil menemukan pelakunya” pun termasuk spoiler.
+962|Sifat media sosial membuat tulisan para peserta tampil secara langsung saat itu juga.
+963|Dari tulisan itu, orang jadi tahu bahwa karakter pemain yang menulisnya bukan pelaku. Jadi, berhati-hatilah juga dengan tulisan semacam itu.
+964|Bahkan fakta bahwa “ada pelakunya” pun bisa menjadi spoiler, jadi lebih aman kalau kalian tidak menulis apa pun tentang pelaku!
+965|〇 Panduan spoiler: yang boleh ditulis.
+966|“Dunia ceritanya keren!” “Murder mystery memang paling seru!” “Aku rekomendasikan buat semuanya~”
+967|“Murder mystery memang paling seru♪” “Aku suka banget Ibara Yugi!”
+968|Terlalu hati-hati soal spoiler mungkin terasa kaku, tetapi hal-hal seperti ini boleh kalian tulis sepuasnya!
+969|Karena sifat permainan murder mystery, isi skenario sama sekali tidak boleh dibocorkan.
+970|Itulah sebabnya, cerita dari mulut ke mulut dari kalian yang sudah bermain adalah promosi terbaik.
+971|Kalau kalian menikmatinya, kami akan sangat terbantu jika kalian menulis di Twitter dan lainnya dengan tagar #イバラユーギ atau dengan nama skenario yang kalian mainkan sebagai tagar.
+972|Terima kasih telah memainkan murder mystery.
+973|Kalau aku bisa sedikit saja membantu kisah yang kalian ciptakan, kalau aku bisa menjadi salah satu teman kalian, sebagai penulis skenario aku pun merasa senang.
+974|Sampai jumpa lagi di kisah berikutnya.
+975|[Ibara Yugi]
+976|[Bab 1: Daftar Bukti]
+977|[Bab 2: Daftar Bukti]
+978|[Bab 3: Daftar Bukti]

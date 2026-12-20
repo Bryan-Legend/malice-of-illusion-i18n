@@ -1,0 +1,355 @@
+# Dutch translation, part 1 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | text
+#
+#
+#
+#
+#
+#
+#
+0|Murder mystery “Malice van de illusie”
+1|Hoofdbeeld van Malice van de illusie met logo
+2|Murder mystery “Malice van de illusie”
+3|Aantal spelers: precies 4, geen GM (spelleider) nodig.
+4|Speelduur: ongeveer 2 uur en 30 minuten
+5|Een murder mystery die geschikt is voor beginners en voor wie dit nog nooit heeft gespeeld.
+6|Met een app om mee te bellen (WhatsApp, Discord enz.) kun je met alleen een smartphone meespelen.
+7|Spelen jullie zonder GM, laat dan één persoon het spel begeleiden.
+8|Als alle spelers deze pagina open hebben, raden we aan om eerst hieronder “Voordat je aan een murder mystery begint” te lezen. Dan verloopt het spel soepeler.
+9|[Voordat je aan een murder mystery begint]
+10|Witte muren en plafonds, een lange gang.
+11|Doorzichtig glas, volwassenen in witte jassen, kille blikken.
+12|Een kale, steriele kamer met vier bedden.
+13|... Juf Malice.
+14|— Voor de kinderen was dat de hele wereld.
+15|[Malice van de illusie]
+16|(De personages)
+17|“Hare”
+18|11 jaar, jongen. De oudste van het ziekenhuis. Te herkennen aan zijn zwarte krullen.
+19|“Yuki”
+20|10 jaar, meisje. Slim, en bij toetsen altijd de beste.
+21|“Hoshino”
+22|9 jaar, meisje. De jongste, maar beleefd en volwassen voor haar leeftijd. Heel handig.
+23|“Taiyo”
+24|9 jaar, jongen. Een energieke jongen die handig is en graag dingen maakt.
+25|Bepaal in overleg wie van jullie welk van deze 4 personages speelt.
+26|Zijn jullie eruit? Ga dan verder.
+27|Hare
+28|Yuki
+29|Hoshino
+30|Taiyo
+31|Ga verder →
+32|Voordat je aan een murder mystery begint
+33|□ Wat is een murder mystery?
+34|In een murder mystery gaat er iemand dood, of er wordt iets gestolen, of er is iets heel anders aan de hand. Hoe dan ook: er gebeurt waarschijnlijk iets wat om opheldering vraagt.
+35|Ieder van jullie speelt een personage dat bij die gebeurtenis betrokken is.
+36|We zeggen wel “spelen”, maar het is niet zo moeilijk dat je helemaal in je personage moet opgaan!
+37|Doe het op de manier die jou het beste ligt. Wat zou ik doen als ik dit personage was?
+38|We hopen dat je het zo ontspannen aanpakt.
+39|Een murder mystery is bovendien een spel dat je maar één keer in je leven kunt spelen.
+40|Daarom zijn er een paar dingen om op te letten, zodat je er zo veel mogelijk plezier aan beleeft.
+41|・Ten eerste: maak zo min mogelijk meta-opmerkingen.
+42|Meta, wat is dat? Simpel gezegd: “redeneren op basis van iets anders dan de informatie die in het verhaal voorkomt”.
+43|Bijvoorbeeld: “Jij stelt zo veel vragen aan de GM, dus jij bent de dader!” of “Jij deed lang over het lezen van je personageblad, dus jij bent de dader!”
+44|Met zulke redeneringen dus meteen je conclusie trekken.
+45|Dat zulke gedachten in je opkomen, is niet te vermijden. Maar als je ze als redenering aan de andere spelers voorlegt, bederft dat het plezier. Houd ze dus zo veel mogelijk voor jezelf.
+46|Lees ook de informatie op je personageblad niet letterlijk voor.
+47|Wat op je personageblad staat, zijn jullie herinneringen.
+48|Zeg niet “Het staat hier!”, maar vertel het de anderen zo veel mogelijk in je eigen woorden.
+49|・Ten tweede: word niet emotioneel.
+50|In een murder mystery moet er soms gelogen worden. Het is dus onvermijdelijk dat je anderen verdenkt of zelf verdacht wordt.
+51|Bedenk allemaal dat het maar een spel is. Probeer niet te schreeuwen, niet tegen anderen uit te vallen, anderen niet bot af te wijzen en niets te doen wat een naar gevoel geeft.
+52|Ook als je je stem verheft omdat het bij je rol hoort, kunnen de anderen niet weten of het gespeeld is.
+53|Het is aardig om het even aan te kondigen: “Ik ga nu schreeuwen, maar het is gespeeld!”
+54|・En tot slot: heb plezier.
+55|Geen meta-opmerkingen! Niet emotioneel worden! Zo’n rij verboden voelt misschien stijf, maar het zijn allemaal adviezen om er meer plezier aan te beleven.
+56|Misschien komen jullie tegenover elkaar te staan, verdenk je anderen of word je zelf verdacht, en misschien denk je achteraf: dat heb ik verknald!
+57|Maar mislukken bestaat niet in een murder mystery.
+58|Alles bij elkaar is het “één verhaal” dat jullie samen maken, dat maar één keer gebeurt en dat anders is dan alle andere.
+59|Jullie maken samen hetzelfde verhaal, dus geniet ervan!
+60|Inleiding
+61|[Spelregels]
+62|Dit zijn de spelregels van de murder mystery “Malice van de illusie”.
+63|In principe hoef je alleen de aanwijzingen op elke pagina te volgen, dan gaat het vanzelf goed.
+64|Iedereen mag vrij liegen, maar laat onnodige leugens achterwege.
+65|Probeer ook mee te leven met de gevoelens van je personage. Dan is het spel nog leuker.
+66|Misschien heb je nog andere vragen, maar hoe het werkt, merk je vanzelf tijdens het spelen. Geniet van dit verhaal, dat je maar één keer kunt beleven.
+67|Controleer nu allemaal nog een keer welk personage je gekozen hebt. Open dan het blad van je eigen personage, vergis je daarbij absoluut niet, en lees het goed door.
+68|Personagebladen gaan open in een klein apart venster. Je kunt ze ook in een ander tabblad openen. Je mag je blad altijd en zo vaak je wilt teruglezen.
+69|Kom hier terug als je je personageblad uit hebt.
+70|De leestijd is ongeveer 5 minuten.
+71|Is iedereen klaar met lezen? Ga dan onderaan verder met “Ga verder”.
+72|Personageblad “Hare”
+73|Personageblad “Taiyo”
+74|Personageblad “Yuki”
+75|Personageblad “Hoshino”
+76|Hoofdstuk 1: Hare
+77|“Hare”
+78|Personageblad
+79|Weet je zeker dat jij Hare bent? Scrol dan naar beneden.
+80|“Hare”
+81|Ik ben Hare, 11 jaar. Ik schijn de oudste van dit ziekenhuis te zijn.
+82|Er waren hier ook veel andere kinderen van ongeveer mijn leeftijd, maar die zijn allemaal ontslagen uit het ziekenhuis.
+83|Met de drie bij mij op zaal, Yuki, Hoshino en Taiyo, ben ik al jaren samen.
+84|Yuki is een meisje dat één jaar jonger is dan ik. Ze is een uitblinker, en hoewel ze jonger is, zijn haar beoordelingscijfers hoger dan de mijne.
+85|Hoshino en Taiyo zijn allebei 9. Van die twee, die 2 jaar jonger zijn dan ik, verlies ik het qua beoordelingscijfers natuurlijk niet.
+86|Maar ze zijn allebei heel handig. Van de papiertjes die we krijgen, vouwen ze verbazingwekkend fijne dingen.
+87|... Er is iets wat ik voor iedereen geheimhoud. Ik heb stiekem afspraakjes met een Pegasus op de binnenplaats.
+88|Een Pegasus is een dier dat op een paard lijkt, met witte vleugels en een hoorn. Ongeveer 3 jaar geleden lag hij uitgeput op de binnenplaats en heb ik hem geholpen.
+89|Als ik daarna alleen op de binnenplaats was, kwam hij af en toe uit de lucht naar me toe.
+90|Ik sluip ook steeds vaker ’s nachts de zaal uit om op de binnenplaats de Pegasus te zien.
+91|Praten kan ik natuurlijk niet met de Pegasus, maar ik heb het gevoel dat hij niet meer zou komen als ik het iemand vertelde. Daarom heb ik het altijd geheimgehouden.
+92|De volwassenen kijken ons allemaal aan met kille ogen, als machines.
+93|Maar er was ook één volwassene die anders was. Juf Mari Sumizora (炭空マリ), die ons begeleidt.
+94|Anders dan de andere volwassenen wordt ze meteen boos als we iets doen: “Dat mag je toch niet doen!”
+95|Toevallig zag ik in een Engels woordenboek het woord “malice” staan. Dat schijnt kwaadaardigheid te betekenen.
+96|Met z’n vieren moesten we lachen: “Dat is juf Sumizora, die is altijd boos!”
+97|Zo kwamen we van “Mari Sumizora → Mari-Su → Malice” op de naam juf Malice, en zo zijn we haar gaan noemen.
+98|Als we haar zo noemen waar ze bij is, wordt ze trouwens altijd boos.
+99|Sinds ongeveer een week komt de Pegasus niet meer naar me toe.
+100|Dat is nog nooit gebeurd. Zou er iets aan de hand zijn?
+101|Als de Pegasus in de problemen zit, wil ik hem helpen. Ook als ik hem daarna nooit meer kan zien.
+102|... Ik ga het er met de anderen over hebben. Yuki, Hoshino en Taiyo helpen me vast en zeker.
+103|(Doel)
+104|Zoek uit waarom de Pegasus verdwenen is.
+105|[Unieke informatie]
+106|・Gids “Over het ziekenhuis”
+107|Een nieuw boek. Het gaat over dit ziekenhuis.
+108|“Een ziekenhuis dat is opgericht voor kinderen die op jonge leeftijd hun ouders hebben verloren. Hier kunnen ook kinderen zonder geld behandeld worden.”
+109|・Prentenboek “Het meisje en de magie”
+110|Een oud en versleten prentenboek. Volgens mij hebben we het met z’n vieren gelezen toen we klein waren. Het is het verhaal van een meisje dat ervan droomt magiër te worden.
+111|Een magiër kan maar één soort magie leren. Het verhaal gaat over het meisje dat worstelt met de vraag welke magie ze zal leren.
+112|Hoofdstuk 1: Taiyo
+113|“Taiyo”
+114|Weet je zeker dat jij Taiyo bent? Scrol dan naar beneden.
+115|Ik ben Taiyo, 9 jaar! Hoshino is even oud, maar ik ben 2 maanden eerder geboren, dus Hoshino is de jongste.
+116|Er waren hier ook een heleboel andere kinderen van onze leeftijd, maar die zijn allemaal uit het ziekenhuis ontslagen.
+117|Met de drie bij mij op zaal, Hare, Yuki en Hoshino, ben ik al samen sinds we geboren zijn.
+118|Hare is de oudste, 11. Hij is net een grote broer: aardig, slim, en als ik ergens mee zit, helpt hij me altijd.
+119|Yuki is 10. Ze is echt superknap, en ook nog een genie dat altijd het hoogste beoordelingscijfer haalt. Daar mag Hoshino best een voorbeeld aan nemen.
+120|Hoshino en ik zijn even oud... nou ja, ik ben dus ouder, hè? Maar qua leeftijd zijn we gelijk, dus we spelen vaak samen.
+121|Ze is superhandig. Als we samen origami doen, komt ze met de gaafste dingen aanzetten.
+122|Ik vind dingen maken ook het allerleukst, dus met Hoshino spelen is tof. ... Niet dat ik haar leuk vind of zo, hoor.
+123|... Hare zit de laatste tijd ergens mee, lijkt het. Soms kijkt hij omhoog naar de lucht en zucht hij.
+124|Zou er iets gebeurd zijn? Als hij wat aan me heeft, sta ik altijd klaar!
+125|De volwassenen kijken ons allemaal aan met kille ogen, als machines. Ik ben het wel gewend, hoor.
+126|Maar er is ook één rare volwassene. Juf Mari Sumizora (隅空マリ), die ons begeleidt.
+127|Anders dan de andere volwassenen wordt ze meteen boos als we iets doen: “Dat mag je toch niet doen!”
+128|Hare vertelde ons: “Ik zag in een Engels woordenboek het woord ‘malice’ staan. Dat schijnt kwaadaardigheid te betekenen.”
+129|Met z’n vieren moesten we lachen: “Dat is juf Sumizora, die is altijd boos!” Zo kwamen we van “Mari Sumizora → Mari-Su → Malice” op de naam juf Malice, en zo zijn we haar gaan noemen.
+130|Als we haar zo noemen waar ze bij is, krijgen we trouwens nog meer op onze kop.
+131|— Op een dag kwam Hare met een somber gezicht naar ons drieën toe, want hij wilde iets bespreken.
+132|“Eigenlijk is er iets wat ik voor jullie geheim heb gehouden.”
+133|Wat zou het zijn? Heeft het te maken met waar hij de laatste tijd mee zit?
+134|“Ik had stiekem afspraakjes met een Pegasus op de binnenplaats. Maar de laatste tijd komt hij niet meer... Als de Pegasus in de problemen zit, wil ik hem helpen. Ik wil weten wat er gebeurd is. Willen jullie me helpen?”
+135|Ik snap het niet helemaal, maar als Hare ergens mee zit, help ik natuurlijk!
+136|Laat dat maar aan mij over!
+137|(Doel)
+138|Zoek uit waarom de Pegasus verdwenen is.
+139|・Bibliotheek: De geschiedenis van bouwwerken
+140|“Elk gebouw wordt gebouwd op basis van perfecte berekeningen. Het is boeiend om te bedenken waarom het juist zo in elkaar zit.
+141|In een kamer die bijzonder stevig gebouwd is, zal wel iets verborgen zijn.”
+142|・Prentenboek “De jongen en het hemelpaard”
+143|Een oud en versleten prentenboek. Volgens mij hebben we het met z’n vieren gelezen toen we klein waren. Het is het verhaal van een jongen die een gewonde Pegasus helpt en vrienden met hem wordt.
+144|De scène waarin hij op de rug van de Pegasus door de lucht vliegt, daar droomden we allemaal van.
+145|Hoofdstuk 1: Yuki
+146|“Yuki”
+147|Weet je zeker dat jij Yuki bent? Scrol dan naar beneden.
+148|Ik ben Yuki, 10 jaar. In dit ziekenhuis hoor ik bij de oude garde.
+149|Er waren hier ook veel andere kinderen van ongeveer mijn leeftijd, maar die zijn allemaal ontslagen uit het ziekenhuis.
+150|Met de drie bij mij op zaal, Hare, Hoshino en Taiyo, ben ik al jaren samen.
+151|Hare is een lieve jongen die één jaar ouder is dan ik. Als ik ergens mee zit, helpt hij me altijd.
+152|Hoshino en Taiyo zijn allebei 9. Ze zijn heel handig, en van de papiertjes die we krijgen, vouwen ze verbazingwekkend fijne dingen. Zouden ze later iets gaan doen met dingen maken?
+153|Leren is het enige waar ik goed in ben. Mijn beoordelingscijfers zijn altijd de hoogste, maar verder heb ik geen talenten.
+154|... Hare doet de laatste tijd vreemd. ’s Nachts sluipt hij in zijn eentje de zaal uit, en zo.
+155|Maar Hare zegt er niets over, en er zelf naar vragen vind ik ook maar gênant. Dus doe ik alsof ik niets merk.
+156|Hare helpt mij altijd. Als hij in de problemen zit, wil ik hem helpen.
+157|Maar hij lijkt er op de een of andere manier plezier in te hebben, dus in de problemen zit hij zo te zien niet.
+158|De volwassenen kijken ons allemaal aan met kille ogen, als machines.
+159|Maar er was ook één volwassene die anders was. Juf Mari Sumizora (住空マリ), die ons begeleidt.
+160|Anders dan de andere volwassenen wordt ze meteen boos als we iets doen: “Dat mag je toch niet doen!”
+161|Hare vertelde ons: “Toevallig zag ik in een Engels woordenboek het woord ‘malice’ staan. Dat schijnt kwaadaardigheid te betekenen.”
+162|Met z’n vieren moesten we lachen: “Dat is juf Sumizora, die is altijd boos!” Zo kwamen we van “Mari Sumizora → Mari-Su → Malice” op de naam juf Malice, en zo zijn we haar gaan noemen.
+163|Als we haar zo noemen waar ze bij is, wordt ze trouwens altijd boos. Een boze juf Malice is eng, maar ze kijkt ons met haar mooie zwarte ogen recht aan.
+164|— Op een dag kwam Hare met een somber gezicht naar ons drieën toe, want hij wilde iets bespreken.
+165|Ik wist het al, maar ik luister alsof ik van niets weet.
+166|Zo te horen probeert Hare weer eens iemand te helpen. Hare helpt mij altijd, dus ik wil Hare helpen.
+167|Natuurlijk doe ik mee.
+168|・Briefje “Feniks”
+169|Een oud en versleten briefje. Toen ik in de bibliotheek een boek opensloeg, zat er een briefje in.
+170|“De feniks is ineens weg. Zou daar een reden voor zijn? Ik ga het uitzoeken.”
+171|Op het briefje stond de naam “Yuu”. Zo heette een kind dat 4 jaar geleden uit het ziekenhuis is ontslagen.
+172|・Medisch boek “De behandeling van fabeldieren”
+173|Een nieuw medisch boek. Er staat in hoe je allerlei dieren behandelt. Toen ik de bladzijde over de Pegasus opsloeg, stond daar iets over de Pegasus.
+174|“De Pegasus wordt niet ziek. Ook zijn genezend vermogen is groot: de meeste verwondingen geneest hij in een oogwenk, dus behandeling is niet nodig.”
+175|Hoofdstuk 1: Hoshino
+176|“Hoshino”
+177|Weet je zeker dat jij Hoshino bent? Scrol dan naar beneden.
+178|Ik ben Hoshino en ik ben 9 jaar. Ik ben de jongste van het ziekenhuis.
+179|Er waren hier ook veel andere kinderen van ongeveer mijn leeftijd, maar die zijn allemaal uit het ziekenhuis ontslagen. Ik mis ze wel.
+180|Met de drie bij mij op zaal, Hare, Yuki en Taiyo, ben ik altijd al samen.
+181|Hare is de oudste, hij is 11. Hij is lief en je kunt op hem bouwen, net als op een grote broer.
+182|Yuki is 10 en is net een grote zus. Ze is ontzettend slim en heeft altijd het hoogste beoordelingscijfer.
+183|Vergeleken met die twee is Taiyo nog maar een kind. We zijn allebei 9 en schelen maar een paar maanden, en toch doet hij heel gewichtig omdat hij ouder is dan ik.
+184|Al is hij wel handig en doet hij samen met mij origami. Hij heeft natuurlijk ook heel veel goede kanten.
+185|... Hare doet de laatste tijd vreemd. Hij zit steeds te staren en kijkt alleen maar omhoog naar de lucht.
+186|Misschien vindt hij het lastig om op mij te leunen omdat ik jonger ben. Maar Hare, Yuki en Taiyo zijn al bij me sinds mijn geboorte. Voor mij zijn ze als familie.
+187|Als hij ergens mee zit, wil ik hem graag helpen.
+188|De volwassenen kijken ons allemaal aan met kille ogen, als machines.
+189|Maar er is ook één volwassene die anders is. Juf Mari Sumizora (澄空マリ), die ons begeleidt.
+190|Anders dan de andere volwassenen wordt ze meteen boos als we iets doen: “Dat mag je toch niet doen!”
+191|Hare vertelde ons: “Ik zag in een Engels woordenboek het woord ‘malice’ staan. Dat schijnt kwaadaardigheid te betekenen.”
+192|Met z’n vieren moesten we lachen: “Dat is juf Sumizora, die is altijd boos!” Zo kwamen we van “Mari Sumizora → Mari-Su → Malice” op de naam juf Malice, en zo zijn we haar gaan noemen.
+193|Als we haar zo noemen waar ze bij is, wordt ze trouwens altijd boos.
+194|Ik had al zo’n vermoeden, maar ik durfde er niet goed naar te vragen. Dus ik was echt blij dat hij er met ons over kwam praten.
+195|Als iemand van ons in de problemen zit, wil ik natuurlijk helpen. Dat spreekt vanzelf.
+196|・Prentenboek “Wensen en de Steen der Wijzen”
+197|Een oud en versleten prentenboek. Volgens mij hebben we het met z’n vieren gelezen toen we klein waren.
+198|Het verhaal draait om de Steen der Wijzen, waarvan gezegd wordt dat hij elke wens vervult.
+199|Een vertelling die knap laat zien wat voor wensen er allemaal zijn en waar ze uiteindelijk toe leiden, en ook de mooie en de lelijke kanten van mensen.
+200|・Naslagwerk “Encyclopedie van fabeldieren”
+201|Een nieuw naslagwerk. Er staan allerlei dieren in. Toen ik de bladzijde over de Pegasus opsloeg, stond daar iets over de Pegasus.
+202|“De Pegasus is een wezen met een kort leven: na ongeveer 3 jaar is zijn levensduur ten einde. Opdat degenen voor wie hij zijn hart heeft geopend niets van zijn dood merken, heeft hij de gewoonte weg te vliegen naar een plek waar niemand hem ziet, om daar stil in te slapen.”
+203|Hoofdstuk 1 “Hare en de Pegasus”
+204|Hoofdstuk 1 “Hare en de Pegasus”
+205|— 6 juli 2035. Vroeg in de ochtend.
+206|De ochtendzon schijnt het ziekenhuis binnen en de 4 kinderen worden wakker. Hare begint te praten, en de sfeer is wat ernstiger dan anders.
+207|{“Misschien is er iets met de Pegasus gebeurd. Wat moet ik doen?”}
+208|Als Hare ergens mee zit, willen ze hem natuurlijk helpen.
+209|Maar de 4 zijn sinds hun geboorte in het ziekenhuis opgegroeid en weten bijna niets over Pegasussen.
+210|Gelukkig heeft dit ziekenhuis een bibliotheek met allerlei boeken.
+211|Zoek informatie over de Pegasus en ontdek de oorzaak.
+212|In hoofdstuk 1 kunnen jullie boeken lezen in de bibliotheek.
+213|De boeken die ieder van jullie in de bibliotheek heeft gelezen, staan onder het kopje [Unieke informatie].
+214|Hoofdstuk 1 is om te oefenen. Wissel zo veel mogelijk alle informatie uit en raak eraan gewend om te praten.
+215|In hoofdstuk 1 is alleen groepsoverleg toegestaan (iedereen praat samen). Bespreek wat er met de Pegasus gebeurd is.
+216|Hoofdstuk 1 begint nu. Jullie hebben 7 minuten.
+217|... Zijn de 7 minuten om? Ga dan verder.
+218|{“Hé! Wat doen jullie daar? Jullie mogen toch niet zomaar de bibliotheek in!”}
+219|— Dat is de stem van juf Malice!
+220|De 4 proberen haastig weg te komen, maar ze kunnen natuurlijk nergens heen en worden zo gevonden.
+221|{Hare: “Juf Ma... ri! Het spijt me, ik heb ze gevraagd om me te helpen. Zij kunnen er niets aan doen!”}
+222|Hare boog zijn hoofd en bood zijn excuses aan.
+223|{Yuki: “Juf Ma... ri. Hare zat ergens mee en ik wilde hem helpen. Ik ben net zo goed zonder toestemming de bibliotheek in gegaan.”}
+224|Ook Yuki biedt eerlijk haar excuses aan.
+225|{Hoshino: “Juf Ma... ri. Straks mag u boos op ons worden, maar wilt u alstublieft eerst naar Hare luisteren?”}
+226|Ook Hoshino ging keurig rechtop staan en boog haar hoofd.
+227|{Taiyo: “Juf Malice... eh nee, juf Mari!! Ik smeek het u ook!! Hare zit in de problemen!”}
+228|Taiyo vouwt zijn handen samen en smeekt.
+229|Juf Malice kijkt naar de 4, glimlacht even en begint te praten alsof ze dat wil verbergen.
+230|{“Wie is hier Malice? Straks schrijven jullie een strafopstel, begrepen? ... Maar goed, laten we eerst horen wat Hare te vertellen heeft.”}
+231|Dat de Pegasus weg is. Dat een Pegasus niet gewond en niet ziek raakt. Dat er ongeveer 3 jaar voorbij was sinds Hare de Pegasus voor het eerst ontmoette... Dat een Pegasus ongeveer 3 jaar leeft en in stilte sterft, zodat niemand het merkt.
+232|Uit wat de 4 in de bibliotheek hadden opgezocht, was het antwoord al duidelijk.
+233|Maar ze willen er niet aan, en in het vertrouwen dat juf Malice een mooier antwoord heeft, vragen ze het haar.
+234|Juf Malice schudt stil haar hoofd en zegt tegen Hare: {“Laten we een graf maken voor de Pegasus, goed?”}
+235|Hare is slim, dus hij begrijpt natuurlijk wat juf Malice bedoelt, maar zonder iets te antwoorden rende hij weg.
+236|Hoofdstuk 2 “Yuki en de laatste magie”
+237|Hoofdstuk 2 “Yuki en de laatste magie”
+238|In hoofdstuk 2 krijgt iedereen een volgend personageblad.
+239|Open het blad van je eigen personage en lees het goed door.
+240|Personagebladen gaan open in een klein apart venster. Je kunt ze ook in een ander tabblad openen. Je mag je blad altijd en zo vaak je wilt teruglezen.
+241|Hoofdstuk 2: Hare
+242|Overmand door mijn gevoelens ben ik de bibliotheek uit gestormd en teruggegaan naar de zaal. Ik heb een beetje gehuild en ben nu wat rustiger.
+243|De anderen komen terug op de zaal. “Sorry van daarnet”, zei ik, en ik glimlachte zo gewoon mogelijk.
+244|Na een tijdje komt een volwassene in een witte jas ons ophalen.
+245|“Het is tijd”, kregen we op kille toon te horen, en we gingen naar de studiezaal. Zoals altijd leren we in een zaal met glas rondom, bewaakt door volwassenen in witte jassen. Zo gaat het al zolang we ons herinneren, en voor ons is het “normaal”.
+246|Prettig is deze omgeving niet, maar het leren zelf vind ik niet vervelend.
+247|Juf Malice is streng en vaak boos, maar anders dan de andere volwassenen kijkt ze ons niet met kille ogen aan vanachter het glas.
+248|Ze behandelt ons als mensen, net als zijzelf.
+249|— Een dag als alle andere loopt ten einde.
+250|Wij vieren op zaal kunnen het goed met elkaar vinden. We zijn net een echt gezin.
+251|De nacht wordt stil. Ik kon niet slapen en sloop de kamer uit.
+252|... De Pegasus is aan het eind van zijn leven gekomen en gestorven.
+253|Dat begrijp ik nu, en ik kan de anderen niet nog ongeruster maken. Maar ik wilde nog één keer naar de nachthemel kijken en afscheid nemen. Ik ga naar de binnenplaats en kijk in gedachten omhoog.
+254|“Hare, gaat het?”
+255|Ineens hoorde ik een stem. Ik draaide me om en daar stond Yuki.
+256|“Ja, dank je, Yuki. Het gaat wel weer.”
+257|Dus ik heb haar toch ongerust gemaakt. Ik zeg het met de beste glimlach die ik heb.
+258|— Yuki stond op alsof ze een besluit had genomen. Ze kijkt me recht aan en begint te praten.
+259|“... Hare, ik heb het altijd geheimgehouden, maar eigenlijk kan ik magie gebruiken.”
+260|Magie? Daar heb ik van gehoord, maar echt? Voor ik het kan vragen, praat Yuki verder.
+261|“Het is magie waarmee je één keer kunt praten met een mens of dier dat dood is. In de wereld buiten het ziekenhuis schijnen magiërs vervolgd te worden, en de volwassenen hadden gezegd dat ik het aan niemand mocht vertellen. Maar ik zag hoeveel verdriet je had en ik hield het niet meer uit...”
+262|Yuki keek zo ernstig dat ik haar woorden wilde geloven.
+263|Als ik nog één keer met de Pegasus kan praten, wil ik hem “dank je wel” zeggen.
+264|Yuki zegt iets op wat op een spreuk lijkt.
+265|... Ze herhaalt het keer op keer, maar er gebeurt niets.
+266|“... Laat maar, Yuki.”
+267|Yuki kan er niets aan doen, dat weet ik. Ze probeerde me te troosten. Maar ik kon haar die leugen niet vergeven.
+268|Ik keek haar boos aan en verliet de binnenplaats.
+269|Om de een of andere reden stonden Hoshino en Taiyo op de gang, maar ik was echt niet in de stemming om iets te zeggen en ging rechtstreeks terug naar de zaal.
+270|Hoofdstuk 2: Yuki
+271|Hare rende de bibliotheek uit. Hare is nu eenmaal de oudste. Hij wil vast niet dat iedereen zijn tranen ziet.
+272|Toen we iets later terugkwamen op de zaal, lachte Hare alsof er niets anders was dan anders: “Sorry van daarnet.”
+273|Na een tijdje komt een volwassene in een witte jas ons ophalen.
+274|“Het is tijd”, kregen we op kille toon te horen, en we gingen naar de studiezaal. Zoals altijd leren we in een zaal met glas rondom, bewaakt door volwassenen in witte jassen. Zo gaat het al zolang we ons herinneren, en voor ons is het “normaal”.
+275|Maar natuurlijk heb ik genoeg van die kille blikken van de volwassenen, en ik wilde weten waarom alleen wij het ziekenhuis niet uit mogen.
+276|Hoe vaak ik het juf Malice ook vraag, ze kijkt alleen schuldbewust en vertelt me niets.
+277|Leren vind ik leuk, want daar ben ik goed in. Alleen deze omgeving, daar kan ik niet van houden.
+278|— De nacht valt, en een dag als alle andere loopt ten einde.
+279|Als we voor het slapengaan met z’n vieren liggen te praten, ben ik echt gelukkig.
+280|Laat in de nacht sloop Hare de kamer uit.
+281|... Dat Hare vreemd deed, had ik heus wel een beetje gemerkt.
+282|Toen ik op de binnenplaats kwam, stond Hare naar de nachthemel te kijken.
+283|Ik roep hem. Hij kijkt verbaasd om, en meteen daarna wordt zijn gezicht zacht.
+284|Toen ik Hare zo eenzaam zag glimlachen, nam ik een besluit.
+285|— Ik ga magie gebruiken.
+286|Hare hoort me aan en wil iets vragen, maar ik laat hem niet uitpraten en ga door.
+287|“Het is magie waarmee je één keer kunt praten met een mens of dier dat dood is. In de wereld buiten het ziekenhuis schijnen magiërs vervolgd te worden, en de volwassenen hadden gezegd dat ik het aan niemand mocht vertellen. Maar ik zag hoeveel verdriet je had en ik hield het niet meer uit...
+288|Vroeger heb ik met deze magie één keer met mijn overleden moeder gepraat.”
+289|Ik zeg de spreuk op.
+290|... De ziel van de Pegasus verschijnt niet. Waarom niet?!
+291|Ik herhaal het keer op keer, maar er gebeurt niets.
+292|Hare keek me boos aan en verliet de binnenplaats.
+293|Waarom kijk je me zo aan? Geloof me, Hare. Ik kon echt magie gebruiken, ik heb niet gelogen.
+294|Ik wil hem snel achterna, maar op de gang werd ik aangesproken door Hoshino en Taiyo.
+295|Wat doen die twee hier op dit uur?
+296|Maar sterker dan die vraag was de angst dat Hare nu een hekel aan me heeft. Ik besloot die twee te vertellen wat er op de binnenplaats was gebeurd.
+297|Hoofdstuk 2: Taiyo
+298|Hare rende de bibliotheek uit. Omdat de Pegasus dood is... Een man wil niet dat vrouwen hem zien huilen. Snap ik!
+299|Toen we iets later terugkwamen op de zaal, lachte Hare met een gezicht alsof er niks gebeurd was: “Sorry van daarnet.”
+300|Na een tijdje kwam een volwassene in een witte jas ons ophalen.
+301|“Het is tijd”, krijgen we op vlakke toon te horen, en we gaan naar de studiezaal. We leren in een zaal met glas rondom, bewaakt door volwassenen in witte jassen. Zo gaat het al zolang we ons herinneren, en voor ons is het “normaal”.
+302|Ik ben niet zo’n held in leren, en van dat eeuwige aangestaar word je doodmoe.
+303|Alleen juf Malice kijkt ons niet met zulke ogen aan. Ze is streng, maar... ze is een goeie juf.
+304|Als we voor het slapengaan in bed met z’n vieren liggen te kletsen, is het het allerleukst. Zo viel ik langzaam in slaap.
+305|“... Taiyo, Taiyo!!”
+306|Ik had een beetje een nare droom. Ik hoor de stem van Hoshino. Toen ik mijn ogen op een kiertje deed, zat Hoshino aan me te schudden.
+307|Door het raam zag ik dat het pikdonker was, dus het moest nog midden in de nacht zijn.
+308|“Wat is er nou... op dit uur”, vroeg ik aan Hoshino, en ze vertelde dat Hare en Yuki niet meer op de zaal waren.
+309|Ik moet denken aan de droom van daarnet. Daarin was de schat die Hoshino en ik verborgen houden, de “Steen der Wijzen”, verdwenen.
+310|“Misschien zijn ze de ‘Steen der Wijzen’ gaan halen die wij verstopt hebben!?”
+311|Ik was nog half in slaap en flapte het eruit. Als je er rustig over nadenkt, zouden Hare en Yuki natuurlijk nooit iets stelen.
+312|Misschien werd Hoshino door mijn woorden ook ongerust, want we gaan naar de binnenplaats.
+313|Toen we door de schemerige gang naar de binnenplaats liepen, kwam er iemand aanrennen.
+314|Het is Hare. Zonder iets te zeggen liep hij ons voorbij, terug naar de zaal.
+315|Hij leek kwaad, en dat zie je zelden. Terwijl ik me geschrokken afvroeg wat er gebeurd was, komt daarna ook Yuki van de binnenplaats.
+316|“Misschien heeft Hare nu een hekel aan me... Ik heb niet gelogen, geloof me alsjeblieft.
+317|Help me alsjeblieft om dat te bewijzen.”
+318|Dat zei Yuki tegen ons, met tranen in haar ogen en een stem alsof ze elk moment kon gaan huilen.
+319|Dat Hare een meisje aan het huilen maakt, kan ik me niet voorstellen.
+320|Hij zeurt altijd aan mijn kop dat ik aardig moet zijn voor meisjes.
+321|Wat is er gebeurd?
+322|Hoshino en ik wachtten even tot Yuki wat rustiger was en besloten toen naar haar verhaal te luisteren.
+323|Want ik wil niet dat Hare en Yuki ruzie hebben.
+324|Hoofdstuk 2: Hoshino
+325|Hare rende de bibliotheek uit. Dat was omdat hij had gehoord dat zijn vriend de Pegasus dood was.
+326|Toen we iets later terugkwamen op de zaal, glimlachte Hare met een gezicht alsof er niets gebeurd was: “Sorry van daarnet.”
+327|Na een tijdje komt een volwassene in een witte jas ons ophalen.
+328|“Het is tijd”, kregen we op vlakke toon te horen, en we gingen naar de studiezaal. We leren in een zaal met glas rondom, bewaakt door volwassenen in witte jassen. Zo gaat het al zolang we ons herinneren, en voor ons is het “normaal”.
+329|Van die normale dagen word ook ik moe. Dat ik het toch fijn vond, kwam doordat iedereen er was.
+330|En doordat er onder de volwassenen iemand was die op gelijke hoogte met ons boos wordt en lacht: juf Malice.
+331|Samen met Taiyo dingen maken vind ik ook heerlijk. En eigenlijk hebben wij met z’n tweeën een geheim.
+332|Als we voor het slapengaan in bed met z’n vieren liggen te praten, ben ik gelukkig.
+333|Die dag had ik om de een of andere reden een onrustig gevoel, en laat in de nacht werd ik wakker.
+334|Ik keek naar de bedden en Hare en Yuki waren er niet. Ik dacht erover ze te gaan zoeken, maar alleen gaan vond ik een beetje eng, dus maakte ik Taiyo wakker.
+335|“Wat is er nou... op dit uur.” Eerst had Taiyo er geen zin in, maar toen ik het had uitgelegd, stond hij toch voor me op.
+336|Dat zegt Taiyo geschrokken.
+337|Dat kan toch niet. Hare en Yuki zouden onze schat nooit stelen.
+338|Maar toen hij dat zei, zat het me toch niet lekker. Samen met Taiyo verliet ik de zaal om te kijken naar de Steen der Wijzen, die we op de binnenplaats hadden begraven.
+339|... Want dat is een geheim van Taiyo en mij alleen.
+340|Toen we door de schemerige gang naar de binnenplaats liepen, kwam er iemand aanrennen. Het was Hare. Hij rende ons voorbij, terug naar de zaal.
+341|Hare leek boos te zijn. Terwijl ik me geschrokken afvroeg wat er gebeurd was, kwam daarna Yuki van de binnenplaats.
+342|“Misschien heeft Hare nu een hekel aan me... Ik heb niet gelogen. Help me alsjeblieft om dat te bewijzen.”
+343|Dat zegt Yuki tegen ons, met een stem alsof ze elk moment kan gaan huilen.
+344|Taiyo en ik wachtten even tot Yuki wat rustiger was en besloten toen naar haar verhaal te luisteren.

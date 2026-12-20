@@ -1,0 +1,290 @@
+# Dutch translation, part 2 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | text
+#
+#
+#
+#
+#
+#
+#
+345|— 6 juli 2035. Laat in de nacht.
+346|In de lange, doodstille gang luisterden Hoshino en Taiyo naar het verhaal van Yuki.
+347|{“Hij leek zo eenzaam nu de Pegasus weg is, en ik wilde hem helpen. Daarom gebruikte ik magie waarmee hij de Pegasus nog één laatste keer kon zien.”}
+348|{“Maar om de een of andere reden kan ik geen magie meer gebruiken, en nu vindt Hare me waarschijnlijk een leugenaar. Ik wil bewijzen dat ik echt magie kon gebruiken.”}
+349|{“En ik wil weten waarom ik geen magie meer kan gebruiken.”}
+350|Nu ze wisten wat Yuki op haar hart had, gingen de 3 terug naar de zaal.
+351|Als ze het Hare vertellen, weet hij natuurlijk niet goed wat hij moet geloven. Maar de wens om Yuki te geloven wint het, en ze besluiten met z’n allen onderzoek te doen naar magie.
+352|In hoofdstuk 2 kunnen jullie het hele ziekenhuis onderzoeken.
+353|Uit het onderstaande overzicht van plekken mag ieder van jullie 2 plekken onderzoeken.
+354|Een plek die iemand anders al gekozen heeft, kun je niet meer kiezen.
+355|Bepaal met z’n allen wie welke plek onderzoekt.
+356|Ook in hoofdstuk 2 is alleen groepsoverleg toegestaan (iedereen praat samen).
+357|Jullie gezamenlijke doelen zijn:
+358|[Bewijs dat Yuki vroeger magie kon gebruiken]
+359|[Zoek uit waarom ze geen magie meer kan gebruiken]
+360|Dat zijn de doelen.
+361|Hoofdstuk 2 begint nu. Jullie hebben 10 minuten.
+362|[Plekken die jullie kunnen onderzoeken]
+363|Ziekenzaal 1
+364|Archief 1
+365|Bibliotheek 1
+366|Ziekenzaal 2
+367|Ziekenzaal 3
+368|Archief 2
+369|Archief 3
+370|Bibliotheek 2
+371|Plattegrond van het ziekenhuis
+372|... Zijn de 10 minuten om? Ga dan verder.
+373|Ziekenzaal 1 “Iemands dagboek”
+374|Ziekenzaal 1 “Iemands dagboek”
+375|Een dagboek, geschreven op oud en versleten papier.
+376|Het lag onder het bed.
+377|“Ineens kan ik geen magie meer gebruiken.
+378|Hoe zou dat komen?”
+379|Op het papier stond de naam “Miyabi”.
+380|... Zo heette een kind dat lang geleden uit het ziekenhuis is ontslagen.
+381|Archief 1 “Medisch dossier”
+382|Archief 1 “Medisch dossier”
+383|De deur van het archief was niet op slot, dus je kon naar binnen.
+384|Een nieuw document met als titel “Medisch dossier: Yuki”.
+385|“Patiënt Yuki is ontwaakt als magiër.
+386|Omdat magiërs vervolgd worden, moet ze geheimhouden dat ze een magiër is.”
+387|Bibliotheek 1 “Over magie”
+388|Bibliotheek 1 “Over magie”
+389|Een nieuw boek. Het gaat over magiërs.
+390|“Elke magiër kan maar één soort magie gebruiken.
+391|Het is een aangeboren vermogen dat je niet door training of iets dergelijks kunt leren. Op een dag ontwaakt die kracht ineens.”
+392|Ziekenzaal 2 “Dagboek van Yuki”
+393|Ziekenzaal 2 “Dagboek van Yuki”
+394|Een oud en versleten dagboek. Het is geschreven in het handschrift van Yuki.
+395|“Ik heb voor het eerst magie gebruikt.
+396|Ik kon praten met mijn moeder, die ik nog nooit had ontmoet.
+397|Met dezelfde ziel kun je maar één keer praten, dus ik kan haar niet meer zien. Maar ook al was het maar één keer, ik was blij.”
+398|Ziekenzaal 3 “Dagboek van Yuki”
+399|Ziekenzaal 3 “Dagboek van Yuki”
+400|“Een man in een witte jas heeft gezegd dat ik geen magie meer mag gebruiken, en dat ik ook absoluut aan niemand mag vertellen dat ik het kan.
+401|Buiten worden magiërs vervolgd, en als mensen erachter komen, schijnt er iets vreselijks te gebeuren.
+402|Als het niet echt heel dringend is, houd ik maar stil dat ik magie kan gebruiken...”
+403|Archief 2 “Medisch dossier”
+404|Archief 2 “Medisch dossier”
+405|Een nieuw document met als titel “Medisch dossier: Hare”.
+406|“Patiënt Hare lijkt geliefd te zijn bij dieren.
+407|Een Pegasus, die zich niet snel aan mensen hecht, was aan hem gehecht geraakt.”
+408|Archief 3 “Medisch dossier”
+409|Archief 3 “Medisch dossier”
+410|Een nieuw document met als titel “Medisch dossier: Hoshino en Taiyo”.
+411|“De patiënten Hoshino en Taiyo zijn heel handig en kunnen alles maken.
+412|Hun toekomst belooft veel.”
+413|Bibliotheek 2 “Over magie”
+414|Bibliotheek 2 “Over magie”
+415|“Alleen jonge meisjes kunnen magie gebruiken.
+416|Zodra ze 10 worden, kunnen ze geen magie meer gebruiken.”
+417|{“Hé! Wat doen jullie daar? Jullie mogen op dit uur toch niet rondlopen!”}
+418|{Hare: “Juf Ma... ri! Het spijt me, er was iets wat ik echt moest uitzoeken. Ik ben nog wel de oudste, en toch zijn we zomaar gaan rondlopen... Zij kunnen er niets aan doen!”}
+419|{Yuki: “Juf Ma... ri. Het was mijn idee. Ik wilde zo graag bewijzen dat ik niet gelogen heb.”}
+420|{Hoshino: “Juf Ma... ri. Het standje nemen we straks in ontvangst, maar wilt u ons helpen bewijzen dat Yuki niet gelogen heeft?”}
+421|{Taiyo: “Juf Malice... eh nee, juf Mari!! U vindt het toch ook niet leuk als Hare en Yuki ruzie krijgen!? Help ons nou, alstublieft!!”}
+422|Juf Malice keek naar de 4 en glimlachte hoofdschuddend.
+423|{“Wie is hier Malice? Straks schrijven jullie 2 strafopstellen, begrepen? ... Maar goed, laten we eerst horen wat Yuki te vertellen heeft.”}
+424|Dat Yuki zei dat ze magie kon gebruiken, maar dat het niet lukte. Het medisch dossier over Yuki in het archief. Het boek over magiërs in de bibliotheek.
+425|Uit wat de 4 in het ziekenhuis hadden uitgezocht, was het antwoord al duidelijk.
+426|Yuki was echt een magiër, en doordat ze 10 was geworden, kon ze geen magie meer gebruiken.
+427|Juf Malice zei plagend: {“Is het misverstand nu uit de wereld? Yuki zou toch nooit tegen Hare liegen?”}
+428|Met rode wangen gaat Yuki terug naar de zaal. En deze keer vielen de 4 echt in slaap.
+429|Hoofdstuk 3 “Hoshino, Taiyo en de Steen der Wijzen”
+430|Hoofdstuk 3 “Hoshino, Taiyo en de Steen der Wijzen”
+431|— 7 juli 2035. Vroeg in de ochtend.
+432|{“De Steen der Wijzen is gestolen!!”} Taiyo maakt kabaal op de zaal.
+433|Twee dagen geleden, in de avond van 5 juli, schijnt de Steen der Wijzen er nog geweest te zijn. Dat hebben Taiyo en Hoshino samen gecontroleerd.
+434|Als hij gestolen is, kan dat dus alleen op 6 juli gebeurd zijn.
+435|Wie heeft het gedaan, en waarom?
+436|De 4 gingen op zoek naar de dader.
+437|In hoofdstuk 3 krijgt iedereen een volgend personageblad.
+438|Hoofdstuk 3: Hare
+439|“De Steen der Wijzen is gestolen!!” Taiyo maakt kabaal op de zaal. Het doosje dat Taiyo had meegebracht, was leeg.
+440|Er zit aarde op het doosje. Zou het ergens begraven zijn geweest?
+441|Nu ik erover nadenk: volgens mij was Taiyo drie dagen geleden iets aan het graven op de binnenplaats.
+442|Wat de Steen der Wijzen precies is, weet ik niet goed, maar Taiyo is buiten zichzelf van woede, en ook Hoshino leek erg van slag.
+443|Als iemand hem inderdaad gestolen heeft, zoals Taiyo zegt, dan is daar vast een reden voor.
+444|We hebben al die tijd samengeleefd als een gezin. Ik wil niet dat het door zoiets voorbij is.
+445|Daarom moet ik goed naar Taiyo luisteren en de dader vinden die hem gestolen heeft.
+446|Ook toen ik gisteren iets verkeerd begreep en boos werd op Yuki, hebben we het samen kunnen oplossen.
+447|Laten we degene die hem gestolen heeft vinden en zorgen dat er netjes excuses komen... Het komt vast goed.
+448|Vind de dader die de Steen der Wijzen gestolen heeft.
+449|[Wat er gisteren (6 juli) gebeurde]
+450|◆ Vanaf ongeveer 6:00
+451|Voor mij hebben we met z’n vieren informatie over de Pegasus opgezocht. De Pegasus... is er niet meer.
+452|◆ 8:00
+453|Een man in een witte jas roept ons en we leren in de studiezaal. Vandaag was hij de enige die ons bewaakte.
+454|◆ 12:00
+455|We zijn klaar met leren, gaan met z’n vieren terug naar de zaal en eten ons middageten.
+456|◆ Vanaf 13:00
+457|Ik wil even tot rust komen, dus ik verlaat de zaal en ga naar de binnenplaats.
+458|Ik moest eraan denken dat de Pegasus er niet meer is en kreeg bijna tranen in mijn ogen, maar ik keek naar de lucht en hield ze binnen.
+459|◆ Vanaf 15:00
+460|Als ik mijn ogen dichtdoe, komen de herinneringen aan de Pegasus steeds weer voorbij. Het heeft geen zin. Als ik hier blijf, ga ik zo huilen.
+461|Ik wilde in de studiezaal wat gaan leren en verliet de binnenplaats.
+462|Op de zaal was Hoshino, alleen. Het leek alsof ze iets zocht.
+463|Ik ga de studiezaal in en leer. Yuki is jonger en haalt toch al betere beoordelingscijfers dan ik, dus ik moet mijn best doen.
+464|◆ Vanaf 16:00
+465|Toen ik klaar was met leren en terugkwam op de zaal, waren Hoshino, Taiyo en Yuki er.
+466|◆ Vanaf 17:00
+467|Een volwassene in een witte jas roept ons. We gaan allemaal naar de studiezaal en leren terwijl de man in de witte jas ons bewaakt.
+468|◆ Vanaf 21:00
+469|We gingen allemaal terug naar de zaal en aten ons avondeten.
+470|◆ 24:00 (middernacht)
+471|Ik kon niet slapen en sloop de zaal uit.
+472|Dat begrijp ik nu, en ik kan de anderen niet nog ongeruster maken. Maar ik wilde nog één keer naar de nachthemel kijken en afscheid nemen. Ik ging naar de binnenplaats, en terwijl ik in gedachten omhoogkeek, kwam Yuki.
+473|Ik dacht ten onrechte dat ze tegen me loog, dat ze magie kon gebruiken om met de Pegasus te praten, en ik werd boos op Yuki.
+474|De anderen hebben me bewezen dat Yuki niet gelogen had.
+475|◆ Rond 25:00 (1 uur ’s nachts)
+476|We gingen allemaal terug naar de zaal en vielen in slaap.
+477|Hoofdstuk 3: Yuki
+478|“De Steen der Wijzen is gestolen!!” Taiyo maakt kabaal op de zaal.
+479|Het doosje dat Taiyo had meegebracht, was leeg.
+480|Nu ik erover nadenk: volgens mij was Hoshino een week geleden iets aan het graven op de binnenplaats.
+481|Zo kwaad heb ik Taiyo nog nooit gezien, en ook Hoshino doet een beetje vreemd.
+482|Als iemand hem echt gestolen heeft, moet daar een reden voor zijn.
+483|Toen Hare me gisteravond laat verdacht van liegen, hebben ze me allemaal samen geholpen.
+484|Als we de dader die de Steen der Wijzen gestolen heeft nu niet vinden, blijven we elkaar altijd wantrouwen.
+485|... Dat wil ik niet.
+486|Laten we de dader vinden en zorgen dat die eerlijk vertelt wat er gebeurd is.
+487|Wij kunnen vast weer verder met elkaar. We hebben immers altijd samengeleefd, we zijn net een gezin.
+488|Voor Hare hebben we met z’n vieren informatie over de Pegasus opgezocht. De Pegasus schijnt aan het eind van zijn leven te zijn gestorven. Als Hare verdrietig is, ben ik het ook.
+489|Hare ging de zaal uit. Ik ga ook de zaal uit, naar de bibliotheek.
+490|Onderweg zag ik vanaf de gang dat Hare op de binnenplaats was. ... Ik laat hem nu maar even met rust.
+491|Ik ga de bibliotheek in en lees een studieboek.
+492|Toen ik verdiept was in mijn boek, kwam Taiyo de bibliotheek binnen.
+493|Hij lijkt een of ander boek over gebouwen te lezen. Aha, dat vinden jongens vast leuk.
+494|Ik lees weer verder in mijn eigen boek.
+495|Ik heb mijn boek uit en ga met Taiyo terug naar de zaal.
+496|Op de zaal was Hoshino, alleen. Na een tijdje kwam Hare terug uit de studiezaal.
+497|Ik ga achter Hare aan, die de zaal uit is gegaan, naar de binnenplaats.
+498|Ik kon geen magie meer gebruiken en Hare dacht bijna dat ik een leugenaar was, maar dankzij iedereen is het misverstand uit de wereld.
+499|... Ik ben zo blij.
+500|Hoofdstuk 3: Taiyo
+501|’s Ochtends werd ik vroeger wakker dan anders.
+502|Ik moest denken aan die stomme droom van gisteren, dus ik sloop in mijn eentje de zaal uit, naar de binnenplaats.
+503|Onder de grote boom op de binnenplaats hebben we de Steen der Wijzen begraven, in een doosje.
+504|De Steen der Wijzen is een legendarische steen die elke wens schijnt te vervullen. Maar ja, die van ons is natuurlijk nep.
+505|Hoshino en ik hadden het erover dat we een Steen der Wijzen wilden maken. Toen hebben we een steen van de binnenplaats gepolijst en iets gemaakt wat erop leek.
+506|Om precies te zijn: het lukte per ongeluk.
+507|Natuurlijk vervult hij niet elke wens. ... Alleen geeft hij in het donker prachtig licht. Dat wij zoiets kunnen maken, misschien zijn we wel geweldig.
+508|“Dit wordt de schat van ons tweeën!” zeiden we, en we begroeven hem op de binnenplaats.
+509|Met de schop die ik van de zaal heb meegenomen, graaf ik onder de grote boom op de binnenplaats en vind ik het doosje.
+510|Ik deed het doosje open... en de Steen der Wijzen was weg. Twee dagen geleden, ’s avonds, was hij er nog, zeker weten. Dat heb ik met Hoshino gecontroleerd.
+511|Wie doet nou zoiets, en waarom?
+512|Alleen Hoshino en ik weten waar de Steen der Wijzen verstopt is, als het goed is.
+513|... Of nee, wacht. Drie dagen geleden, toen ik op de binnenplaats stiekem een gat groef om de Steen der Wijzen te bekijken, heeft Hare me volgens mij gezien. Toen dacht ik dat hij me niet had gezien, maar...
+514|Hoe dan ook, hij is weg, dat staat vast. Wie de schat van een ander steelt, dat vergeef ik nooit!
+515|Voor Hare zoeken we met z’n vieren informatie over de Pegasus op. Ook al was zijn tijd gekomen, als je vriend doodgaat... dat is vast verdrietig.
+516|Een man in een witte jas riep ons en we leerden in de studiezaal. Vandaag was hij de enige die ons bewaakte.
+517|We zijn klaar met leren, gaan met z’n vieren terug naar de zaal en eten. Op dat moment lag mijn schop zeker weten op de zaal.
+518|Hare en Yuki gingen de zaal uit.
+519|Ik doe origami met Hoshino. Zij komt altijd met dingen waarvan je denkt: “Kun je dát van origami maken!?” Ik mag niet van haar verliezen!
+520|Als ik dingen maak, vergeet ik de tijd. Hoshino maakte van origami de ‘Melkweg’. Dat is toch gewoon kunst?
+521|N-nou ja, mijn ‘Eiffeltoren’ doet er niet voor onder, hoor.
+522|Ik moest naar de wc, dus ik ging de zaal uit.
+523|Onderweg naar de wc zag ik vanaf de gang dat Hare op de binnenplaats was. Zou hij nog steeds aan de Pegasus denken?
+524|Ik ben bij de wc. Die Hoshino blijft toch geweldig. Wat zal ik nu eens maken? Misschien in de bibliotheek een naslagwerk bekijken en iets zoeken wat ik wil maken.
+525|Toen ik de bibliotheek in kwam, zat Yuki daar alleen te lezen. Een moeilijk boek, zo te zien. Logisch, voor iemand die op toetsen altijd bijna de volle score haalt.
+526|Ik sloeg een oud naslagwerk over gebouwen open en zocht gebouwen uit allerlei landen op. Misschien maak ik hierna de Toren van de Zon wel.
+527|◆ 16:00
+528|Ik ga terug naar de zaal. Hoshino was alleen op de zaal.
+529|Daarna kwam Hare terug uit de studiezaal.
+530|Een volwassene in een witte jas roept ons, en we gaan allemaal naar de studiezaal en leren.
+531|We gaan allemaal terug naar de zaal, eten ons avondeten en gaan slapen.
+532|◆ Rond 24:00 (middernacht)
+533|Hoshino maakte me wakker, en toen we naar de binnenplaats liepen, ging Hare terug naar de zaal.
+534|Voor Yuki bewijzen we met z’n allen dat ze magie kon gebruiken.
+535|We gingen allemaal terug naar de zaal en sliepen.
+536|Hoofdstuk 3: Hoshino
+537|Onder de grote boom op de binnenplaats hebben we de Steen der Wijzen begraven, in een doosje. Dat is een geheim van Taiyo en mij alleen.
+538|Maar ongeveer een week geleden wilde ik de Steen der Wijzen graag zien, en toen ik hem in mijn eentje aan het opgraven was, heeft Yuki me misschien gezien.
+539|Yuki leek niets te merken, maar ik ben bang dat ze me toch gezien heeft.
+540|De Steen der Wijzen is een legendarische steen waarvan gezegd wordt dat hij elke wens vervult.
+541|Taiyo en ik hadden het erover dat we een Steen der Wijzen wilden maken. Toen hebben we hem gemaakt door een steen van de binnenplaats te polijsten.
+542|Om precies te zijn: het lukte per ongeluk. Ik denk niet dat we ooit nog eens dezelfde kunnen maken.
+543|Natuurlijk vervult hij niet elke wens... Hij geeft alleen prachtig licht in het donker.
+544|Taiyo riep tegen me: “Hoshino, kijk! Hij geeft licht, net als de Steen der Wijzen uit het prentenboek!”
+545|Toen ik naar de steen keek, gaf hij inderdaad prachtig licht. “Dit wordt de schat van ons tweeën!” zeiden we, en zo hebben we hem op de binnenplaats begraven.
+546|Zodat je hem niet zomaar kunt opgraven, hebben we hem met de schop van Taiyo vrij diep begraven.
+547|“De Steen der Wijzen is gestolen!!” Taiyo maakt kabaal op de zaal. Uit het doosje dat Taiyo had meegebracht, was de Steen der Wijzen inderdaad verdwenen. Twee dagen geleden, ’s avonds, was hij er nog, dat is zeker.
+548|Alleen Taiyo en ik weten waar de Steen der Wijzen verstopt is, als het goed is... Of nee, misschien weet Yuki het ook.
+549|De schat stelen die van Taiyo en mij alleen is... Dat vergeef ik echt nooit!!!
+550|Voor Hare hebben we met z’n vieren informatie over de Pegasus opgezocht. Ook al was zijn tijd gekomen, als je vriend doodgaat... dat is verdrietig.
+551|Een man in een witte jas riep ons en we leerden in de studiezaal. Vandaag was hij de enige die ons bewaakte.
+552|We zijn klaar met leren en gaan met z’n vieren terug naar de zaal voor het middageten.
+553|Hare en Yuki gingen de zaal uit.
+554|Ik doe origami met Taiyo. Hij komt altijd met dingen waarvan je denkt: “Kun je dat van origami maken!?” Ik mag niet van hem verliezen!
+555|Als ik dingen maak, vergeet ik de tijd. Taiyo maakte van origami de ‘Eiffeltoren’. Wat knap, Taiyo is echt stoer.
+556|De ‘Melkweg’ die ik maakte, is ook goed gelukt.
+557|We waren klaar met origami en Taiyo ging de zaal uit. Ik heb niets bijzonders te doen, dus ik ruim in mijn eentje op de zaal op.
+558|Toen ik aan het opruimen was, zag ik Hare over de gang naar de studiezaal lopen.
+559|Zou hij gaan leren? Wat doet hij toch altijd zijn best.
+560|Yuki en Taiyo kwamen terug op de zaal.
+561|Daarna kwam Hare terug uit de studiezaal.
+562|Een volwassene in een witte jas roept ons, en we gaan allemaal naar de studiezaal en leren.
+563|We gingen allemaal terug naar de zaal, aten ons avondeten en gingen slapen.
+564|Ik maak Taiyo wakker, en toen we naar de binnenplaats liepen, kwamen we Hare tegen.
+565|Voor Yuki hebben we met z’n allen bewezen dat ze magie kon gebruiken.
+566|We gingen allemaal terug naar de zaal en gingen slapen.
+567|[Hoofdstuk 3 “Hoshino, Taiyo en de Steen der Wijzen”]
+568|In hoofdstuk 3 kunnen jullie het hele ziekenhuis onderzoeken.
+569|In hoofdstuk 3 zijn naast groepsoverleg ook privégesprekken van maximaal twee personen toegestaan.
+570|Je kunt ook met één bepaalde persoon onder vier ogen praten.
+571|Hoofdstuk 3 duurt 20 minuten.
+572|Als de 20 minuten om zijn, stemt ieder van jullie wie van [Hare, Yuki, Taiyo, Hoshino] de dader is.
+573|Hoofdstuk 3 begint nu.
+574|Binnenplaats 1
+575|Personeelskamer
+576|Binnenplaats 2
+577|Bibliotheek
+578|Archief
+579|Ingang
+580|... Zijn de 20 minuten om? Ga dan door naar de stemming over de dader.
+581|[Stemming over de dader]
+582|Kies uit de personen die van het bestaan van de Steen der Wijzen weten, “Hare, Yuki, Taiyo, Hoshino”, degene die volgens jou “de dader is die de Steen der Wijzen gestolen heeft”. Stem met z’n vieren tegelijk (bijvoorbeeld door je antwoord in een chat te typen en het tegelijk te versturen).
+583|Staat vast welke speler de meeste stemmen heeft? Ga dan verder.
+584|Bij een gelijke stand gelden beiden als degene met de meeste stemmen. Ga dan verder.
+585|Binnenplaats 1
+586|Op de binnenplaats lag een grote schop.
+587|Het is de schop waarmee Taiyo vanochtend het gat groef.
+588|De schop is van Taiyo en ligt normaal op de ziekenzaal.
+589|Ziekenzaal 1
+590|Er staat een klein doosje met aarde eraan.
+591|Het is het doosje dat Taiyo van de binnenplaats heeft meegebracht. Het is leeg.
+592|In de zakken van de 4 en op de ziekenzaal is de Steen der Wijzen niet gevonden.
+593|Personeelskamer
+594|De personeelskamer was op slot.
+595|Binnenplaats 2
+596|Er is een gat waarin het doosje begraven was.
+597|Dit gat met blote handen graven is onmogelijk.
+598|Met een schop lijkt het in zo’n 30 minuten te lukken.
+599|Ziekenzaal 2
+600|Achter in de ziekenzaal staat een kast.
+601|Normaal ligt hier de schop.
+602|De schop meenemen terwijl er iemand anders op de ziekenzaal is, lijkt onmogelijk.
+603|Bibliotheek
+604|In de bibliotheek lagen geen boeken die in het oog sprongen.
+605|Archief
+606|Het archief was op slot.
+607|Ingang
+608|De ingang van het ziekenhuis. Een stevige deur.
+609|De ingang was op slot.
+610|[Hoofdstuk 3 “Hoshino, Taiyo en de Steen der Wijzen” – deel 2]
+611|Na al hun speurwerk hadden de 4 een vermoeden wie de dader was.
+612|Wie de meeste stemmen kreeg, ontkent: {“Ik heb helemaal geen Steen der Wijzen gestolen!”}
+613|... Er valt een nare stilte.
+614|Ineens merkten ze dat er iemand in het ziekenhuis was.
+615|De 4 besloten nog wat verder te zoeken.
+616|In deel 2 van hoofdstuk 3 kunnen jullie weer het hele ziekenhuis onderzoeken.
+617|Ook in deel 2 van hoofdstuk 3 zijn naast groepsoverleg privégesprekken van maximaal twee personen toegestaan.
+618|Je kunt ook met één bepaalde persoon onder vier ogen praten.
+619|Deel 2 van hoofdstuk 3 begint nu. Jullie hebben 10 minuten.
+620|Personeelskamer 1
+621|Personeelskamer 2
+622|Personeelskamer 3
+623|Personeelskamer 4
+624|... Zijn de 10 minuten om? Ga dan verder.

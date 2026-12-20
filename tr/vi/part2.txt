@@ -1,0 +1,290 @@
+# Vietnamese translation, part 2 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | Vietnamese text
+#
+#
+#
+#
+#
+#
+#
+345|—Ngày 6 tháng 7 năm 2035. Đêm khuya.
+346|Trên hành lang dài tĩnh lặng, Hoshino và Taiyo đang nghe Yuki kể.
+347|{“Pegasus biến mất, anh ấy có vẻ buồn nên chị muốn giúp. Chị đã dùng phép thuật để anh ấy được gặp Pegasus một lần cuối.”}
+348|{“Nhưng không hiểu sao chị không dùng được phép thuật nữa, chắc anh Hare nghĩ chị là đứa nói dối. Chị muốn chứng minh rằng chị thật sự đã từng dùng được phép thuật.”}
+349|{“Và chị muốn biết vì sao mình không dùng được phép thuật nữa.”}
+350|Nghe hết tâm tư của Yuki, 3 đứa trẻ trở về phòng bệnh.
+351|Khi kể lại cho Hare, tất nhiên cậu nửa tin nửa ngờ, nhưng mong muốn tin lời Yuki vẫn lớn hơn, và cả nhóm quyết định cùng tìm hiểu về phép thuật.
+352|Trong Chương 2, các bạn có thể điều tra toàn bộ bệnh viện.
+353|Mỗi người được điều tra 2 nơi trong danh sách địa điểm có thể điều tra bên dưới.
+354|Không được chọn nơi người khác đã chọn.
+355|Hãy cùng bàn bạc và quyết định ai sẽ điều tra nơi nào.
+356|Trong Chương 2 cũng vậy, chỉ được thảo luận chung (tất cả cùng trò chuyện).
+357|Mục tiêu của mọi người là:
+358|[Chứng minh rằng trước đây Yuki từng dùng được phép thuật]
+359|[Tìm hiểu vì sao Yuki không dùng được phép thuật nữa]
+360|Đó là mục tiêu của các bạn.
+361|Vậy thì, Chương 2 kéo dài 10 phút, bắt đầu.
+362|[Danh sách địa điểm có thể điều tra]
+363|Phòng bệnh 1
+364|Phòng tư liệu 1
+365|Thư viện 1
+366|Phòng bệnh 2
+367|Phòng bệnh 3
+368|Phòng tư liệu 2
+369|Phòng tư liệu 3
+370|Thư viện 2
+371|Sơ đồ bệnh viện
+372|…Khi hết 10 phút, mời các bạn đi tiếp.
+373|Phòng bệnh 1 “Nhật ký của ai đó”
+374|Phòng bệnh 1 “Nhật ký của ai đó”
+375|Một trang nhật ký viết trên tờ giấy cũ kỹ.
+376|Nó rơi dưới gầm giường.
+377|“Tự dưng không dùng được phép thuật nữa.
+378|Tại sao nhỉ?”
+379|Trên giấy có viết tên “Miyabi”.
+380|…Đó là tên của một đứa trẻ đã xuất viện từ rất lâu rồi.
+381|Phòng tư liệu 1 “Bệnh án”
+382|Phòng tư liệu 1 “Bệnh án”
+383|Cửa phòng tư liệu không khóa nên bạn vào được.
+384|Một tập hồ sơ mới, đề “Bệnh án: Về Yuki”.
+385|“Bệnh nhân Yuki đã thức tỉnh thành pháp sư.
+386|Vì pháp sư đang bị ngược đãi, phải bảo em ấy giấu việc mình là pháp sư.”
+387|Thư viện 1 “Về phép thuật”
+388|Thư viện 1 “Về phép thuật”
+389|Một cuốn sách mới. Trong đó viết về pháp sư.
+390|“Mỗi pháp sư chỉ dùng được một loại phép thuật.
+391|Đó là năng lực bẩm sinh, không thể có được bằng cách tu luyện hay tương tự; một ngày nào đó, sức mạnh ấy đột nhiên thức tỉnh.”
+392|Phòng bệnh 2 “Nhật ký của Yuki”
+393|Phòng bệnh 2 “Nhật ký của Yuki”
+394|Một cuốn nhật ký cũ kỹ. Viết bằng nét chữ của Yuki.
+395|“Lần đầu tiên mình dùng phép thuật.
+396|Mình đã được nói chuyện với mẹ, người mình chưa từng gặp mặt.
+397|Với cùng một linh hồn chỉ nói chuyện được một lần, nên mình không gặp lại mẹ được nữa, nhưng dù chỉ một lần mình cũng rất vui.”
+398|Phòng bệnh 3 “Nhật ký của Yuki”
+399|Phòng bệnh 3 “Nhật ký của Yuki”
+400|“Một người đàn ông mặc áo blouse trắng bảo mình không được dùng phép thuật nữa, và tuyệt đối không được nói với ai rằng mình dùng được.
+401|Nghe nói ở bên ngoài, pháp sư bị ngược đãi, nếu bị biết được thì sẽ có chuyện khủng khiếp.
+402|Trừ khi có chuyện gì thật nghiêm trọng, mình sẽ giữ im lặng về việc mình dùng được phép thuật…”
+403|Phòng tư liệu 2 “Bệnh án”
+404|Phòng tư liệu 2 “Bệnh án”
+405|Một tập hồ sơ mới, đề “Bệnh án: Về Hare”.
+406|“Bệnh nhân Hare dường như được động vật yêu mến.
+407|Pegasus vốn khó gần với con người, vậy mà lại quấn quýt với cậu bé.”
+408|Phòng tư liệu 3 “Bệnh án”
+409|Phòng tư liệu 3 “Bệnh án”
+410|Một tập hồ sơ mới, đề “Bệnh án: Về Hoshino và Taiyo”.
+411|“Hai bệnh nhân Hoshino và Taiyo khéo tay, thứ gì cũng làm ra được.
+412|Thật đáng mong chờ tương lai của các em.”
+413|Thư viện 2 “Về phép thuật”
+414|Thư viện 2 “Về phép thuật”
+415|“Chỉ những bé gái còn nhỏ tuổi dùng được phép thuật.
+416|Khi tròn 10 tuổi, họ sẽ không dùng được phép thuật nữa.”
+417|{“Này! Các em làm gì thế! Giờ này không được đi lung tung chứ!”}
+418|{Hare: “Cô Ma… Mari! Em xin lỗi, có chuyện em nhất định phải tìm hiểu. Em lớn tuổi nhất mà lại để cả nhóm tự tiện đi lung tung… Các em ấy không có lỗi gì đâu ạ!”}
+419|{Yuki: “Cô Ma… Mari. Chính em là người khơi ra chuyện này. Em chỉ một mực muốn chứng minh là mình không nói dối.”}
+420|{Hoshino: “Cô Ma… Mari. Em xin chịu mắng sau ạ, nên mong cô cùng chúng em chứng minh là chị Yuki không nói dối.”}
+421|{Taiyo: “Cô Malice… à nhầm, cô Mari!! Anh Hare với chị Yuki mà giận nhau thì cô cũng đâu có thích, đúng không!? Cô giúp bọn em đi mà!!”}
+422|Nhìn 4 đứa trẻ như thế, cô Malice cười bất lực.
+423|{“Ai là Malice hả! Lát nữa phải viết 2 bản kiểm điểm đấy nhé? …Trước mắt, hãy nghe Yuki kể đã.”}
+424|Yuki nói mình dùng được phép thuật nhưng lại không dùng được. Bệnh án về Yuki trong phòng tư liệu. Cuốn sách về pháp sư trong thư viện.
+425|Từ những thông tin tìm được trong bệnh viện, 4 đứa trẻ đã biết câu trả lời.
+426|Yuki thật sự là pháp sư, và vì đã tròn 10 tuổi nên không dùng được phép thuật nữa.
+427|Cô Malice trêu: {“Thế là hết hiểu lầm rồi nhé? Yuki làm sao mà nói dối Hare được, nhỉ?”}
+428|Yuki đỏ mặt quay về phòng bệnh. Và lần này, cả 4 đứa trẻ đã thật sự chìm vào giấc ngủ.
+429|Chương 3 “Hoshino, Taiyo và Hòn đá Triết gia”
+430|Chương 3 “Hoshino, Taiyo và Hòn đá Triết gia”
+431|—Ngày 7 tháng 7 năm 2035. Sáng sớm.
+432|{“Hòn đá Triết gia bị trộm mất rồi!!”} Taiyo la lối trong phòng bệnh.
+433|Nghe nói hai ngày trước, vào đêm ngày 5 tháng 7, Hòn đá Triết gia vẫn còn đó; Taiyo và Hoshino đã cùng nhau kiểm tra.
+434|Nghĩa là nếu bị trộm, thì chỉ có thể là trong ngày 6 tháng 7.
+435|Ai đã làm, và vì sao?
+436|4 đứa trẻ bắt đầu truy tìm thủ phạm.
+437|Trong Chương 3, các bạn sẽ được phát thêm phiếu nhân vật.
+438|Chương 3: Hare
+439|“Hòn đá Triết gia bị trộm mất rồi!!” Taiyo la lối trong phòng bệnh. Chiếc hộp Taiyo mang về trống rỗng.
+440|Chiếc hộp dính đầy đất. Nó được chôn ở đâu đó sao?
+441|Nhắc mới nhớ, hình như ba ngày trước mình thấy Taiyo đào gì đó ở sân trong.
+442|Mình không rõ Hòn đá Triết gia là gì, nhưng Taiyo đang giận sôi người, còn Hoshino trông cũng hoang mang dữ lắm.
+443|Nếu đúng như Taiyo nói là có ai đó đã lấy trộm, thì chắc chắn phải có lý do.
+444|Bọn mình đã sống bên nhau như một gia đình, mình không muốn mọi thứ kết thúc vì chuyện này.
+445|Muốn vậy, mình phải nghe Taiyo kể cho kỹ và tìm ra thủ phạm đã lấy trộm.
+446|Hôm qua mình hiểu lầm rồi nổi giận với Yuki, nhưng nhờ mọi người cùng hợp sức mà chuyện cũng được giải quyết.
+447|Tìm ra người lấy trộm rồi bảo người đó xin lỗi đàng hoàng… chắc chắn sẽ ổn thôi.
+448|Tìm ra thủ phạm đã lấy trộm Hòn đá Triết gia.
+449|[Những việc xảy ra hôm qua (ngày 6 tháng 7)]
+450|◆ Từ khoảng 6 giờ
+451|4 đứa cùng tìm hiểu về Pegasus vì mình. Pegasus… không còn nữa rồi.
+452|◆ 8 giờ
+453|Bọn mình được người đàn ông mặc áo blouse trắng gọi đi học ở phòng học. Hôm nay chỉ có mình người đó giám sát.
+454|◆ 12 giờ
+455|Học xong, 4 đứa về phòng bệnh ăn trưa.
+456|◆ Từ 13 giờ
+457|Mình muốn lấy lại bình tĩnh một chút nên rời phòng bệnh, ra sân trong.
+458|Nhớ đến chuyện Pegasus không còn nữa, mình suýt khóc, nhưng mình nhìn trời và cố nén nước mắt.
+459|◆ Từ 15 giờ
+460|Cứ nhắm mắt là những kỷ niệm với Pegasus lại hiện về mãi. Không được, ở đây thì mình sẽ khóc mất.
+461|Mình rời sân trong, định sang phòng học học một chút.
+462|Trong phòng bệnh chỉ có một mình Hoshino. Trông em ấy như đang tìm gì đó.
+463|Mình vào phòng học và học bài. Vốn đã thua điểm đánh giá trước Yuki kém tuổi mình rồi, phải cố gắng thôi.
+464|◆ Từ 16 giờ
+465|Tự học xong, mình về phòng bệnh thì có Hoshino, Taiyo và Yuki ở đó.
+466|◆ Từ 17 giờ
+467|Người lớn mặc áo blouse trắng gọi, tất cả sang phòng học, học dưới sự giám sát của người đàn ông mặc áo blouse trắng.
+468|◆ Từ 21 giờ
+469|Tất cả về phòng bệnh và ăn tối.
+470|◆ 24 giờ (nửa đêm)
+471|Không ngủ được, mình lén ra khỏi phòng bệnh.
+472|Mình hiểu điều đó, và không thể để mọi người lo lắng thêm nữa. Nhưng mình muốn ngước nhìn bầu trời đêm lần cuối để nói lời từ biệt. Mình ra sân trong, đang thẫn thờ nhìn trời thì Yuki đến.
+473|Mình hiểu lầm rằng Yuki nói dối là có phép thuật nói chuyện được với Pegasus, nên đã nổi giận với em ấy.
+474|Mọi người đã chứng minh cho mình rằng Yuki không nói dối.
+475|◆ Khoảng 25 giờ (1 giờ sáng)
+476|Tất cả về phòng bệnh và đi ngủ.
+477|Chương 3: Yuki
+478|“Hòn đá Triết gia bị trộm mất rồi!!” Taiyo la lối trong phòng bệnh.
+479|Chiếc hộp Taiyo mang về trống rỗng.
+480|Nhắc mới nhớ, hình như một tuần trước tớ thấy Hoshino đào gì đó ở sân trong.
+481|Tớ chưa từng thấy Taiyo giận đến thế, còn Hoshino trông cũng có gì đó khác lạ.
+482|Nếu thật sự có ai đó đã lấy trộm, thì hẳn phải có lý do.
+483|Đêm qua, khi tớ bị anh Hare nghi là nói dối, mọi người đã hợp sức giúp tớ.
+484|Nếu cứ thế này mà không tìm ra thủ phạm đã lấy trộm Hòn đá Triết gia, thì sự nghi kỵ sẽ còn mãi.
+485|…Tớ không muốn thế.
+486|Phải tìm ra thủ phạm và để người đó nói thật.
+487|Bọn tớ chắc chắn làm lại được. Vì bọn tớ đã luôn sống bên nhau, như một gia đình mà.
+488|4 đứa cùng tìm hiểu về Pegasus vì anh Hare. Hình như Pegasus đã hết tuổi thọ và chết rồi. Anh Hare buồn thì tớ cũng buồn.
+489|Anh Hare rời phòng bệnh. Tớ cũng rời phòng bệnh, đến thư viện.
+490|Giữa đường, từ hành lang tớ thấy anh Hare ở sân trong. …Lúc này cứ để anh ấy yên vậy.
+491|Tớ vào thư viện và đọc sách học thuật.
+492|Đang tập trung đọc sách thì Taiyo vào thư viện.
+493|Hình như cậu nhóc đang đọc sách gì đó về các tòa nhà. Ra vậy, đúng kiểu con trai thích.
+494|Tớ lại đọc tiếp cuốn sách của mình.
+495|Đọc xong, tớ cùng Taiyo về phòng bệnh.
+496|Trong phòng bệnh chỉ có một mình Hoshino. Một lát sau, anh Hare từ phòng học trở về.
+497|Thấy anh Hare rời phòng bệnh, tớ đi theo ra sân trong.
+498|Tớ không dùng được phép thuật nữa nên suýt bị anh Hare hiểu lầm là đứa nói dối, nhưng nhờ mọi người mà hiểu lầm đã được hóa giải.
+499|…Thật sự may quá.
+500|Chương 3: Taiyo
+501|Buổi sáng, tớ dậy sớm hơn mọi khi.
+502|Nhớ lại giấc mơ vớ vẩn hôm qua, tớ một mình lẻn khỏi phòng bệnh, ra sân trong.
+503|Dưới gốc cây lớn ở sân trong, bọn tớ có chôn Hòn đá Triết gia đựng trong hộp.
+504|Hòn đá Triết gia là viên đá huyền thoại nghe nói biến mọi điều ước thành hiện thực, mà thôi, tất nhiên cái của bọn tớ là đồ giả.
+505|Tớ với Hoshino rủ nhau “Làm Hòn đá Triết gia đi!”, rồi mài một viên đá ở sân trong, làm ra một thứ trông giông giống.
+506|Nói cho đúng thì là tình cờ mà được.
+507|Tất nhiên nó không biến mọi điều ước thành hiện thực. …Chỉ là nó phát sáng rất đẹp trong bóng tối. Làm ra được thứ như vậy, có khi bọn tớ đỉnh thật ấy chứ.
+508|“Coi như báu vật của riêng hai đứa mình nhé!” Thế là bọn tớ chôn nó ở sân trong.
+509|Tớ lấy cái xẻng mang từ phòng bệnh ra, đào dưới gốc cây lớn ở sân trong thì thấy chiếc hộp.
+510|Mở hộp ra… Hòn đá Triết gia biến mất rồi. Đêm hai ngày trước tớ đã cùng Hoshino kiểm tra, chắc chắn nó vẫn còn.
+511|Ai đã làm chuyện này, và vì sao?
+512|Chỗ giấu Hòn đá Triết gia thì chỉ có tớ và Hoshino biết thôi mà.
+513|…Không, nhắc mới nhớ, ba ngày trước, lúc tớ lén đào hố ở sân trong để ngắm Hòn đá Triết gia, hình như anh Hare đã nhìn thấy. Lúc đó tớ tưởng không bị phát hiện, nhưng mà…
+514|Dù sao thì chắc chắn là nó mất rồi. Kẻ nào lấy trộm báu vật của người khác, tớ tuyệt đối không tha!
+515|4 đứa cùng tìm hiểu về Pegasus vì anh Hare. Dù là hết tuổi thọ, nhưng bạn mình chết thì… chắc là buồn lắm.
+516|Bọn tớ được người đàn ông mặc áo blouse trắng gọi đi học ở phòng học. Hôm nay chỉ có mình người đó giám sát.
+517|Học xong, 4 đứa về phòng bệnh ăn. Lúc này cái xẻng của tớ chắc chắn vẫn ở phòng bệnh.
+518|Anh Hare và chị Yuki rời phòng bệnh.
+519|Tớ chơi gấp giấy với Hoshino. Cậu ấy toàn làm ra mấy thứ khiến tớ phải thốt lên “Cái đó mà cũng gấp bằng giấy được hả!?” Không thể thua được!
+520|Làm đồ thì quên cả thời gian. Hoshino dùng giấy gấp ra “Dải Ngân hà”. Cái này là nghệ thuật luôn rồi còn gì?
+521|Mà, mà “Tháp Eiffel” tớ làm cũng đâu có thua.
+522|Tớ buồn đi vệ sinh nên rời phòng bệnh.
+523|Trên đường đến nhà vệ sinh, từ hành lang tớ thấy anh Hare ở sân trong. Anh ấy vẫn còn nhớ Pegasus à?
+524|Đến nhà vệ sinh. Hoshino đúng là đỉnh như mọi khi, lần tới làm gì đây ta? Hay ra thư viện xem sách tra cứu gì đó, tìm thứ muốn làm vậy.
+525|Vào thư viện thì thấy chị Yuki đang đọc sách một mình. Chị ấy đọc cuốn trông khó nhằn lắm, đúng là người lúc nào cũng gần đạt điểm tuyệt đối.
+526|Tớ mở một cuốn sách tra cứu cũ về các tòa nhà, xem nhà cửa của đủ nước. Lần tới làm Tháp Mặt trời chắc được đấy.
+527|◆ 16 giờ
+528|Tớ về phòng bệnh. Trong phòng bệnh chỉ có một mình Hoshino.
+529|Sau đó, anh Hare từ phòng học trở về.
+530|Người lớn mặc áo blouse trắng gọi, tất cả sang phòng học và học bài.
+531|Tất cả về phòng bệnh, ăn tối rồi ngủ.
+532|◆ Khoảng 24 giờ (nửa đêm)
+533|Hoshino gọi tớ dậy, hai đứa ra sân trong thì gặp anh Hare đang quay về phòng bệnh.
+534|Vì chị Yuki, mọi người cùng chứng minh là chị ấy từng dùng được phép thuật.
+535|Tất cả về phòng bệnh và ngủ.
+536|Chương 3: Hoshino
+537|Dưới gốc cây lớn ở sân trong, chúng em có chôn Hòn đá Triết gia đựng trong hộp. Đó là bí mật chỉ của riêng Taiyo và em.
+538|Nhưng khoảng một tuần trước, vì muốn ngắm Hòn đá Triết gia nên em đã đào lên một mình, và có thể chị Yuki đã nhìn thấy.
+539|Trông chị Yuki có vẻ không để ý, nhưng em vẫn lo không biết có bị phát hiện không.
+540|Hòn đá Triết gia là viên đá huyền thoại, nghe nói biến mọi điều ước thành hiện thực.
+541|Em và Taiyo bàn nhau muốn làm Hòn đá Triết gia, rồi mài một viên đá ở sân trong để làm ra nó.
+542|Nói cho đúng thì là tình cờ mà được. Em thấy mình chẳng thể nào làm ra cái giống thế nữa.
+543|Tất nhiên nó không biến mọi điều ước thành hiện thực… Chỉ là nó phát sáng rất đẹp trong bóng tối.
+544|Taiyo bảo em: “Hoshino nhìn này! Nó phát sáng, y như Hòn đá Triết gia trong truyện tranh luôn!”
+545|Em nhìn viên đá thì đúng là nó phát sáng rất đẹp. “Coi như báu vật của riêng hai đứa mình nhé!” Thế là chúng em chôn nó ở sân trong.
+546|Để không ai dễ dàng đào lên được, chúng em đã dùng cái xẻng của Taiyo chôn hơi sâu một chút.
+547|“Hòn đá Triết gia bị trộm mất rồi!!” Taiyo la lối trong phòng bệnh. Đúng là Hòn đá Triết gia đã biến mất khỏi chiếc hộp Taiyo mang về. Đêm hai ngày trước chắc chắn nó vẫn còn mà.
+548|Chỗ giấu Hòn đá Triết gia thì chỉ có em và Taiyo biết… Không, có thể chị Yuki cũng biết.
+549|Lấy trộm báu vật của riêng Taiyo và em… Em tuyệt đối không tha thứ đâu!!!
+550|4 đứa cùng tìm hiểu về Pegasus vì anh Hare. Dù là hết tuổi thọ, nhưng bạn mình chết thì… buồn lắm ạ.
+551|Chúng em được người đàn ông mặc áo blouse trắng gọi đi học ở phòng học. Hôm nay chỉ có mình người đó giám sát.
+552|Học xong, 4 đứa về phòng bệnh ăn trưa.
+553|Anh Hare và chị Yuki rời phòng bệnh.
+554|Em chơi gấp giấy với Taiyo. Cậu ấy toàn làm ra những thứ khiến em phải thốt lên “Cái đó mà cũng gấp bằng giấy được sao!?” Em không thể thua được!
+555|Làm đồ thì em quên cả thời gian. Taiyo dùng giấy gấp ra “Tháp Eiffel”. Giỏi quá, Taiyo ngầu ghê.
+556|“Dải Ngân hà” em làm cũng đẹp lắm ạ.
+557|Chơi gấp giấy xong, Taiyo rời phòng bệnh. Em không có việc gì đặc biệt nên ở lại phòng bệnh dọn dẹp một mình.
+558|Đang dọn dẹp thì em thấy anh Hare đi ngoài hành lang về phía phòng học.
+559|Anh ấy đi học bài à, vẫn chăm chỉ như mọi khi.
+560|Chị Yuki và Taiyo trở về phòng bệnh.
+561|Sau đó, anh Hare từ phòng học trở về.
+562|Người lớn mặc áo blouse trắng gọi, tất cả sang phòng học và học bài.
+563|Tất cả về phòng bệnh, ăn tối rồi ngủ ạ.
+564|Em gọi Taiyo dậy, hai đứa ra sân trong thì gặp anh Hare đi ngược chiều.
+565|Vì chị Yuki, mọi người đã cùng chứng minh là chị ấy từng dùng được phép thuật.
+566|Tất cả về phòng bệnh và ngủ ạ.
+567|[Chương 3 “Hoshino, Taiyo và Hòn đá Triết gia”]
+568|Trong Chương 3, các bạn có thể điều tra toàn bộ bệnh viện.
+569|Trong Chương 3, ngoài thảo luận chung, các bạn còn được nói chuyện riêng, tối đa hai người.
+570|Các bạn cũng có thể nói chuyện tay đôi với một người nhất định.
+571|Chương 3 kéo dài 20 phút.
+572|Khi hết 20 phút, mỗi người sẽ bỏ phiếu xem ai trong số [Hare, Yuki, Taiyo, Hoshino] là thủ phạm.
+573|Vậy thì, Chương 3 bắt đầu.
+574|Sân trong 1
+575|Phòng nhân viên
+576|Sân trong 2
+577|Thư viện
+578|Phòng tư liệu
+579|Lối ra vào
+580|…Khi hết 20 phút, mời các bạn sang phần bỏ phiếu thủ phạm.
+581|[Bỏ phiếu thủ phạm]
+582|Trong số những người biết đến sự tồn tại của Hòn đá Triết gia là “Hare, Yuki, Taiyo, Hoshino”, hãy chọn người mà bạn cho là “thủ phạm đã lấy trộm Hòn đá Triết gia”; 4 người chơi cùng bỏ phiếu một lúc (chẳng hạn gõ sẵn vào khung chat rồi đồng loạt gửi đi).
+583|Khi đã xác định được người chơi nhận nhiều phiếu nhất, mời các bạn đi tiếp.
+584|Nếu bằng phiếu, hãy coi cả hai đều là người nhận nhiều phiếu nhất và tiếp tục.
+585|Sân trong 1
+586|Ở sân trong có một cái xẻng lớn.
+587|Đó là cái Taiyo dùng để đào hố sáng nay.
+588|Cái xẻng là đồ của Taiyo, bình thường để trong phòng bệnh.
+589|Phòng bệnh 1
+590|Có một chiếc hộp nhỏ dính đất.
+591|Đó là chiếc hộp Taiyo mang từ sân trong về, bên trong trống rỗng.
+592|Không tìm thấy Hòn đá Triết gia trong túi của 4 đứa trẻ hay trong phòng bệnh.
+593|Phòng nhân viên
+594|Phòng nhân viên đã khóa cửa.
+595|Sân trong 2
+596|Có cái hố nơi chiếc hộp từng được chôn.
+597|Không thể nào đào cái hố này bằng tay không.
+598|Nếu có xẻng thì khoảng 30 phút là đào được.
+599|Phòng bệnh 2
+600|Trong góc phòng bệnh có một cái kệ.
+601|Bình thường cái xẻng được để ở đây.
+602|Khi có người khác trong phòng bệnh thì không thể nào mang cái xẻng ra ngoài được.
+603|Thư viện
+604|Trong thư viện không có cuốn sách nào đáng chú ý.
+605|Phòng tư liệu
+606|Phòng tư liệu đã khóa cửa.
+607|Lối ra vào
+608|Lối ra vào của bệnh viện. Một cánh cửa kiên cố.
+609|Lối ra vào đã khóa.
+610|[Chương 3 “Hoshino, Taiyo và Hòn đá Triết gia” – Phần sau]
+611|Sau khi suy luận, 4 đứa trẻ đã nhắm ra người có lẽ là thủ phạm.
+612|Người nhận nhiều phiếu nhất phủ nhận: {“Tôi không hề lấy trộm Hòn đá Triết gia!”}
+613|…Một sự im lặng khó chịu bao trùm.
+614|Bỗng nhiên, cả nhóm cảm thấy có bóng người trong bệnh viện.
+615|4 đứa trẻ quyết định điều tra thêm một chút nữa.
+616|Trong phần sau của Chương 3, các bạn lại có thể điều tra toàn bộ bệnh viện.
+617|Trong phần sau của Chương 3, ngoài thảo luận chung, các bạn vẫn được nói chuyện riêng, tối đa hai người.
+618|Các bạn cũng có thể nói chuyện tay đôi với một người nhất định.
+619|Vậy thì, phần sau của Chương 3 kéo dài 10 phút, bắt đầu.
+620|Phòng nhân viên 1
+621|Phòng nhân viên 2
+622|Phòng nhân viên 3
+623|Phòng nhân viên 4
+624|…Khi hết 10 phút, mời các bạn đi tiếp.

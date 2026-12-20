@@ -1,0 +1,364 @@
+# Polish translation, part 3 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | text
+#
+#
+#
+#
+#
+#
+#
+625|Archiwum 1
+626|Archiwum było otwarte.
+627|Ktoś splądrował archiwum.
+628|Na podłodze leżała pojedyncza notatka.
+629|„Mari Sumizora ukradła dokumenty i uciekła.
+630|...Możliwe, że są też inne szkody”.
+631|Pokój personelu 1
+632|Pokój personelu był otwarty.
+633|W środku nikogo nie było, więc zakradacie się do niego.
+634|Jest tu regał magazynowy.
+635|Leżały na nim rozmaite narzędzia: łopaty, młotki, łomy i tym podobne.
+636|...Łopata wydaje się trochę brudna.
+637|W głębi pokoju personelu też są drzwi, ale były zamknięte na klucz.
+638|Biblioteka
+639|Był tu nowy atlas kamieni szlachetnych.
+640|Otwieracie go na stronie o kamieniu filozoficznym.
+641|Jasno lśniący kamień zwany kamieniem filozoficznym.
+642|Może powstać tylko wtedy, gdy mistrz w swoim fachu dokona cudu.
+643|To, że spełnia każde życzenie, jest jedynie bajką, ale kamień filozoficzny ma wysoką wartość jako klejnot i sprzedaje się za ogromne sumy.
+644|Po jego sprzedaży miałoby się dość pieniędzy, by bawić się do końca życia.
+645|Archiwum 2
+646|Ktoś splądrował archiwum.
+647|Na półce był plan szpitala.
+648|Wygląda na to, że szpital ma podziemia.
+649|Nie wiadomo, skąd się do nich wchodzi.
+650|Pokój personelu 2
+651|Jest tu lista obecności.
+652|Wygląda na to, że 6 lipca z personelu do pracy przyszli tylko „Kazu Honda” i „Mari Sumizora”.
+653|Kazu Honda to zapewne ten dorosły w białym kitlu, który był tu wczoraj.
+654|Rzeczywiście, na plakietce na jego piersi było napisane „Kazu Honda”.
+655|Pokój personelu 3
+656|Na biurku leżała nowa kartka z napisem „Raport ze śledztwa”.
+657|„W sprawie Mari Sumizory: ostatnio z pokoju personelu często znikają rzeczy.
+658|Detektyw sprawdził na zlecenie Mari Sumizorę i wygląda na to, że ma ona ogromne długi”.
+659|Pokój personelu 4
+660|Jest tu wiele monitorów, ale tylko jeden był włączony.
+661|Widać na nim obraz z kamery monitoringu.
+662|Pokazuje salę chorych; dało się też obejrzeć nagranie z 6 lipca.
+663|Wygląda na to, że 6 lipca od 12:00 do 17:00 Hoshino ani razu nie wyszła z sali chorych.
+664|Gdy cała czwórka rozmawiała w sali chorych, otworzyły się drzwi.
+665|Dorosły w białym kitlu... to Kazu Honda.
+666|{„Mari Sumizora ukradła szpitalne dokumenty i inne rzeczy, po czym uciekła”.}
+667|{„Wiele jej zachowań budziło podejrzenia i prowadziliśmy śledztwo, ale zaczęła działać, zanim zdążyliśmy przedstawić jej dowody”.}
+668|{„Kamień filozoficzny to bez wątpienia również sprawka Mari Sumizory”.}
+669|Wypowiada te słowa beznamiętnie, bez emocji. Cała czwórka słuchała go nieobecna myślami.
+670|Przekazawszy to, mężczyzna w białym kitlu wychodzi z sali chorych.
+671|Pani Malice ukradła kamień filozoficzny.
+672|Dowody znalezione w szpitalu i fakt, że pani Malice, która była z nimi codziennie, nagle zniknęła, aż nadto wystarczyły, by uwierzyć w te słowa.
+673|Zniknął Pegaz Hare, Yuki straciła zdolność używania magii, Taiyo i Hoshino skradziono kamień filozoficzny... a teraz zniknęła nawet pani Malice.
+674|Tego dnia cała czwórka zasnęła, nie zamieniwszy ani słowa.
+675|Klik klik klik klik.
+676|W pokoju personelu mężczyzna w białym kitlu, oświetlony blaskiem monitorów, pisze na klawiaturze.
+677|Na licznych ekranach kamery monitoringu pokazywały każdy zakątek szpitala.
+678|Obiekt nr 028 „Hare”
+679|Iluzja Pegaza znika.
+680|Przygotowano w bibliotece różne materiały i skutecznie wmówiono mu, że Pegaz umarł, bo jego życie dobiegło kresu.
+681|6 lipca. Bezpiecznie uwolniony od iluzji.
+682|Obiekt nr 055 „Yuki”
+683|Ulega iluzji, że potrafi używać magii. Próbowano ją nakłonić, by nigdy więcej jej nie używała, ale bezskutecznie.
+684|Zmiana na plan B. Plan przebiegł bez problemów, skutecznie wmówiono jej, że magowie w wieku 10 lat tracą zdolność używania magii.
+685|Obiekt nr 099 „Hoshino”, obiekt nr 100 „Taiyo”
+686|Ulegają wspólnej iluzji. Tworzą fikcyjny przedmiot zwany kamieniem filozoficznym.
+687|Przy wspólnej iluzji łatwo o rozbieżności w relacjach i wszystkie dotychczasowe próby uwolnienia od niej obiektów zakończyły się niepowodzeniem.
+688|Skutecznie wmówiono im, że kamień filozoficzny ukradła Mari Sumizora.
+689|7 lipca. Bezpiecznie uwolnieni od iluzji.
+690|Skończywszy pisać, mężczyzna w białym kitlu głęboko westchnął i opadł na oparcie krzesła.
+691|— W następnej chwili rozległ się huk eksplozji.
+692|Przejdź do ostatniego rozdziału →
+693|Ostatni rozdział „Dzieci i iluzja”
+694|Ostatni rozdział „Dzieci i iluzja”
+695|Nagły huk eksplozji i wstrząs wyrwały was ze snu.
+696|Co się stało? Cała czwórka wybiega na korytarz.
+697|Lampy i inne rzeczy pospadały i na korytarzu panował chaos, ale sam budynek wygląda na nienaruszony.
+698|Czuć lekki zapach spalenizny.\nMoże gdzieś się pali. Nie wiadomo, skąd dochodzi ten zapach, ale jeśli nic się nie zmieni, pewnie wszyscy zginiecie.
+699|Gdzie są dorośli?\nTak czy inaczej, musicie współpracować i się stąd wydostać.
+700|W ciągu tych kilku dni straciliście bardzo wiele, ale przecież jesteście... rodziną.
+701|Cała czwórka postanowiła przeszukać szpital i spróbować ucieczki.
+702|W ostatnim rozdziale można swobodnie wchodzić do wszystkich miejsc.
+703|Przemieszczajcie się i przeszukujcie te same miejsca wszyscy razem, szukając drogi ucieczki.
+704|Możecie zacząć od dowolnego pomieszczenia.
+705|Poniżej zebrano też dowody znalezione do tej pory (rozdziały 1–3), czyli własne informacje i wyniki śledztwa, z których również możecie korzystać.
+706|Limit czasu to 10 minut. W tym czasie wspólnie przedyskutujcie i ustalcie sposób ucieczki.
+707|Sala chorych
+708|Dziedziniec
+709|Sala nauki
+710|Plan szpitala (z pomieszczeniem ???)
+711|[Rozdział 1: lista dowodów]
+712|Stara i zniszczona książka z obrazkami. Chyba czytaliśmy ją we czwórkę, gdy byliśmy mali. To opowieść o kamieniu filozoficznym, o którym mówi się, że spełnia każde życzenie.
+713|[Rozdział 2: lista dowodów]
+714|・Biblioteka 1 „O magach”
+715|„Każdy mag może używać tylko jednego rodzaju magii. To zdolność wrodzona, której nie da się nabyć przez ćwiczenia. Zdarza się, że pewnego dnia moc budzi się nagle”.
+716|・Biblioteka 2 „O magach 2”
+717|„Gdy mag kończy 10 lat, nie może już używać magii”.
+718|・Sala chorych 1 „Czyjś dziennik”
+719|Dziennik spisany na starym i zniszczonym papierze. Leżał pod łóżkiem.
+720|„Nagle nie mogę już używać magii. Dlaczego?”
+721|Na papierze widniało imię „Miyabi”. To imię dziecka, które zostało wypisane dawno temu.
+722|・Sala chorych 2 „Dziennik Yuki 1”
+723|„Pierwszy raz użyłam magii. Udało mi się porozmawiać z mamą, której nigdy wcześniej nie spotkałam. Z tą samą duszą można porozmawiać tylko raz, więc już się z nią nie zobaczę, ale nawet ten jeden raz mnie ucieszył”.
+724|・Sala chorych 3 „Dziennik Yuki 2”
+725|„Mężczyzna w białym kitlu powiedział mi, że nie wolno mi już używać magii i że absolutnie nikomu nie wolno mi mówić, że to potrafię. Jeśli ktoś się dowie, podobno stanie się coś strasznego. O ile nie wydarzy się coś naprawdę ważnego, będę milczeć o tym, że umiem używać magii...”
+726|・Archiwum 1 „Karta pacjenta: Yuki”
+727|Drzwi archiwum były otwarte, więc dało się wejść. Nowy dokument.
+728|„U pacjentki Yuki przebudziły się moce maga. Magowie są prześladowani, więc musimy dopilnować, by ukrywała, że jest magiem”.
+729|・Archiwum 2 „Karta pacjenta: Hare”
+730|„Wygląda na to, że pacjenta Hare kochają zwierzęta. Przywiązał się do niego Pegaz, który rzadko przywiązuje się do ludzi”.
+731|・Archiwum 3 „Karta pacjenta: Hoshino i Taiyo”
+732|„Pacjenci Hoshino i Taiyo mają zręczne ręce i potrafią stworzyć wszystko. Ich przyszłość zapowiada się ciekawie”.
+733|[Rozdział 3: lista dowodów]
+734|・Pokój personelu: pokój personelu był otwarty. W środku nikogo nie było, więc zakradacie się do niego.
+735|Jest tu regał magazynowy. Leżały na nim rozmaite narzędzia: łopaty, młotki, łomy i tym podobne.
+736|Jest tu lista obecności. Wygląda na to, że 6 lipca z personelu byli tylko „Kazu Honda” i „Mari Sumizora”.
+737|Kazu Honda to zapewne ten dorosły w białym kitlu, który był tu wczoraj.
+738|Rzeczywiście, na plakietce na jego piersi było napisane „Kazu Honda”.
+739|„W sprawie Mari Sumizory: ostatnio z pokoju personelu często znikają rzeczy. Detektyw sprawdził na zlecenie Mari Sumizorę i okazało się, że miała ogromne długi”.
+740|Jest tu wiele monitorów, ale tylko jeden był włączony. Widać na nim obraz z kamery monitoringu.
+741|Pokazuje salę chorych; dało się też obejrzeć nagranie z 6 lipca.
+742|Wygląda na to, że 6 lipca od 12:00 do 17:00 Hoshino nie wyszła z sali chorych.
+743|・Archiwum: archiwum było otwarte.
+744|Archiwum zostało splądrowane. Na podłodze leżała czyjaś notatka.
+745|„Mari Sumizora ukradła dokumenty i uciekła. Możliwe, że są też inne szkody”.
+746|Archiwum zostało splądrowane. Na półce był plan szpitala. Wygląda na to, że szpital ma podziemia. Nie wiadomo, skąd się do nich wchodzi.
+747|・Biblioteka: atlas kamieni szlachetnych: nowa książka. Otwieracie ją na stronie o kamieniu filozoficznym. Jasno lśniący kamień zwany kamieniem filozoficznym. Może powstać tylko wtedy, gdy mistrz w swoim fachu dokona cudu.
+748|To, że spełnia każde życzenie, jest jedynie bajką, ale kamień filozoficzny ma wysoką wartość jako klejnot i sprzedaje się za ogromne sumy. Po jego sprzedaży miałoby się dość pieniędzy, by bawić się do końca życia.
+749|...Gdy minie 10 minut, ustalcie wspólnie sposób ucieczki i przejdźcie dalej.
+750|Sala chorych
+751|Sala, w której mieszka czworo dzieci.
+752|Półka się przewróciła, a lampy są potłuczone.
+753|Na szczęście chyba nikomu nic się nie stało.
+754|W sali chorych jest okno z widokiem na dziedziniec, ale nie ma żadnego okna, którym dałoby się wyjść na zewnątrz.
+755|[Zwłoki Kazu Hondy]
+756|Mężczyzna w białym kitlu nie żyje, przygnieciony regałem. To pewnie skutek niedawnego wstrząsu.
+757|[Monitory]
+758|Wszystkie liczne monitory spadły od wstrząsu i są zepsute.
+759|[Dokumenty]
+760|Regał się rozpadł i na podłodze leżały kartki z napisem „Dane obiektów”.
+761|Obiekt nr 010 „Yuu”. Iluzja feniksa; zgon.
+762|Obiekt nr 011 „Miyabi”. Iluzja magii; zgon.
+763|[Drzwi]
+764|W głębi pokoju personelu są drzwi. Są jednak zamknięte na klucz i nie da się ich otworzyć.
+765|Dziedziniec
+766|Otwarta przestrzeń, z której widać niebo.
+767|Dach jest jednak zbyt wysoko, więc nie da się stąd wydostać na zewnątrz.
+768|Sala nauki
+769|Sala nauki, która była otoczona szkłem.
+770|Od niedawnego wstrząsu wszystkie szyby popękały.
+771|W głębi są drzwi.
+772|...Były otwarte.
+773|???
+774|Dzięki planowi szpitala z archiwum cała czwórka zorientowała się, że istnieją podziemia, i szuka do nich drogi.
+775|Historia budowli, która była w bibliotece.\n„Każdy budynek wznosi się na podstawie doskonałych obliczeń. Ciekawie jest zastanawiać się, dlaczego zbudowano go właśnie w taki sposób.
+776|W pomieszczeniu zbudowanym wyjątkowo solidnie zapewne coś ukryto”.
+777|Szyby w sali nauki popękały i dało się wejść do pomieszczenia w głębi.
+778|Wchodzą tam i zauważają, że z podłogą jest coś nie tak.
+779|Przypominają sobie, że na regale w pokoju personelu leżały rozmaite narzędzia: łopaty, młotki, łomy i tym podobne, i przynoszą je.
+780|Na zewnątrz jest dziwnie głośno. ...Mają złe przeczucia.
+781|Gdy wspólnymi siłami rozbili podłogę, znaleźli drabinę prowadzącą do podziemi.\nPatrząc w ciemność, o której nie wiedzieli nawet, dokąd prowadzi, cała czwórka, która nigdy nie opuściła szpitala, zawahała się.
+782|{„Uciekajcie!”}
+783|— Usłyszeli głos pani Malice.
+784|Oczywiście tylko im się zdawało – rozglądają się, ale pani Malice nie ma.\nTen głos dodał im jednak odwagi i cała czwórka postanowiła zejść po drabinie.
+785|Ostrożnie schodzą po długiej, długiej drabinie w ciemność.
+786|— Z powierzchni dobiega potężny huk. Po tym dźwięku mogli się domyślić, że szpital się zawalił.
+787|Klik klik klik klik
+788|W pokoju personelu mężczyzna w białym kitlu, oświetlony blaskiem monitorów, pisze na klawiaturze.\nNa licznych ekranach kamery monitoringu pokazywały każdy zakątek szpitala.
+789|— Biorę udział w diabelskich badaniach.
+790|Mój kraj wkrótce rozpocznie wojnę. Do tego potrzebna jest broń lepsza niż w innych krajach.\nStworzyć ludzi o wybitnych umysłach, by opracować wybitną broń – takie zadanie mi powierzono.
+791|...Pobudzić nadmierny rozwój mózgu, głównie płatów czołowych, i sztucznie stworzyć „geniuszy”.
+792|Operujemy niczego nieświadome dzieci i w tym szpitalu wychowujemy je na geniuszy.
+793|Wszystko to dla kraju. Moje serce umarło dawno temu.
+794|Wydawało się, że operacje się powiodły, ale pewnego dnia odkryto skutek uboczny operowania mózgu.
+795|{„Panie doktorze, na dziedzińcu jest wróżka!!!”}
+796|Obiekt nr 001 „Akane” tuż przed ukończeniem 7 lat nagle zaczęła mówić takie rzeczy.\nGdy poszedłem na dziedziniec, oczywiście nic takiego tam nie było. To naturalne, bo wróżki istnieją tylko w bajkach.\nKiedy powiedziałem o tym Akane, złapała się za głowę... i umarła.
+797|Obiekt nr 002 „Masami”, obiekt nr 003 „Tamai”, obiekt nr 004 „Airi”.\nWszystkie te dzieci widziały coś, co nie istnieje, i w chwili, gdy zrozumiały, że to nie istnieje, umierały, trzymając się za głowę.
+798|Postanowiłem nazwać to zjawisko [chorobą iluzji].
+799|Dzieci, które przeszły operację mózgu, pewnego dnia nagle ulegają iluzji. Są przekonane, że istnieje coś, czego nie ma.\nA gdy zrozumieją, że ta iluzja nie istnieje, umierają.
+800|Opracowałem plan, by uwolnić dzieci od iluzji.\nPlan polega na wmówieniu im, że iluzje, które widzą, naprawdę istniały, a zniknęły z innego powodu.\nWiele razy zawiodłem i wiele, wiele dzieci umarło.
+801|...Nie ma już odwrotu. Mam swoją dumę badacza.
+802|Przeżyło tylko 4 dzieci.\nSkoro zaprzedałem duszę diabłu, muszę odnieść sukces choćby z jednym z nich. Inaczej naprawdę będę tylko mordercą.
+803|Obiekt nr 028 „Hare”\nIluzja Pegaza znika.\nPrzygotowano w bibliotece różne materiały i skutecznie wmówiono mu, że Pegaz umarł, bo jego życie dobiegło kresu.\n6 lipca. Bezpiecznie uwolniony od iluzji.
+804|Obiekt nr 055 „Yuki”\nUlega iluzji, że potrafi używać magii. Próbowano ją nakłonić, by nigdy więcej jej nie używała, ale bezskutecznie.\nZmiana na plan B. Plan przebiegł bez problemów, skutecznie wmówiono jej, że magowie w wieku 10 lat tracą zdolność używania magii.\n6 lipca. Bezpiecznie uwolniona od iluzji.
+805|Obiekt nr 099 „Hoshino”, obiekt nr 100 „Taiyo”\nUlegają wspólnej iluzji. Tworzą fikcyjny przedmiot zwany kamieniem filozoficznym.\nPrzy wspólnej iluzji łatwo o rozbieżności w relacjach i wszystkie dotychczasowe próby uwolnienia od niej obiektów zakończyły się niepowodzeniem.\nSkutecznie wmówiono im, że kamień filozoficzny ukradła Mari Sumizora.\n7 lipca. Bezpiecznie uwolnieni od iluzji.
+806|— Iluzje, które widzą dzieci, pewnego dnia nagle znikają bez żadnego ostrzeżenia.
+807|Żeby móc na to zareagować, zainstalowałem w całym szpitalu kamery monitoringu i nieustannie wszystko obserwowałem.
+808|Hare pewnego dnia uległ iluzji Pegaza, a potem nagle przestał go widzieć.\nZawczasu kazałem sporządzić atlasy rzeczy, które nie istnieją, takie jak atlas mitycznych stworzeń.
+809|Gdy to nastąpiło, wystarczyło położyć je w bibliotece, a dzieci same wydedukowały, że Pegaz umarł, bo jego życie dobiegło kresu.
+810|Yuki marzyła o magii.
+811|Sądziłem, że wystarczy zabronić jej używania magii, ale sama próbowała jej użyć.\nŻeby nie odkryła, że magia była iluzją, doprowadziłem do tego, że wydedukowano, i wmówiłem jej, że w wieku 10 lat nie można już używać magii.
+812|Najbardziej kłopotliwa jest wspólna iluzja. Taiyo ubrał w słowa iluzję, że {„kamień świeci”}, i Hoshino zaczęła widzieć to samo. We wspólnej iluzji każde z nich tworzy to, co widzi, na podstawie mglistego wyobrażenia, więc łatwo o rozbieżności w relacjach i w wielu przypadkach odkrywają, że to iluzja.
+813|Taiyo i Hoshino włożyli kamień filozoficzny do pudełka i ukryli na dziedzińcu, więc najwyraźniej nie zauważyli, że coś się nie zgadza.
+814|Doprowadziłem do tego, że wydedukowali, iż kamień filozoficzny ukradła Mari Sumizora, i bezpiecznie uwolniłem ich od wspólnej iluzji.
+815|A potem —
+816|Wraz ze zniknięciem Mari Sumizory rozwiązał się także największy problem.
+817|Zniknęła wspólna iluzja całej czwórki: [Mari Sumizora].
+818|Jak wyglądała Mari Sumizora w oczach dzieci?
+819|Istnieje tylko w iluzji dzieci i nie wiem nawet, jakimi znakami zapisuje się jej imię i nazwisko.
+820|Ale tylko wtedy, gdy o niej rozmawiały, dzieci wyglądały na naprawdę szczęśliwe.
+821|...W ten sposób powstało 4 geniuszy.
+822|Co teraz będzie z tym krajem, z tym światem? Czy to, co zrobiłem, było słuszne?
+823|Pragnę, by w przyszłości tych dzieci była nadzieja.
+824|Finał „Malice iluzji”
+825|???
+826|Tajemnicze pomieszczenie między pokojem personelu a salą nauki.
+827|Nawet lampy nie są zniszczone, można się więc domyślić, że zbudowano je wyjątkowo solidnie.
+828|Stoją tu biurka i regały, ale nie widać nic szczególnie przydatnego.
+829|Podłoga w ???
+830|Finał „Malice iluzji”
+831|Powoli i ostrożnie cała czwórka schodzi do podziemi.
+832|Nawet drabina, która zdawała się nie mieć końca, wreszcie się skończyła.
+833|W podziemiach chyba jest prąd, bo tu i ówdzie palą się światła.
+834|{Hare: „Co my teraz zrobimy? Przecież nawet ze szpitala wychodzę pierwszy raz...”}\nGdy Hare szepnął to niespokojnie, jego głos odbił się echem w podziemnym przejściu.
+835|{Yuki: „Będzie dobrze. Jeśli jestem z Hare... jeśli jesteśmy razem, jakoś sobie poradzimy”.}\nYuki niepewnie rusza podziemnym przejściem.
+836|{Hoshino: „Gdzie my jesteśmy? Czy szpital, czy pani Malice... czy nic im nie jest?”}\nPowiedziała Hoshino, patrząc na Taiyo.
+837|{Taiyo: „Zapomnij o niej! Przecież ukradła nasz skarb!!”}\nTaiyo podniósł głos, jakby nagle sobie o tym przypomniał.
+838|— Z głębi podziemnego przejścia dobiegają kroki.
+839|I to nie jednej czy dwóch osób. To kroki co najmniej dziesięciu ludzi.
+840|Instynkt ostrzega: uciekać. Rozglądają się w poszukiwaniu drogi ucieczki, ale nie ma innej niż drabina, po której zeszli.
+841|Leży tu porzucone pudło, w którym zmieściłoby się małe dziecko.\nHare i Yuki nawet się nie naradzali – uznali to za coś, co starsi po prostu powinni zrobić.
+842|Wpychają Hoshino i Taiyo do pudła, mówią tylko: {„Nie wydawajcie żadnego dźwięku”} – i zamykają wieko.
+843|Kilka sekund później przed Hare i Yuki pojawili się ludzie ubrani jak żołnierze.
+844|Taiyo i Hoshino nie mogli nic zrobić, tylko drżeli w ciemności.
+845|2035: Ośrodek badawczy w pewnym kraju zostaje zbombardowany.
+846|Odkryto rozległy podziemny obiekt, a dwoje znajdujących się tam badanych (Hare i Yuki) zostaje uprowadzonych przez wrogi kraj.
+847|2036: W rozległych podziemiach Taiyo i Hoshino odkrywają ośrodek badawczy.
+848|2038: Przejmują kontrolę nad podziemnym ośrodkiem badawczym i rozbudowują podziemia.
+849|2039: Wybucha trzecia wojna światowa.
+850|2042: Liczba ludności świata spada o połowę.
+851|2044: Taiyo i Hoshino kończą budowę państwa pod ziemią.
+852|2045: Fabryka opracowująca broń biologiczną zostaje zbombardowana i rozprzestrzenia się wirus.
+853|2046: Liczba ludności świata spada do jednej dziesiątej.
+854|2047: Wirus nie słabnie i rozprzestrzenia się na cały świat.
+855|2048: Pozostała przy życiu ludzkość przenosi się pod ziemię.
+856|2050: Wszystkie wejścia na powierzchnię prócz jednego zostają zamknięte, a podziemny schron jest rozbudowywany.
+857|2070: Ukończono „Hyperiona”, wieżę prowadzącą na powierzchnię.
+858|3000: Mija czas pokoju.
+859|3048:
+860|Ciąg dalszy w „Malice rozgwieżdżonego nieba”.
+861|Grafika główna ścieżki podziemnej z logo
+862|{„Co my teraz zrobimy? Przecież nawet ze szpitala wychodzę pierwszy raz...”}\nGdy Hare szepnął to niespokojnie, jego głos odbił się echem w podziemnym przejściu.
+863|{„Będzie dobrze. Jeśli jestem z Hare... jeśli jesteśmy razem, jakoś sobie poradzimy”.}\nYuki niepewnie rusza podziemnym przejściem.
+864|{„Gdzie my jesteśmy? Czy szpital, czy pani Malice... czy nic im nie jest?”}\nPowiedziała Hoshino, patrząc na Taiyo.
+865|{„Zapomnij o niej! Przecież ukradła nasz skarb!!”}\nTaiyo podniósł głos, jakby nagle sobie o tym przypomniał.
+866|Nie da się z nimi porozumieć, ale chyba nie mają zamiaru zrobić im krzywdy.\nŻołnierze skrępowali oboje i opuścili podziemne przejście.
+867|2035: Zbombardowanie ośrodka badawczego w pewnym kraju. Odkryto rozległy podziemny obiekt i przejęto dwoje znajdujących się tam badanych.
+868|2036: Dwoje badanych (Hare i Yuki) dołącza do zespołu prowadzącego badania nad bronią biologiczną.
+869|2044: Hare i Yuki kończą pracę nad wirusem.
+870|2045: Fabryka opracowująca broń biologiczną zostaje zbombardowana i rozprzestrzenia się wirus.
+871|2048: Gospodarka na całym świecie całkowicie się zatrzymuje.
+872|2049: W różnych częściach Japonii pojawiają się ludzie mający przeciwciała przeciw wirusowi.
+873|2050: Ludność Japonii spada do około 100 tysięcy.
+874|2100: Wirus, który rozprzestrzenił się po całej Japonii, zaczęto nazywać „Malice”; sprawiał on, że powietrze lśniło na fioletowo.
+875|2101: Ludzie, którzy przetrwali, zakładają w różnych częściach Japonii osady i powoli się rozwijają.
+876|2500: Ludność Japonii osiąga 1 milion; korzystając między innymi z nauki dawnej cywilizacji, stopniowo ją odbudowują.
+877|2800: W „Fukuoce”, „Osace”, „Hokkaido”, „Nagoi” i „Tokio” powstają osobne, samodzielne państwa.
+878|2850: Ludność [Państwa Tokio], założonego w dawnym „Tokio”, osiąga 200 tysięcy.
+879|3000: W [Państwie Tokio] prowadzi się rozmaite badania, by całkowicie wyplenić „Malice” i odzyskać dawną długość życia.
+880|W rezultacie rozwija się ono w racjonalne państwo wyspecjalizowane w nauce.
+881|3048
+882|Ciąg dalszy w „Malice spustoszenia”.
+883|Grafika główna ścieżki na powierzchni z logo
+884|[Pytania i odpowiedzi]
+885|Trudno to nazwać komentarzem, ale oto proste objaśnienie gry Malice iluzji.
+886|To treści uzupełniające, pisane bez oglądania się na klimat historii, więc zajrzyjcie, jeśli macie ochotę!
+887|Pytania i odpowiedzi
+888|Scenariusz: Ibara Yugi
+889|Ilustracje: Erisaki
+890|Współpraca: Orange
+891|Szczególne podziękowania: wszyscy uczestnicy testów (bez tytułów grzecznościowych, w przypadkowej kolejności)
+892|Tamai, Zakuro, Kierownik Miyabi, Nyanko
+893|Asuka, ATS, Tsumiki, Yuki
+894|SHO, Karakuro, Sogabe, Demi
+895|Shiro, Ugetsu, Shion, Hiroha Kanzashi
+896|Na koniec.
+897|Serdecznie dziękujemy za zagranie w grę murder mystery „Malice iluzji”.
+898|Na tej samej stronie udostępniamy też inne darmowe gry murder mystery, zagrajcie, jeśli macie ochotę!
+899|Ponieważ w grę murder mystery można zagrać tylko raz, zdradzanie fabuły w mediach społecznościowych i podobnych miejscach jest zabronione.
+900|Przeczytajcie tekst [Po zakończeniu gry murder mystery] poniżej.
+901|Odtąd będzie reklama!
+902|Jeśli macie czas, będziemy wdzięczni, jeśli rzucicie okiem.
+903|Świat 1000 lat po wydarzeniach z Malice iluzji.
+904|„Malice rozgwieżdżonego nieba” i „Malice spustoszenia”, opowieści o podziemiach i powierzchni, można już zagrać na żywo!
+905|Są dostępne w lokalach murder mystery w całej Japonii, więc zagrajcie, jeśli was to ciekawi!
+906|Malice rozgwieżdżonego nieba jest też sprzedawane w wersji pudełkowej – będzie nam miło, jeśli wesprzecie i ją!
+907|Najświeższe informacje publikujemy między innymi na Twitterze, zachęcamy do obserwowania.
+908|A jeśli podzielicie się wrażeniami albo podacie wpis dalej, autor będzie skakać z radości!
+909|Ibara Yugi
+910|[Po zakończeniu gry murder mystery]
+911|Podłoga w ???
+912|Badając podłogę, zauważyliście, że pod spodem jest pusta przestrzeń.
+913|Gdybyście mieli narzędzia, chyba dałoby się ją rozbić.
+914|— Pewnego dnia z nieba spadła wiedza.
+915|Liczba graczy: 7 graczy + mistrz gry, razem 8 osób
+916|Czas gry: 4–5 godzin
+917|Poziom trudności: dla początkujących
+918|Do zagrania w lokalach murder mystery w całej Japonii.
+919|Informacje o wersji pudełkowej znajdziecie na BOOTH.
+920|Kup tutaj
+921|Obraz 24
+922|— Nieba nie widać.
+923|Czas gry: 4 godziny
+924|Poziom trudności: od średnio zaawansowanych do zaawansowanych
+925|W sprawie licencji na wystawianie gry i podobnych kwestii prosimy o kontakt przez formularz.
+926|„Malice iluzji – pytania i odpowiedzi”
+927|„Malice iluzji – pytania i odpowiedzi”
+928|Kącik pytań i odpowiedzi, którego tak naprawdę nie chciało mi się pisać.
+929|To taki dodatek.
+930|P: Jak można odkryć, że Mari Sumizora jest iluzją?
+931|O: Kto odkryje, ten umiera, więc się nie da. Mari Sumizora to pierwsza iluzja, jakiej uległ Hare, i nawet jej imię to jego pomysł. Wszyscy usłyszeli jego słowa i uwierzyli, że ona istnieje.
+932|Dlatego jej imię i nazwisko znali tylko ze słuchu i każde z nich wyobraża sobie inne znaki kanji w zapisie „Sumizora Mari”. (Patrz karty postaci z rozdziału 1).
+933|A gdyby jakiś genialny gracz to odkrył... to umrze!
+934|P: Jak wygląda tok dedukcji w rozdziale 3?
+935|O: W pierwszej części rozdziału 3 szukacie sprawcy, który mógł ukraść kamień filozoficzny z dziedzińca.
+936|Żeby ukraść kamień filozoficzny, trzeba wziąć łopatę z sali chorych i pójść na dziedziniec.
+937|Czyli: zostać samemu w sali chorych → zostać samemu na dziedzińcu.
+938|W grę wchodzi tylko ktoś, kto mógł tak postąpić.
+939|Gdy dokładnie sprawdzi się, co wszyscy robili 6 lipca, okazuje się, że kamień filozoficzny mogła ukraść tylko Hoshino.
+940|Czy Hoshino została przyparta do muru? Przepraszam, co?
+941|P: Co się działo w drugiej części rozdziału 3?
+942|O: W pierwszej części rozdziału 3 Kazu Honda, patrząc w pokoju personelu na kamery monitoringu, orientuje się, że iluzja kamienia filozoficznego zniknęła i że dzieci szukają sprawcy. Skoro Taiyo uważa, że ktoś go ukradł, to gdyby w szpitalu nie było kamienia filozoficznego, odkryliby, że to iluzja.
+943|Dlatego Kazu Honda postanowił zrzucić winę na Mari Sumizorę i upozorować, że to ona wyniosła kamień. W pośpiechu przygotował raport ze śledztwa i inne rzeczy, otworzył pokój personelu, splądrował archiwum i się ukrył.
+944|P: Czy „nowe” rzeczy są tak opisane dlatego, że przygotował je Kazu Honda?
+945|O: Tak. Wszystkie materiały przygotowane przez Kazu Hondę są opisane jako „nowe”.
+946|P: Jak można odkryć, że pod podłogą jest drabina?
+947|O: Na stronie [???] przewińcie w dół!
+948|P: Czy Pegazy istnieją?
+949|O: Nie.
+950|P: Czy magia istnieje?
+951|O: Nie.
+952|P: Czy kamień filozoficzny istnieje?
+953|O: Nie.
+954|Po zakończeniu gry murder mystery
+955|□ Po zakończeniu gry murder mystery
+956|Dobra robota! Dziękujemy za świetną zabawę!
+957|Jak wiecie, w daną grę murder mystery można zagrać tylko raz w życiu.
+958|Dlatego zdradzanie fabuły w mediach społecznościowych i podobnych miejscach odbiera radość innym graczom.
+959|× Poradnik o spoilerach: czego nie wolno pisać.
+960|Zasadniczo nie wolno pisać o treści gry.
+961|„Moja postać była sprawcą” – to oczywiste, ale spoilerem jest nawet informacja „Nie udało mi się odkryć sprawcy”.
+962|W mediach społecznościowych wpisy uczestników pojawiają się na bieżąco.
+963|Taki wpis zdradza, że postać piszącej osoby nie jest sprawcą, więc uważajcie także na tego rodzaju wpisy.
+964|Nawet to, że „był sprawca”, może być spoilerem, więc dla pewności nie piszcie niczego o sprawcy!
+965|〇 Poradnik o spoilerach: co wolno pisać.
+966|„Świat tej historii jest cudowny!” „Murder mystery jest najlepsze!” „Polecam wszystkim!”
+967|„Murder mystery jest najlepsze♪” „Uwielbiam Ibara Yugi!”
+968|Ciągłe uważanie na spoilery może być krępujące, ale takie rzeczy możecie pisać do woli!
+969|Ze względu na charakter gier murder mystery nie możemy zdradzić absolutnie niczego z treści scenariusza.
+970|Dlatego najlepszą reklamą są opinie tych, którzy zagrali.
+971|Jeśli dobrze się bawiliście, będzie to dla nas wielką zachętą, jeśli napiszecie o tym na Twitterze lub gdzie indziej z hasztagiem #イバラユーギ albo z tytułem scenariusza, w który zagraliście, jako hasztagiem.
+972|Dziękujemy za zagranie w grę murder mystery.
+973|Jeśli choć trochę udało mi się pomóc w historii, którą stworzyliście, jeśli i ja mogę zaliczać się do waszych towarzyszy, to jako autor scenariusza bardzo się cieszę.
+974|Spotkajmy się znowu w kolejnej historii.
+975|[Ibara Yugi]
+976|[Rozdział 1: lista dowodów]
+977|[Rozdział 2: lista dowodów]
+978|[Rozdział 3: lista dowodów]

@@ -1,0 +1,290 @@
+# Polish translation, part 2 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | text
+#
+#
+#
+#
+#
+#
+#
+345|— 6 lipca 2035 roku. Późna noc.
+346|W długim, pogrążonym w ciszy korytarzu Hoshino i Taiyo słuchali opowieści Yuki.
+347|{„Wyglądał na smutnego, odkąd Pegaz zniknął, i chciałam mu pomóc, więc użyłam magii, dzięki której mógłby jeszcze ostatni raz się z nim spotkać”.}
+348|{„Ale z jakiegoś powodu nie mogę już używać magii i Hare pewnie uważa, że kłamię. Chcę udowodnić, że naprawdę umiałam jej używać”.}
+349|{„I chcę wiedzieć, dlaczego już nie mogę”.}
+350|Poznawszy uczucia Yuki, cała trójka wróciła do sali chorych.
+351|Gdy opowiedzieli o tym Hare, ten oczywiście nie był do końca przekonany, ale chęć uwierzenia Yuki zwyciężyła i wszyscy postanowili razem zbadać sprawę magii.
+352|W rozdziale 2 można przeszukać cały szpital.
+353|Z poniższej listy miejsc każda osoba może zbadać 2.
+354|Nie można wybrać miejsca, które wybrał już ktoś inny.
+355|Wspólnie ustalcie, kto zbada które miejsca.
+356|W rozdziale 2 również możliwa jest tylko narada ogólna (rozmowa wszystkich razem).
+357|Wspólne cele to:
+358|[Udowodnić, że Yuki dawniej potrafiła używać magii]
+359|[Ustalić, dlaczego nie może już używać magii]
+360|Oto wasze cele.
+361|Zaczynamy rozdział 2. Macie 10 minut.
+362|[Lista miejsc do zbadania]
+363|Sala chorych 1
+364|Archiwum 1
+365|Biblioteka 1
+366|Sala chorych 2
+367|Sala chorych 3
+368|Archiwum 2
+369|Archiwum 3
+370|Biblioteka 2
+371|Plan szpitala
+372|...Gdy minie 10 minut, przejdźcie dalej.
+373|Sala chorych 1 „Czyjś dziennik”
+374|Sala chorych 1 „Czyjś dziennik”
+375|Dziennik spisany na starym i zniszczonym papierze.
+376|Leżał pod łóżkiem.
+377|„Nagle nie mogę już używać magii.
+378|Dlaczego?”
+379|Na papierze widniało imię „Miyabi”.
+380|...To imię dziecka, które zostało wypisane dawno temu.
+381|Archiwum 1 „Karta pacjenta”
+382|Archiwum 1 „Karta pacjenta”
+383|Drzwi archiwum były otwarte, więc dało się wejść.
+384|Nowy dokument z napisem „Karta pacjenta: Yuki”.
+385|„U pacjentki Yuki przebudziły się moce maga.
+386|Magowie są prześladowani, więc musimy dopilnować, by ukrywała, że jest magiem”.
+387|Biblioteka 1 „O magii”
+388|Biblioteka 1 „O magii”
+389|Nowa książka. Opowiada o magach.
+390|„Każdy mag może używać tylko jednego rodzaju magii.
+391|To zdolność wrodzona, której nie da się nabyć przez ćwiczenia. Pewnego dnia moc budzi się nagle”.
+392|Sala chorych 2 „Dziennik Yuki”
+393|Sala chorych 2 „Dziennik Yuki”
+394|Stary i zniszczony dziennik. Zapisany charakterem pisma Yuki.
+395|„Pierwszy raz użyłam magii.
+396|Udało mi się porozmawiać z mamą, której nigdy wcześniej nie spotkałam.
+397|Z tą samą duszą można porozmawiać tylko raz, więc już się z nią nie zobaczę, ale nawet ten jeden raz mnie ucieszył”.
+398|Sala chorych 3 „Dziennik Yuki”
+399|Sala chorych 3 „Dziennik Yuki”
+400|„Mężczyzna w białym kitlu powiedział mi, że nie wolno mi już używać magii i że absolutnie nikomu nie wolno mi mówić, że to potrafię.
+401|Na zewnątrz magowie są prześladowani i jeśli ktoś się dowie, podobno stanie się coś strasznego.
+402|O ile nie wydarzy się coś naprawdę ważnego, będę milczeć o tym, że umiem używać magii...”
+403|Archiwum 2 „Karta pacjenta”
+404|Archiwum 2 „Karta pacjenta”
+405|Nowy dokument z napisem „Karta pacjenta: Hare”.
+406|„Wygląda na to, że pacjenta Hare kochają zwierzęta.
+407|Przywiązał się do niego Pegaz, który rzadko przywiązuje się do ludzi”.
+408|Archiwum 3 „Karta pacjenta”
+409|Archiwum 3 „Karta pacjenta”
+410|Nowy dokument z napisem „Karta pacjenta: Hoshino i Taiyo”.
+411|„Pacjenci Hoshino i Taiyo mają zręczne ręce i potrafią stworzyć wszystko.
+412|Ich przyszłość zapowiada się ciekawie”.
+413|Biblioteka 2 „O magii”
+414|Biblioteka 2 „O magii”
+415|„Magii mogą używać tylko małe dziewczynki.
+416|Po ukończeniu 10 lat nie można już jej używać”.
+417|{„Hej! Co wy robicie?! Nie wolno chodzić po szpitalu o tej porze!”}
+418|{Hare: „Pani Ma... Mari! Przepraszam, koniecznie chciałem coś sprawdzić. Jestem najstarszy, a mimo to chodziliśmy bez pozwolenia... To nie ich wina!”}
+419|{Yuki: „Pani Ma... Mari. To ja to zaproponowałam. Za wszelką cenę chciałam udowodnić, że nie kłamię”.}
+420|{Hoshino: „Pani Ma... Mari. Przyjmę potem naganę, ale proszę, żeby pomogła nam pani udowodnić, że Yuki nie kłamie”.}
+421|{Taiyo: „Pani Malice... znaczy, pani Mari!! Pani też by nie chciała, żeby Hare i Yuki się pokłócili, no nie!? Błagam, niech nam pani pomoże!!”}
+422|Widząc całą czwórkę, pani Malice uśmiechnęła się z rezygnacją.
+423|{„Jaka znowu Malice?! Potem napiszecie mi 2 listy z przeprosinami, jasne? ...Na razie posłuchajmy, co ma do powiedzenia Yuki”.}
+424|To, że Yuki powiedziała, że umie używać magii, a nie zdołała jej użyć. Karta pacjentki Yuki z archiwum. Książka o magach z biblioteki.
+425|Z informacji znalezionych w szpitalu cała czwórka znała już odpowiedź.
+426|Yuki naprawdę była magiem, ale skończyła 10 lat i nie mogła już używać magii.
+427|Pani Malice powiedziała przekornie: {„Nieporozumienie wyjaśnione? Przecież Yuki nigdy nie okłamałaby Hare, prawda?”}
+428|Yuki rumieni się i wraca do sali chorych. Tym razem cała czwórka naprawdę poszła spać.
+429|Rozdział 3 „Hoshino, Taiyo i kamień filozoficzny”
+430|Rozdział 3 „Hoshino, Taiyo i kamień filozoficzny”
+431|— 7 lipca 2035 roku. Wczesny ranek.
+432|{„Ktoś ukradł kamień filozoficzny!!”} – krzyczy Taiyo w sali chorych.
+433|Podobno dwa dni temu, w nocy 5 lipca, kamień filozoficzny jeszcze był – Taiyo i Hoshino sprawdzili to razem.
+434|Innymi słowy, jeśli został skradziony, mogło to się stać tylko w ciągu 6 lipca.
+435|Kto to zrobił i po co?
+436|Cała czwórka zaczęła szukać sprawcy.
+437|W rozdziale 3 otrzymujecie kolejne karty postaci.
+438|Rozdział 3: Hare
+439|„Ktoś ukradł kamień filozoficzny!!” – krzyczy Taiyo w sali chorych. Pudełko, które przyniósł, było puste.
+440|Pudełko jest oblepione ziemią. Czy było gdzieś zakopane?
+441|Skoro o tym mowa, wydaje mi się, że trzy dni temu Taiyo kopał coś na dziedzińcu.
+442|Nie bardzo wiem, czym jest kamień filozoficzny, ale Taiyo kipi ze złości, a Hoshino też wyglądała na mocno poruszoną.
+443|Jeśli jest tak, jak mówi Taiyo, i ktoś go ukradł, to na pewno jest jakiś powód.
+444|Tyle czasu żyjemy razem jak rodzina i nie chcę, żeby skończyło się to przez coś takiego.
+445|Dlatego muszę porządnie wysłuchać Taiyo i znaleźć sprawcę kradzieży.
+446|Wczoraj, kiedy źle zrozumiałem Yuki i się na nią rozgniewałem, też rozwiązaliśmy to dzięki współpracy wszystkich.
+447|Znajdziemy tego, kto to ukradł, i dopilnujemy, żeby padły porządne przeprosiny... Na pewno będzie dobrze.
+448|Znajdź sprawcę kradzieży kamienia filozoficznego.
+449|[Wydarzenia z wczoraj (6 lipca)]
+450|◆ Od około 6:00
+451|Dla mnie we czwórkę szukaliśmy informacji o Pegazie. Pegaza... już nie ma.
+452|◆ 8:00
+453|Wzywa nas mężczyzna w białym kitlu i uczymy się w sali nauki. Dziś pilnował nas tylko on.
+454|◆ 12:00
+455|Kończymy naukę, wracamy we czwórkę do sali chorych i jemy obiad.
+456|◆ Od 13:00
+457|Chciałem się trochę uspokoić, więc wychodzę z sali chorych i idę na dziedziniec.
+458|Przypomniałem sobie, że Pegaza już nie ma, i zachciało mi się płakać, ale patrzyłem w niebo i powstrzymałem łzy.
+459|◆ Od 15:00
+460|Gdy zamykam oczy, wspomnienia o Pegazie wracają raz za razem. Nic z tego, jeśli tu zostanę, zaraz się rozpłaczę.
+461|Odszedłem z dziedzińca, żeby pójść do sali nauki i trochę się pouczyć.
+462|W sali chorych była sama Hoshino. Wyglądało na to, że czegoś szuka.
+463|Wchodzę do sali nauki i się uczę. I tak już przegrywam w ocenach z młodszą ode mnie Yuki, muszę się postarać.
+464|◆ Od 16:00
+465|Gdy skończyłem się uczyć i wróciłem do sali chorych, byli tam Hoshino, Taiyo i Yuki.
+466|◆ Od 17:00
+467|Wzywa nas ktoś z dorosłych w białym kitlu i wszyscy idziemy do sali nauki, gdzie uczymy się pod nadzorem mężczyzny w białym kitlu.
+468|◆ Od 21:00
+469|Wszyscy wróciliśmy do sali chorych i zjedliśmy kolację.
+470|◆ 24:00 (północ)
+471|Nie mogłem zasnąć, więc cicho wymknąłem się z sali chorych.
+472|Zrozumiałem to i nie mogę już bardziej martwić innych. Ale chciałem ostatni raz spojrzeć w nocne niebo i się pożegnać. Poszedłem na dziedziniec i bezmyślnie patrzyłem w niebo, gdy przyszła Yuki.
+473|Błędnie uznałem, że okłamuje mnie, mówiąc, że umie używać magii pozwalającej rozmawiać z Pegazem, i rozgniewałem się na nią.
+474|Wszyscy udowodnili mi, że Yuki nie kłamała.
+475|◆ Około 25:00 (1:00 w nocy)
+476|Wszyscy wróciliśmy do sali chorych i poszliśmy spać.
+477|Rozdział 3: Yuki
+478|„Ktoś ukradł kamień filozoficzny!!” – krzyczy Taiyo w sali chorych.
+479|Pudełko, które przyniósł Taiyo, było puste.
+480|Skoro o tym mowa, wydaje mi się, że tydzień temu Hoshino kopała coś na dziedzińcu.
+481|Nigdy nie widziałam, żeby Taiyo był tak zły, a z Hoshino też jest coś nie tak.
+482|Jeśli naprawdę ktoś go ukradł, musi być jakiś powód.
+483|Zeszłej nocy, gdy Hare podejrzewał, że kłamię, wszyscy wspólnie mi pomogli.
+484|Jeśli nie znajdziemy sprawcy kradzieży kamienia filozoficznego, podejrzliwość zostanie między nami na zawsze.
+485|...Nie chcę tego.
+486|Znajdźmy sprawcę i poprośmy o szczerą prawdę.
+487|Na pewno potrafimy zacząć od początku. Przecież cały czas żyliśmy razem, jesteśmy jak rodzina.
+488|Dla Hare szukaliśmy we czwórkę informacji o Pegazie. Podobno Pegaz umarł, bo jego życie dobiegło kresu. Kiedy Hare jest smutny, ja też jestem smutna.
+489|Hare wyszedł z sali chorych. Ja też wychodzę i idę do biblioteki.
+490|Po drodze zobaczyłam z korytarza, że Hare jest na dziedzińcu. ...Teraz lepiej zostawić go w spokoju.
+491|Wchodzę do biblioteki i czytam książkę naukową.
+492|Gdy czytałam w skupieniu, do biblioteki wszedł Taiyo.
+493|Chyba czyta jakąś książkę o budowlach. No tak, chłopcy lubią takie rzeczy.
+494|Wracam do czytania swojej książki.
+495|Kończę książkę i wracam z Taiyo do sali chorych.
+496|W sali chorych była sama Hoshino. Po chwili z sali nauki wrócił Hare.
+497|Idę za Hare, który wyszedł z sali chorych, i kieruję się na dziedziniec.
+498|Nie mogłam już używać magii i Hare prawie uznał mnie za kłamczuchę, ale dzięki wszystkim nieporozumienie się wyjaśniło.
+499|...Naprawdę się cieszę.
+500|Rozdział 3: Taiyo
+501|Rano obudziłem się wcześniej niż zwykle.
+502|Przypomniałem sobie ten głupi sen z wczoraj, więc sam wymknąłem się z sali chorych i poszedłem na dziedziniec.
+503|Pod dużym drzewem na dziedzińcu mamy zakopany w pudełku kamień filozoficzny.
+504|Kamień filozoficzny to taki legendarny kamień, co niby spełnia każde życzenie, no ale nasz jest oczywiście podrobiony.
+505|Gadaliśmy z Hoshino, że chcemy zrobić kamień filozoficzny, i wypolerowaliśmy kamień z dziedzińca, aż wyszło coś podobnego.
+506|A dokładniej, to wyszło przypadkiem.
+507|Jasne, że nie spełnia każdego życzenia. ...Tylko ładnie świeci w ciemności. Skoro umiemy zrobić coś takiego, to może jesteśmy niesamowici.
+508|„Niech to będzie skarb tylko nas dwojga!” – i tak zakopaliśmy go na dziedzińcu.
+509|Kopię pod dużym drzewem na dziedzińcu łopatą, którą przyniosłem z sali chorych, i znajduję pudełko.
+510|Otworzyłem je, a tam... kamienia filozoficznego nie było. Dwa dni temu w nocy na pewno był, sprawdziliśmy to z Hoshino.
+511|Kto to zrobił i po co?
+512|O kryjówce kamienia filozoficznego powinniśmy wiedzieć tylko ja i Hoshino.
+513|...Nie, czekaj. Trzy dni temu, jak po cichu kopałem dziurę na dziedzińcu, żeby popatrzeć na kamień filozoficzny, to chyba widział mnie Hare. Wtedy myślałem, że mnie nie zauważył, ale...
+514|Tak czy siak, kamień zniknął, to pewne. Kto kradnie cudze skarby, temu nigdy nie wybaczę!
+515|Dla Hare szukamy we czwórkę informacji o Pegazie. Niby to była jego pora, ale jak umiera przyjaciel... to na pewno smutno.
+516|Wezwał nas mężczyzna w białym kitlu i uczyliśmy się w sali nauki. Dziś pilnował nas tylko on.
+517|Kończymy naukę, wracamy we czwórkę do sali chorych i jemy. W tym momencie moja łopata na pewno była w sali chorych.
+518|Hare i Yuki wyszli z sali chorych.
+519|Robię z Hoshino origami. Ona zawsze wymyśla takie rzeczy, że aż się chce krzyknąć: „To da się zrobić z papieru!?”. Nie mogę być gorszy!
+520|Przy robieniu różnych rzeczy zapominam o czasie. Hoshino robiła z papieru „Drogę Mleczną”. To już chyba sztuka, nie?
+521|N-no dobra, ale moja „Wieża Eiffla” też nie jest gorsza.
+522|Zachciało mi się do toalety, więc wyszedłem z sali chorych.
+523|Po drodze do toalety zobaczyłem z korytarza, że Hare jest na dziedzińcu. Dalej wspomina Pegaza?
+524|Jestem w toalecie. Hoshino jak zawsze jest niesamowita, co by tu teraz zrobić? Może pójdę do biblioteki, popatrzę w jakiś atlas i poszukam, co chcę zrobić.
+525|Jak wszedłem do biblioteki, Yuki czytała tam sama. Czyta jakąś trudną książkę. No tak, w końcu na testach prawie zawsze ma maksa.
+526|Otworzyłem stary atlas budowli i sprawdzałem budynki z różnych krajów. Następnym razem zrobię chyba Wieżę Słońca.
+527|◆ 16:00
+528|Wracam do sali chorych. Była tam sama Hoshino.
+529|Potem z sali nauki wrócił Hare.
+530|Wzywa nas ktoś z dorosłych w białym kitlu, idziemy wszyscy do sali nauki i się uczymy.
+531|Wszyscy wracamy do sali chorych, jemy kolację i idziemy spać.
+532|◆ Około 24:00 (północ)
+533|Obudziła mnie Hoshino i gdy szliśmy na dziedziniec, Hare wracał do sali chorych.
+534|Dla Yuki wszyscy razem udowadniamy, że umiała używać magii.
+535|Wszyscy wróciliśmy do sali chorych i zasnęliśmy.
+536|Rozdział 3: Hoshino
+537|Pod dużym drzewem na dziedzińcu mamy zakopany w pudełku kamień filozoficzny. To sekret tylko mój i Taiyo.
+538|Ale mniej więcej tydzień temu chciałam zobaczyć kamień filozoficzny i Yuki mogła widzieć, jak sama go odkopuję.
+539|Yuki chyba niczego nie zauważyła, ale martwię się, że mnie odkryła.
+540|Kamień filozoficzny to legendarny kamień, o którym mówi się, że spełnia każde życzenie.
+541|Rozmawialiśmy z Taiyo o tym, że chcemy zrobić kamień filozoficzny, i stworzyliśmy go, polerując kamień z dziedzińca.
+542|Mówiąc dokładniej, wyszedł nam przypadkiem. Nie sądzę, żebyśmy potrafili zrobić jeszcze jeden taki sam.
+543|Oczywiście nie spełnia on każdego życzenia... Po prostu pięknie świeci w ciemności.
+544|Taiyo powiedział mi: „Hoshino, patrz! Świeci zupełnie jak kamień filozoficzny, który widzieliśmy w książce z obrazkami!”.
+545|Spojrzałam na kamień, a on rzeczywiście pięknie świecił. „Niech to będzie skarb tylko nas dwojga!” – i tak zakopaliśmy go na dziedzińcu.
+546|Żeby nie dało się go łatwo wykopać, zakopaliśmy go trochę głębiej, używając łopaty, którą ma Taiyo.
+547|„Ktoś ukradł kamień filozoficzny!!” – krzyczy Taiyo w sali chorych. Z pudełka, które przyniósł, rzeczywiście zniknął kamień filozoficzny. A dwa dni temu w nocy na pewno był.
+548|O kryjówce kamienia filozoficznego powinniśmy wiedzieć tylko ja i Taiyo... Nie, może wie o niej także Yuki.
+549|Ukraść skarb, który należy tylko do Taiyo i do mnie... Nigdy tego nie wybaczę!!!
+550|Dla Hare szukaliśmy we czwórkę informacji o Pegazie. Nawet jeśli to była jego pora, gdy umiera przyjaciel... jest smutno.
+551|Wezwał nas mężczyzna w białym kitlu i uczyliśmy się w sali nauki. Dziś pilnował nas tylko on.
+552|Kończymy naukę i wracamy we czwórkę do sali chorych na obiad.
+553|Hare i Yuki wyszli z sali chorych.
+554|Robię z Taiyo origami. Taiyo zawsze wymyśla takie rzeczy, że aż chce się zawołać: „To da się zrobić z papieru!?”. Nie mogę być gorsza!
+555|Przy tworzeniu zapominam o czasie. Taiyo robił z papieru „Wieżę Eiffla”. Niesamowite, jaki on jest fajny.
+556|Moja „Droga Mleczna” też się udała.
+557|Gdy skończyliśmy origami, Taiyo wyszedł z sali chorych. Nie mam nic szczególnego do roboty, więc sama sprzątam w sali.
+558|Podczas sprzątania zobaczyłam, jak Hare idzie korytarzem w stronę sali nauki.
+559|Pewnie będzie się uczyć. Jak zawsze jest taki pracowity.
+560|Do sali chorych wrócili Yuki i Taiyo.
+561|Potem z sali nauki wrócił Hare.
+562|Wzywa nas ktoś z dorosłych w białym kitlu, idziemy wszyscy do sali nauki i się uczymy.
+563|Wszyscy wróciliśmy do sali chorych, zjedliśmy kolację i poszliśmy spać.
+564|Budzę Taiyo i idziemy na dziedziniec, a po drodze mija nas Hare.
+565|Dla Yuki wszyscy razem udowodniliśmy, że umiała używać magii.
+566|Wszyscy wróciliśmy do sali chorych i zasnęliśmy.
+567|[Rozdział 3 „Hoshino, Taiyo i kamień filozoficzny”]
+568|W rozdziale 3 można przeszukać cały szpital.
+569|W rozdziale 3 oprócz narady ogólnej możliwe są też rozmowy prywatne, w których biorą udział najwyżej dwie osoby.
+570|Możecie więc porozmawiać z wybraną osobą w cztery oczy.
+571|Rozdział 3 trwa 20 minut.
+572|Gdy minie 20 minut, każda osoba zagłosuje, kto spośród [Hare, Yuki, Taiyo, Hoshino] jest sprawcą.
+573|Zaczynamy rozdział 3.
+574|Dziedziniec 1
+575|Pokój personelu
+576|Dziedziniec 2
+577|Biblioteka
+578|Archiwum
+579|Wejście
+580|...Gdy minie 20 minut, przejdźcie do głosowania na sprawcę.
+581|[Głosowanie na sprawcę]
+582|Spośród osób, które wiedzą o istnieniu kamienia filozoficznego, czyli „Hare, Yuki, Taiyo, Hoshino”, wybierzcie tę, która waszym zdaniem jest „sprawcą kradzieży kamienia filozoficznego”. Wszyscy 4 gracze głosują jednocześnie (na przykład wpisując odpowiedź na czacie i wysyłając ją w tej samej chwili).
+583|Gdy wiadomo już, kto otrzymał najwięcej głosów, przejdźcie dalej.
+584|W razie remisu uznajcie, że obie osoby otrzymały najwięcej głosów, i grajcie dalej.
+585|Dziedziniec 1
+586|Na dziedzińcu leżała duża łopata.
+587|To nią Taiyo wykopał dziś rano dziurę.
+588|Łopata należy do Taiyo i zwykle leży w sali chorych.
+589|Sala chorych 1
+590|Jest tu małe pudełko oblepione ziemią.
+591|Taiyo przyniósł je z dziedzińca. Jest puste.
+592|Ani w kieszeniach całej czwórki, ani w sali chorych nie znaleziono kamienia filozoficznego.
+593|Pokój personelu
+594|Pokój personelu był zamknięty na klucz.
+595|Dziedziniec 2
+596|Jest tu dziura, w której zakopano pudełko.
+597|Wykopanie jej gołymi rękami byłoby niemożliwe.
+598|Mając łopatę, dałoby się ją wykopać w jakieś 30 minut.
+599|Sala chorych 2
+600|W głębi sali chorych jest półka.
+601|Zwykle leży na niej łopata.
+602|Wyniesienie łopaty, gdy w sali chorych jest ktoś inny, byłoby niemożliwe.
+603|Biblioteka
+604|W bibliotece nie było książek, które przyciągałyby uwagę.
+605|Archiwum
+606|Archiwum było zamknięte na klucz.
+607|Wejście
+608|Wejście do szpitala. Solidne drzwi.
+609|Wejście było zamknięte na klucz.
+610|[Rozdział 3 „Hoshino, Taiyo i kamień filozoficzny” – część druga]
+611|W wyniku dedukcji cała czwórka wytypowała prawdopodobnego sprawcę.
+612|Osoba, która otrzymała najwięcej głosów, zaprzecza: {„Kradzież kamienia filozoficznego to nie moja sprawka!”}
+613|...Zapada nieprzyjemna cisza.
+614|Nagle poczuli, że w szpitalu ktoś jest.
+615|Cała czwórka postanowiła jeszcze trochę kontynuować śledztwo.
+616|W drugiej części rozdziału 3 ponownie można przeszukać cały szpital.
+617|W drugiej części rozdziału 3 nadal oprócz narady ogólnej możliwe są też rozmowy prywatne, w których biorą udział najwyżej dwie osoby.
+618|Możecie więc porozmawiać z wybraną osobą w cztery oczy.
+619|Zaczynamy drugą część rozdziału 3. Macie 10 minut.
+620|Pokój personelu 1
+621|Pokój personelu 2
+622|Pokój personelu 3
+623|Pokój personelu 4
+624|...Gdy minie 10 minut, przejdźcie dalej.

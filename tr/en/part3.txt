@@ -1,0 +1,366 @@
+# English translation, part 3 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | English text
+#
+#
+#
+#
+#
+#
+#
+#
+#
+625|Records Room 1
+626|The Records Room was unlocked.
+627|The Records Room has been ransacked by someone.
+628|A single note had been dropped there.
+629|"Mari Sumizora stole documents and fled.
+630|...There may be other damage as well."
+631|Staff Room 1
+632|The Staff Room was unlocked.
+633|No one was inside, so you sneaked in.
+634|There was a storage shelf.
+635|On it were various tools: shovels, hammers, crowbars and so on.
+636|...The shovel seemed to be a little dirty.
+637|There was also a door at the back of the Staff Room, but it was locked.
+638|Library
+639|There was a new field guide to gemstones.
+640|You opened it to the page on the Philosopher's Stone.
+641|A brilliantly shining stone known as the Philosopher's Stone.
+642|It can only be created when a master craftsman works a miracle.
+643|That it grants any wish is no more than a fairy tale, but the Philosopher's Stone is highly valuable as a gemstone and is traded for large sums.
+644|Selling one would bring enough money to live in luxury for a lifetime.
+645|Records Room 2
+646|The Records Room has been ransacked by someone.
+647|There was a floor plan of the hospital on the shelf.
+648|It appears that the hospital has a basement.
+649|It is unclear where you can get down to it from.
+650|Staff Room 2
+651|There was an attendance book.
+652|On July 6, it seems the only staff who came to work were "Kazu Honda" and "Mari Sumizora."
+653|Kazu Honda was probably the adult in the white coat who was there yesterday.
+654|Indeed, the name plate on his chest said "Kazu Honda."
+655|Staff Room 3
+656|On the desk was a new sheet of paper marked "Investigation Report."
+657|"Re: Mari Sumizora: Lately, things often go missing from the Staff Room.
+658|Having had a detective look into Mari Sumizora, it appears she is saddled with a large debt."
+659|Staff Room 4
+660|There were many monitors, and just one of them was turned on.
+661|It was showing surveillance camera footage.
+662|It showed the ward, and you were also able to watch the recording from July 6.
+663|From 12:00 to 17:00 on July 6, it appears that Hoshino did not leave the ward at all.
+664|While the four of them were talking in the ward, the door opened.
+665|An adult in a white coat... it is Kazu Honda.
+666|{"Mari Sumizora has stolen the hospital's records and other materials and fled."}
+667|{"She had been acting suspiciously in many ways and I was investigating her, but she made her move before I could confront her with the evidence."}
+668|{"The Philosopher's Stone, too, is without doubt Mari Sumizora's doing."}
+669|He laid out the words flatly, without emotion. The four of them listened absently.
+670|Having told them this, the man in the white coat left the ward.
+671|Ms. Malice stole the Philosopher's Stone.
+672|The evidence that had turned up around the hospital, and the fact that Ms. Malice, who had been there every day, had suddenly vanished, were more than enough to make them believe those words.
+673|Hare's Pegasus disappeared, Yuki became unable to use magic, Taiyo and Hoshino's Philosopher's Stone was stolen... and now even Ms. Malice was gone.
+674|That day, the four of them went to sleep without speaking a single word.
+675|Clack clack clack clack.
+676|In the Staff Room, lit by the glow of the monitors, the man in the white coat was typing on a keyboard.
+677|On the many screens, surveillance cameras showed every corner of the hospital.
+678|Subject No. 028 "Hare"
+679|The illusion of the Pegasus disappears.
+680|Prepared various materials in the library and succeeded in making him believe that the Pegasus had died at the end of its lifespan.
+681|July 6. Safely freed from the illusion.
+682|Subject No. 055 "Yuki"
+683|Holds the illusion that she can use magic. Urged her never to use it again, but this failed.
+684|Changed to Plan B. The plan proceeded without problems and succeeded in making her believe that mages become unable to use magic at the age of 10.
+685|Subject No. 099 "Hoshino," Subject No. 100 "Taiyo"
+686|Hold a shared illusion. They create a fictitious item called the Philosopher's Stone.
+687|With shared illusions, inconsistencies between accounts arise easily, and every past attempt to free subjects who held a shared illusion has ended in failure.
+688|Succeeded in making them believe the Philosopher's Stone was stolen by Mari Sumizora.
+689|July 7. Safely freed from the illusion.
+690|When he had finished typing, the man in the white coat let out a deep breath and sank back in his chair.
+691|—The next moment, an explosion rang out.
+692|Continue to the Final Chapter →
+693|Final Chapter "The Children and the Illusion"
+694|Final Chapter "The Children and the Illusion"
+695|At the sudden explosion and tremor, you all jumped out of bed.
+696|Wondering what had happened, the four of them rushed out into the corridor.
+697|Lights and other fixtures had fallen and the corridor was a wreck, but the building itself seemed to be intact.
+698|There is a faint smell of burning.\nSomething may be on fire somewhere. The source of the smell is unknown, but at this rate you will probably all die.
+699|Where are the adults?\nIn any case, you must work together and escape from here.
+700|You have lost so much in these past few days, but you are... a family, after all.
+701|The four of them decided to search the hospital and try to escape.
+702|In the Final Chapter, you can enter and leave every place.
+703|Explore together, with everyone moving to the same place, and look for a way to escape.
+704|You may start from any room.
+705|The evidence you have found so far (Chapters 1 to 3), such as Unique Information and the results of your investigations, is also listed below, and you can make use of it.
+706|The time limit is 10 minutes. Within that time, discuss together and decide on a way to escape.
+707|Ward
+708|Courtyard
+709|Study Room
+710|Hospital Floor Plan (with the ??? room)
+711|[Chapter 1: Evidence List]
+712|An old, worn picture book. I think the four of us read it when we were little. It is a story about the Philosopher's Stone, which is said to grant any wish.
+713|[Chapter 2: Evidence List]
+714|・Library 1 "About Mages"
+715|"Each mage can use only one kind of magic. It is an inborn ability that cannot be acquired through training or the like. One day, the power may suddenly awaken."
+716|・Library 2 "About Mages 2"
+717|"When mages turn 10, they become unable to use magic."
+718|・Ward 1 "Someone's Diary"
+719|A diary written on old, worn paper. It had fallen under the bed.
+720|"Suddenly I can't use magic anymore. I wonder why?"
+721|The name "Miyabi" was written on the paper. It's the name of a child who was discharged a long time ago.
+722|・Ward 2 "Yuki's Diary 1"
+723|"I used magic for the first time. I got to talk with my mother, who I had never once met. You can only talk with the same soul once, so I can't see her again, but even just once, I was happy."
+724|・Ward 3 "Yuki's Diary 2"
+725|"A man in a white coat told me that I must not use magic anymore, and that I must never, ever tell anyone I can use it. Apparently something terrible will happen if people find out. Unless it's really serious, I'll keep quiet about being able to use magic..."
+726|・Records Room 1 "Medical Chart: Yuki"
+727|The Records Room was unlocked, so you were able to get in. A new document.
+728|"The patient Yuki has awakened as a mage. Mages are persecuted, so we must have her hide the fact that she is a mage."
+729|・Records Room 2 "Medical Chart: Hare"
+730|"The patient Hare seems to be loved by animals. A Pegasus, which rarely takes to people, had taken to him."
+731|・Records Room 3 "Medical Chart: Hoshino and Taiyo"
+732|"The patients Hoshino and Taiyo are good with their hands and can make anything. We look forward to their future."
+733|[Chapter 3: Evidence List]
+734|・Staff Room: The Staff Room was unlocked. No one was inside, so you sneaked in.
+735|There was a storage shelf. On it were various tools: shovels, hammers, crowbars and so on.
+736|There was an attendance book. On July 6, it seems the only staff who came in were "Kazu Honda" and "Mari Sumizora."
+737|Kazu Honda was probably the adult in the white coat who was there yesterday.
+738|Indeed, the name plate on his chest said "Kazu Honda."
+739|"Re: Mari Sumizora: Lately, things often go missing from the Staff Room. Having had a detective look into Mari Sumizora, it was found that she was saddled with a large debt."
+740|There were many monitors, and just one of them was turned on. It was showing surveillance camera footage.
+741|It showed the ward, and you were also able to watch the recording from July 6.
+742|From 12:00 to 17:00 on July 6, it appears that Hoshino did not leave the ward.
+743|・Records Room: The Records Room was unlocked.
+744|The Records Room has been ransacked. Someone's note had been dropped there.
+745|"Mari Sumizora stole documents and fled. There may be other damage as well."
+746|The Records Room has been ransacked. There was a floor plan of the hospital on the shelf. It appears that the hospital has a basement. It is unclear where you can get down to it from.
+747|・Library: Field guide to gemstones: A new book. You opened it to the page on the Philosopher's Stone. A brilliantly shining stone known as the Philosopher's Stone. It can only be created when a master craftsman works a miracle.
+748|That it grants any wish is no more than a fairy tale, but the Philosopher's Stone is highly valuable as a gemstone and is traded for large sums. Selling one would bring enough money to live in luxury for a lifetime.
+749|...When 10 minutes have passed, agree on a way to escape and continue.
+750|Ward
+751|The four children's ward.
+752|The shelf has toppled over and the lights are broken.
+753|Fortunately, no one seems to be injured.
+754|The ward has a window with a view of the courtyard, but there are no windows at all that look like they lead outside.
+755|[Kazu Honda's Body]
+756|The man in the white coat is dead, crushed under a shelf. It was probably the shock just now.
+757|[Monitors]
+758|The many monitors were knocked down by the shock, and all of them are broken.
+759|[Documents]
+760|The shelf had broken, and papers marked "Subject Files" had fallen out.
+761|Subject No. 010 "Yuu." Held the illusion of a phoenix; died.
+762|Subject No. 011 "Miyabi." Held the illusion of magic; died.
+763|[Door]
+764|There is a door at the back of the Staff Room. However, it is locked and cannot be opened.
+765|Courtyard
+766|It is open overhead, and you can see the sky.
+767|However, the roof is too high, so it is impossible to get outside from here.
+768|Study Room
+769|The Study Room, which was surrounded by glass.
+770|The shock just now has shattered all of the glass.
+771|At the back, there was a door.
+772|...It was unlocked.
+773|???
+774|From the hospital floor plan in the Records Room, the four of them realized that there was a basement, and they looked for a way down.
+775|The History of Architecture, which was in the library.\n"Every building is constructed on the basis of perfect calculations. It is interesting to consider why a building is structured the way it is.
+776|In a room that is built to be especially sturdy, something is probably hidden."
+777|The glass in the Study Room had shattered, and it was now possible to get into the room at the back.
+778|When they went into the back room, they found something odd about the floor.
+779|They remembered that there were various tools on the storage shelf in the Staff Room, shovels, hammers, crowbars and so on, and they carried them over.
+780|It was strangely noisy outside. ...They had a bad feeling.
+781|When the four of them joined forces and broke through the floor, they found a ladder leading underground.\nLooking into the darkness, not knowing where it led, the four of them, who had never once left the hospital, hesitated.
+782|{"Run!"}
+783|—They heard Ms. Malice's voice.
+784|Of course, they had only imagined it. They looked around, but Ms. Malice was not there.\nBut that voice gave the four of them courage, and they made up their minds to climb down the ladder.
+785|Carefully, they climbed down the long, long ladder into the darkness.
+786|—A loud noise echoed from above ground. From the sound, they could guess that the hospital had collapsed.
+787|Clack clack clack clack
+788|In the Staff Room, lit by the glow of the monitors, the man in the white coat was typing on a keyboard.\nOn the many screens, surveillance cameras showed every corner of the hospital.
+789|—I am taking part in the devil's research.
+790|My country will soon go to war. For that, it needs weapons superior to those of other nations.\nTo create human beings with superior minds in order to develop superior weapons: that was the mission I was given.
+791|...To induce abnormal development of the cerebrum, chiefly the frontal lobe, and artificially create "geniuses."
+792|We operate on children who know nothing, and raise them into geniuses in this hospital.
+793|All of it is for my country. My heart died long ago.
+794|The operations seemed to have succeeded, but one day, a side effect of performing surgery on the brain was discovered.
+795|{"Teacher, there's a fairy in the courtyard!!!"}
+796|As she was about to turn 7, Subject No. 001 "Akane" suddenly began to say such things.\nWhen I went to the courtyard, there was no such thing, of course. Naturally so, since fairies exist only in fairy tales.\nWhen I told Akane this fact, she clutched her head... and died.
+797|Subject No. 002 "Masami," Subject No. 003 "Tamai," Subject No. 004 "Airi."\nAll of them saw something that does not exist, and the moment they understood that it does not exist, they died clutching their heads.
+798|I decided to name this phenomenon [Illusion Syndrome].
+799|One day, without warning, children who have undergone brain surgery come to hold an illusion. They become convinced that something that is not there exists.\nAnd when they understand that the illusion does not exist, they die.
+800|I drew up a plan to free the children from their illusions.\nA plan to make them believe that the illusions they see really did exist, and that they disappeared for some other reason.\nI failed again and again, and many, many children died.
+801|...There is no turning back now. I have my pride as a researcher.
+802|Only four children survived.\nHaving sold my soul to the devil, unless I succeed with at least one of them, I am truly nothing but a murderer.
+803|Subject No. 028 "Hare"\nThe illusion of the Pegasus disappears.\nPrepared various materials in the library and succeeded in making him believe that the Pegasus had died at the end of its lifespan.\nJuly 6. Safely freed from the illusion.
+804|Subject No. 055 "Yuki"\nHolds the illusion that she can use magic. Urged her never to use it again, but this failed.\nChanged to Plan B. The plan proceeded without problems and succeeded in making her believe that mages become unable to use magic at the age of 10.\nJuly 6. Safely freed from the illusion.
+805|Subject No. 099 "Hoshino," Subject No. 100 "Taiyo"\nHold a shared illusion. They create a fictitious item called the Philosopher's Stone.\nWith shared illusions, inconsistencies between accounts arise easily, and every past attempt to free subjects who held a shared illusion has ended in failure.\nSucceeded in making them believe the Philosopher's Stone was stolen by Mari Sumizora.\nJuly 7. Safely freed from the illusion.
+806|—The illusions the children see disappear suddenly one day, without any warning.
+807|To deal with that, I installed surveillance cameras throughout the hospital and watched them at all times.
+808|One day Hare came to hold the illusion of a Pegasus, and then suddenly he could no longer see it.\nI had had field guides to things that do not exist made in advance, such as the Field Guide to Mythical Beasts.
+809|When it happened, all I had to do was leave them in the library, and the children deduced for themselves that the Pegasus had died at the end of its lifespan.
+810|Yuki longed for magic.
+811|I had thought that simply forbidding her to use magic would solve it, but she tried to use magic of her own accord.\nTo keep her from realizing that magic was an illusion, I led them to deduce, and to believe, that magic can no longer be used at the age of 10.
+812|And the troublesome kind is the shared illusion. Taiyo put into words the illusion that {"the stone is glowing,"} and Hoshino came to see the same thing. In a shared illusion, each of them constructs what they see from a vague mental image, so inconsistencies between their accounts arise easily, and in many cases they realize it is an illusion.
+813|Taiyo and Hoshino had put the Philosopher's Stone in a box and hidden it in the courtyard, so it seems they never noticed anything amiss.
+814|I led them to deduce that Mari Sumizora stole the Philosopher's Stone, and safely freed them from the shared illusion.
+815|And then—.
+816|With Mari Sumizora gone, the greatest problem was solved as well.
+817|The shared illusion the four of them had held, [Mari Sumizora], has vanished.
+818|What did Mari Sumizora look like in the children's eyes?
+819|She exists only in the children's illusion, and I do not even know what characters her name is written with.
+820|But only when they talked about her did the children look truly happy.
+821|...With this, four geniuses are complete.
+822|What will become of this country, of this world? Was what I did right?
+823|I pray that there is hope in the children's future.
+824|Finale "Malice of Illusion"
+825|???
+826|A mysterious room between the Staff Room and the Study Room.
+827|The lights and fixtures are not broken, and you can guess that it was built to be especially sturdy.
+828|There are desks and shelves, but nothing that looks particularly useful.
+829|The floor of ???
+830|Finale "Malice of Illusion"
+831|Slowly and carefully, the four of them climbed down underground.
+832|Even the ladder that had seemed to go on forever finally came to an end.
+833|There seemed to be electricity underground, and lights were on here and there.
+834|{Hare: "What are we supposed to do now? I've never even been out of the hospital before..."}\nHare murmured anxiously, and his voice echoed through the underground passage.
+835|{Yuki: "It's all right. If I'm with Hare... if it's us, we'll manage somehow."}\nTimidly, Yuki made her way along the underground passage.
+836|{Hoshino: "Where are we, I wonder? Is the hospital... is Ms. Malice all right...?"}\nHoshino said, looking at Taiyo.
+837|{Taiyo: "Forget about her! She stole our treasure!!"}\nTaiyo raised his voice, as if he had just remembered.
+838|—From the far end of the underground passage came the sound of footsteps.
+839|And not just one or two. They were the footsteps of what must have been ten people or so.
+840|Instinct warned them to run. They looked around for somewhere to escape, but there was no way out except the ladder they had come down.
+841|A box that a small child could fit into had been thrown away there.\nWithout even discussing it, Hare and Yuki thought that this was the natural thing for the older ones to do.
+842|They pushed Hoshino and Taiyo into the box, told them only, {"Don't make a sound, no matter what,"} and closed the lid.
+843|A few seconds later, people dressed like soldiers appeared before Hare and Yuki.
+844|Taiyo and Hoshino, unable to do anything, could only tremble in the darkness.
+845|2035: A research facility in a certain country is bombed.
+846|A vast underground facility is discovered, and the two subjects there (Hare and Yuki) are carried off by the enemy nation.
+847|2036: In the vast underground facility, Taiyo and Hoshino discover a research facility.
+848|2038: They take control of the underground research facility and go on expanding the underground.
+849|2039: World War III breaks out.
+850|2042: The world's population falls by half.
+851|2044: Taiyo and Hoshino complete a nation underground.
+852|2045: A biological weapons development plant is bombed, and a virus spreads.
+853|2046: The world's population falls to one tenth.
+854|2047: The virus shows no sign of weakening and spreads throughout the world.
+855|2048: What remains of humanity moves underground.
+856|2050: All but one of the entrances to the surface are closed, and the underground shelter is expanded.
+857|2070: "Hyperion," the tower that leads to the surface, is completed.
+858|3000: An age of peace goes by.
+859|3048:
+860|Continues in "Malice of the Starry Sky."
+861|Underground route key visual with logo
+862|{"What are we supposed to do now? I've never even been out of the hospital before..."}\nHare murmured anxiously, and his voice echoed through the underground passage.
+863|{"It's all right. If I'm with Hare... if it's us, we'll manage somehow."}\nTimidly, Yuki made her way along the underground passage.
+864|{"Where are we, I wonder? Is the hospital... is Ms. Malice all right...?"}\nHoshino said, looking at Taiyo.
+865|{"Forget about her! She stole our treasure!!"}\nTaiyo raised his voice, as if he had just remembered.
+866|They could not understand what the soldiers were saying, but the soldiers did not seem to mean any harm.\nThe soldiers restrained the two of them and left the underground passage.
+867|2035: A research facility in a certain country is bombed. A vast underground facility is discovered, and the two subjects there are secured.
+868|2036: The two subjects (Hare and Yuki) join a biological weapons research and development team.
+869|2044: Hare and Yuki complete a virus.
+870|2045: A biological weapons development plant is bombed, and the virus spreads.
+871|2048: Economies all over the world come to a complete halt.
+872|2049: People with antibodies to the virus appear across Japan.
+873|2050: Japan's population falls to about 100,000.
+874|2100: The virus, which had spread throughout Japan, came to be called "Malice," and it made the air shine purple.
+875|2101: The people who remain build settlements across Japan and gradually develop.
+876|2500: Japan's population reaches 1 million, and civilization is gradually recovered by making use of the science of the old civilization.
+877|2800: Sovereign nations are founded in "Fukuoka," "Osaka," "Hokkaido," "Nagoya" and "Tokyo."
+878|2850: The population of the [Nation of Tokyo], founded in the former "Tokyo," reaches 200,000.
+879|3000: In the [Nation of Tokyo], all kinds of research is carried out to eradicate "Malice" and regain people's natural lifespan.
+880|As a result, it develops into a rational nation specializing in scientific power.
+881|3048
+882|Continues in "Malice of Ruin."
+883|Surface route key visual with logo
+884|[Q&A]
+885|It's hardly enough to call a commentary, but here is a simple explanation of Malice of Illusion.
+886|It's supplementary material, written without regard for the atmosphere of the story, so please take a look if you're interested!
+887|Q&A
+888|Scenario: Ibara Yugi
+889|Illustration: Erisaki
+890|Cooperation: Orange
+891|Special thanks: everyone who took part in test play (titles omitted, in no particular order)
+892|Tamai, Zakuro, Manager Miyabi, Nyanko
+893|Asuka, ATS, Tsumiki, Yuki
+894|SHO, Karakuro, Sogabe, Demi
+895|Shiro, Ugetsu, Shion, Hiroha Kanzashi
+896|In Closing.
+897|Thank you very much for playing the murder mystery "Malice of Illusion."
+898|Other free murder mysteries are available on the same website, so please give them a try if you like!
+899|Also, because a murder mystery can only be played once, posting spoilers on social media and the like is prohibited.
+900|Please read [After the Murder Mystery] below.
+901|From here on, it's advertising!
+902|If you have the time, we would be grateful if you would take a look.
+903|The world 1,000 years after Malice of Illusion.
+904|"Malice of the Starry Sky" and "Malice of Ruin," stories of the underground and the surface, are now running!
+905|They can be played at murder mystery venues all over Japan, so please try them if you're interested!
+906|Malice of the Starry Sky is also sold as a boxed edition, so we'd be happy to have your support for that as well!
+907|We also post the latest news on Twitter and elsewhere, so please follow us if you like.
+908|If you share your impressions or a retweet, the author will jump for joy!
+909|Ibara Yugi
+910|[After the Murder Mystery]
+911|The floor of ???
+912|Examining the floor, you realized that there is a hollow space beneath it.
+913|With tools, it looks like you could break through the floor.
+914|—One day, knowledge fell from the sky.
+915|Players: 7 players + 1 game master, 8 people in total
+916|Play time: 4 to 5 hours
+917|Difficulty: for beginners
+918|Now running at murder mystery venues all over Japan.
+919|For the boxed edition, please see BOOTH.
+920|Purchase here
+921|Image 24
+922|—The sky cannot be seen.
+923|Play time: 4 hours
+924|Difficulty: intermediate to advanced
+925|For performance licensing and similar matters, please get in touch through the contact form.
+926|"Malice of Illusion Q&A"
+927|"Malice of Illusion Q&A"
+928|The Q&A corner I didn't really want to write.
+929|It's a bonus.
+930|Q. How can you notice that Mari Sumizora is an illusion?
+931|A. If you notice, you die, so you can't. Mari Sumizora is the first illusion Hare ever held, and even her name was something he came up with. Everyone heard his words and became convinced that she existed.
+932|So her name was only ever shared in speech, and each of them pictures the kanji (written characters) for "Sumizora Mari" differently. (See the Chapter 1 handouts.)
+933|If some genius of a player were to notice that... they'd die!
+934|Q. How is the trail of deduction in Chapter 3 meant to work?
+935|A. In the first half of Chapter 3, you look for a culprit who could have stolen the Philosopher's Stone from the courtyard.
+936|To steal the Philosopher's Stone, you need to take the shovel from the ward and go to the courtyard.
+937|In other words: be alone in the ward → be alone in the courtyard.
+938|Only someone able to do that could be the culprit.
+939|If you examine everyone's movements on July 6 closely, the only one who could have stolen the Philosopher's Stone is Hoshino.
+940|Was Hoshino driven into a corner? Sorry about that!
+941|Q. What was going on in the second half of Chapter 3?
+942|A. In the first half of Chapter 3, Kazu Honda is watching the surveillance cameras in the Staff Room when he realizes that the illusion of the Philosopher's Stone has disappeared and that the children are searching for the culprit. Since Taiyo believes that someone stole it, if the Philosopher's Stone is nowhere in the hospital, they will realize that it was an illusion.
+943|So Kazu Honda made a plan to pin the crime on Mari Sumizora and make it look as though she had carried it off. He hurriedly prepared the investigation report and so on, unlocked the Staff Room, ransacked the Records Room and hid himself.
+944|Q. Are the things described as "new" that way because Kazu Honda prepared them?
+945|A. That's right. All of the materials Kazu Honda prepared are described as "new."
+946|Q. How can you notice that there's a ladder under the floor?
+947|A. Scroll down on [???]!
+948|Q. Do Pegasuses exist?
+949|A. No.
+950|Q. Does magic exist?
+951|A. No.
+952|Q. Does the Philosopher's Stone exist?
+953|A. No.
+954|After the Murder Mystery
+955|□ After the murder mystery
+956|Well done, everyone! Thank you for the fun time!
+957|As you know, a murder mystery can only be played once in a lifetime.
+958|For that reason, posting spoilers on social media and the like takes away other players' enjoyment.
+959|× Spoiler guide: what you must not write.
+960|As a rule, you cannot post about the contents of the game.
+961|"I was the culprit" goes without saying, but even "I couldn't work out who the culprit was" is a spoiler.
+962|By the nature of social media, participants' posts appear in real time.
+963|Such a post reveals that the character of the player who wrote it is not the culprit, so please be very careful about posts like that as well.
+964|Even the fact that "there was a culprit" can be a spoiler, so to be safe, please refrain from posting anything about a culprit!
+965|〇 Spoiler guide: what you can write.
+966|"The world of the story was wonderful!" "Murder mysteries are the best!" "I recommend it to everyone!"
+967|"Murder mysteries are the best♪" "I love Ibara Yugi!"
+968|Being so careful about spoilers may feel stifling, but you can write as much of this sort of thing as you like!
+969|By the nature of murder mystery games, we cannot reveal any spoilers about the contents of the scenario.
+970|That makes word of mouth from everyone who has played the best advertising of all.
+971|If you enjoyed it, it would be a great encouragement if you would post on Twitter or elsewhere with the hashtag #イバラユーギ, or with the name of the scenario you played as a hashtag.
+972|Thank you for playing a murder mystery.
+973|If I was able to help even a little with the story you all created, if I was able to be one of your companions, then as the scenario's author I am delighted.
+974|Let's meet again in a new story.
+975|[Ibara Yugi]
+976|[Chapter 1: Evidence List]
+977|[Chapter 2: Evidence List]
+978|[Chapter 3: Evidence List]

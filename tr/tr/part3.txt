@@ -1,0 +1,364 @@
+# Turkish translation, part 3 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | text
+#
+#
+#
+#
+#
+#
+#
+625|Arşiv 1
+626|Arşivin kilidi açıktı.
+627|Arşivi biri darmadağın etmiş.
+628|Yere tek sayfalık bir not düşmüştü.
+629|“Mari Sumizora belgeleri çalıp kaçtı.
+630|...Başka zararlar da olabilir.”
+631|Personel Odası 1
+632|Personel Odası’nın kilidi açıktı.
+633|İçeride kimse olmadığı için gizlice giriyorsunuz.
+634|Bir malzeme rafı var.
+635|Üzerinde kürek, çekiç, levye gibi çeşitli aletler duruyordu.
+636|...Kürek biraz kirli gibi.
+637|Personel Odası’nın dip tarafında da bir kapı var ama kilitliydi.
+638|Kütüphane
+639|Yeni bir değerli taşlar ansiklopedisi vardı.
+640|Felsefe Taşı sayfasını açıyorsunuz.
+641|Felsefe Taşı diye anılan, ışıl ışıl parlayan taş.
+642|Ancak birinci sınıf bir usta mucize yarattığında ortaya çıkabilir.
+643|Her dileği gerçekleştirdiği yalnızca bir masaldır; ancak Felsefe Taşı’nın mücevher olarak değeri yüksektir ve büyük paralara alınıp satılır.
+644|Satan kişi, ömür boyu keyif içinde yaşamaya yetecek kadar para kazanır.
+645|Arşiv 2
+646|Arşivi biri darmadağın etmiş.
+647|Rafta hastanenin planı vardı.
+648|Anlaşılan hastanenin bir yer altı katı var.
+649|Nereden bağlandığı belli değil.
+650|Personel Odası 2
+651|Bir devam çizelgesi var.
+652|6 Temmuz’da işe yalnızca “Kazu Honda” ile “Mari Sumizora” adlı görevliler gelmiş gibi görünüyor.
+653|Kazu Honda, büyük ihtimalle dün gördüğünüz beyaz önlüklü yetişkin.
+654|Gerçekten de göğsündeki isimlikte “Kazu Honda” yazıyordu.
+655|Personel Odası 3
+656|Masanın üstünde, “Soruşturma Raporu” yazan yeni bir kâğıt vardı.
+657|“Mari Sumizora hakkında: Son zamanlarda Personel Odası’ndan sık sık bir şeyler kayboluyor.
+658|Mari Sumizora’yı bir dedektife araştırttık; kadının büyük bir borç yükü altında olduğu anlaşılıyor.”
+659|Personel Odası 4
+660|Çok sayıda monitör var; yalnızca birinin gücü açıktı.
+661|Güvenlik kamerası görüntüleri oynuyor.
+662|Koğuşu gösteriyor; 6 Temmuz’un kaydını da izleyebildiniz.
+663|6 Temmuz’da saat 12 ile 17 arasında Hoshino’nun koğuştan hiç çıkmadığı görülüyor.
+664|4 çocuk koğuşta konuşurken kapı açıldı.
+665|Beyaz önlüklü bir yetişkin... Kazu Honda bu.
+666|{“Mari Sumizora hastanenin belgelerini ve başka şeyleri çalıp kaçtı.”}
+667|{“Şüpheli hareketleri çoktu, araştırıyorduk; ama kanıtları önüne koyamadan harekete geçti.”}
+668|{“Felsefe Taşı da hiç şüphesiz Mari Sumizora’nın işi.”}
+669|Düz bir sesle, duygusuzca sözcükleri sıralıyor. 4 çocuk onu dalgın dalgın dinliyordu.
+670|Beyaz önlüklü adam anlatacaklarını bitirince koğuştan ayrılıyor.
+671|Felsefe Taşı’nı Malice Öğretmen çaldı.
+672|Hastanede yapılan araştırmada ortaya çıkan kanıtlar ve her gün yanlarında olan Malice Öğretmen’in ansızın kaybolduğu gerçeği, bu sözlere inanmaları için fazlasıyla yeterliydi.
+673|Hare’nin Pegasus’u gitti, Yuki büyü yapamaz oldu, Taiyo ile Hoshino’nun Felsefe Taşı çalındı... ve şimdi Malice Öğretmen de yok oldu.
+674|O gün 4 çocuk tek kelime etmeden uykuya daldı.
+675|Tak tak tak tak.
+676|Personel Odası’nda beyaz önlüklü adam, monitörlerin ışığıyla aydınlanmış, klavyede yazıyor.
+677|Çok sayıdaki ekranda güvenlik kameraları hastanenin her köşesini gösteriyordu.
+678|Denek No. 028 “Hare”
+679|Pegasus yanılsaması kayboluyor.
+680|Kütüphaneye çeşitli kaynaklar yerleştirildi; Pegasus’un ömrünü doldurup öldüğüne inandırma başarılı.
+681|6 Temmuz. Yanılsamadan sorunsuzca kurtarıldı.
+682|Denek No. 055 “Yuki”
+683|Büyü yapabildiği yanılsamasını taşıyor. Bir daha yapmaması telkin edildi, başarısız.
+684|B planına geçildi. Plan sorunsuz ilerledi; büyücülerin 10 yaşında büyü yapamaz olduğuna inandırma başarılı.
+685|Denek No. 099 “Hoshino”, Denek No. 100 “Taiyo”
+686|Ortak yanılsama taşıyorlar. Felsefe Taşı adlı hayalî bir nesne yaratıyorlar.
+687|Ortak yanılsamalarda anlatılanlar arasında tutarsızlıklar kolayca ortaya çıkar; geçmişte ortak yanılsama taşıyan deneklerin hiçbiri kurtarılamadı.
+688|Felsefe Taşı’nın Mari Sumizora tarafından çalındığına inandırma başarılı.
+689|7 Temmuz. Yanılsamadan sorunsuzca kurtarıldılar.
+690|Yazmayı bitirince beyaz önlüklü adam derin bir nefes verip sandalyesine yaslandı.
+691|—Bir sonraki an, bir patlama sesi yankılandı.
+692|Son Bölüm’e geç →
+693|Son Bölüm “Çocuklar ve Yanılsama”
+694|Son Bölüm “Çocuklar ve Yanılsama”
+695|Ansızın gelen patlama sesi ve sarsıntıyla yataklarınızdan fırladınız.
+696|Ne olduğunu anlamak için 4 çocuk koridora fırlıyor.
+697|Lambalar ve başka şeyler düşmüş, koridor altüst olmuştu; ama binanın kendisi sağlam görünüyor.
+698|Hafif bir yanık kokusu geliyor.\nBelki bir yer yanıyor, kokunun kaynağı belli değil; ama böyle giderse büyük ihtimalle hepiniz öleceksiniz.
+699|Yetişkinler nerede acaba?\nHer neyse, el ele verip buradan kaçmalısınız.
+700|Bu birkaç günde çok şey kaybettiniz, ama siz... bir ailesiniz.
+701|4 çocuk hastaneyi araştırıp kaçmanın yolunu aramaya karar verdi.
+702|Son Bölüm’de her yere girip çıkabilirsiniz.
+703|Hep birlikte aynı yerlere giderek araştırın ve kaçış yolunu arayın.
+704|Hangi odadan başlayacağınız size kalmış.
+705|Ayrıca şimdiye kadar (1. Bölüm – 3. Bölüm) bulduğunuz kanıtlar (Sana Özel Bilgiler ve araştırdığınız bilgiler) de aşağıda yazılıdır; bunları da kullanabilirsiniz.
+706|Süre sınırı 10 dakikadır. Bu süre içinde hep birlikte konuşup kaçış yöntemine karar verin.
+707|Koğuş
+708|Avlu
+709|Çalışma Odası
+710|Hastane Planı (??? odasıyla birlikte)
+711|[1. Bölüm: Kanıt Listesi]
+712|Eski ve yıpranmış bir resimli kitap. Sanırım küçükken dördümüz birlikte okumuştuk. Her dileği gerçekleştirdiği söylenen Felsefe Taşı’nın çevresinde geçen bir hikâye.
+713|[2. Bölüm: Kanıt Listesi]
+714|・Kütüphane 1 “Büyücüler Hakkında”
+715|“Her büyücü yalnızca tek bir tür büyü yapabilir. Bu doğuştan gelen bir yetenektir; eğitimle veya benzeri yollarla kazanılamaz. Bu güç bir gün ansızın uyanabilir.”
+716|・Kütüphane 2 “Büyücüler Hakkında 2”
+717|“Büyücüler 10 yaşına gelince büyü yapamaz olur.”
+718|・Koğuş 1 “Birinin Günlüğü”
+719|Eski ve yıpranmış bir kâğıda yazılmış günlük. Yatağın altına düşmüştü.
+720|“Birdenbire büyü yapamaz oldum. Neden acaba?”
+721|Kâğıtta “Miyabi” yazıyordu. Çok önce taburcu olan bir çocuğun adı.
+722|・Koğuş 2 “Yuki’nin Günlüğü 1”
+723|“İlk kez büyü yaptım. Hiç tanışmadığım annemle konuşabildim. Aynı ruhla yalnızca bir kez konuşulabildiği için onu bir daha göremeyeceğim, ama bir kez bile olsa çok mutlu oldum.”
+724|・Koğuş 3 “Yuki’nin Günlüğü 2”
+725|“Beyaz önlüklü bir adam artık büyü yapmamamı, yapabildiğimi de kesinlikle kimseye söylemememi istedi. Öğrenilirse çok kötü şeyler olurmuş. Çok önemli bir şey olmadıkça büyü yapabildiğimi kendime saklayacağım...”
+726|・Arşiv 1 “Hasta Dosyası: Yuki Hakkında”
+727|Arşivin kilidi açıktı, içeri girebildiniz. Yeni bir belge.
+728|“Hasta Yuki bir büyücü olarak uyandı. Büyücüler zulüm gördüğünden, bu kızın büyücü olduğunu saklamasını sağlamalıyız.”
+729|・Arşiv 2 “Hasta Dosyası: Hare Hakkında”
+730|“Hasta Hare’yi hayvanlar seviyor gibi görünüyor. İnsanlara kolay kolay alışmayan Pegasus ona alışmıştı.”
+731|・Arşiv 3 “Hasta Dosyası: Hoshino ve Taiyo Hakkında”
+732|“Hasta Hoshino ve Taiyo’nun elleri çok becerikli, her şeyi yapabiliyorlar. Geleceklerini merakla bekliyoruz.”
+733|[3. Bölüm: Kanıt Listesi]
+734|・Personel Odası: Personel Odası’nın kilidi açıktı. İçeride kimse olmadığı için gizlice giriyorsunuz.
+735|Bir malzeme rafı var. Üzerinde kürek, çekiç, levye gibi çeşitli aletler duruyordu.
+736|Bir devam çizelgesi var. 6 Temmuz’da yalnızca “Kazu Honda” ile “Mari Sumizora” adlı görevliler gelmiş gibi görünüyor.
+737|Kazu Honda, büyük ihtimalle dün gördüğünüz beyaz önlüklü yetişkin.
+738|Gerçekten de göğsündeki isimlikte “Kazu Honda” yazıyordu.
+739|“Mari Sumizora hakkında: Son zamanlarda Personel Odası’ndan sık sık bir şeyler kayboluyor. Mari Sumizora’yı bir dedektife araştırttık; kadın büyük bir borç yükü altındaydı.”
+740|Çok sayıda monitör var; yalnızca birinin gücü açıktı. Güvenlik kamerası görüntülerini gösteriyor.
+741|Koğuşu gösteriyor; 6 Temmuz’un kaydını da izleyebildiniz.
+742|6 Temmuz’da saat 12 ile 17 arasında Hoshino’nun koğuştan çıkmadığı görülüyor.
+743|・Arşiv: Arşivin kilidi açıktı.
+744|Arşiv darmadağın edilmiş. Yere birinin notu düşmüştü.
+745|“Mari Sumizora belgeleri çalıp kaçtı. Başka zararlar da olabilir.”
+746|Arşiv darmadağın edilmiş. Rafta hastanenin planı vardı. Anlaşılan hastanenin bir yer altı katı var. Nereden bağlandığı belli değil.
+747|・Kütüphane: Değerli taşlar ansiklopedisi: Yeni bir kitap. Felsefe Taşı sayfasını açıyorsunuz. Felsefe Taşı diye anılan, ışıl ışıl parlayan taş. Ancak birinci sınıf bir usta mucize yarattığında ortaya çıkabilir.
+748|Her dileği gerçekleştirdiği yalnızca bir masaldır; ancak Felsefe Taşı’nın mücevher olarak değeri yüksektir ve büyük paralara alınıp satılır. Satan kişi, ömür boyu keyif içinde yaşamaya yetecek kadar para kazanır.
+749|...10 dakika dolunca kaçış yöntemini konuşup karara bağlayın ve devam edin.
+750|Koğuş
+751|4 çocuğun koğuşu.
+752|Raf devrilmiş, lambalar kırılmış.
+753|Neyse ki yaralanan yok gibi görünüyor.
+754|Koğuşta avluya bakan bir pencere var, ama dışarı çıkılabilecek gibi görünen tek bir pencere bile yok.
+755|[Kazu Honda’nın Cesedi]
+756|Beyaz önlüklü adam rafın altında kalmış, ölü yatıyor. Az önceki sarsıntı yüzünden olsa gerek.
+757|[Monitörler]
+758|Çok sayıdaki monitör sarsıntıyla yere düşmüş, hepsi kırılmış.
+759|[Belgeler]
+760|Raf kırılmış, üzerinde “Denek Belgeleri” yazan kâğıtlar yere düşmüştü.
+761|Denek No. 010 “Yuu”. Feniks yanılsaması taşıdı, öldü.
+762|Denek No. 011 “Miyabi”. Büyü yanılsaması taşıdı, öldü.
+763|[Kapı]
+764|Personel Odası’nın dip tarafında bir kapı var. Ancak kilitli olduğu için açılamıyor.
+765|Avlu
+766|Gökyüzünün görülebildiği açık bir boşluk var.
+767|Ama çatı çok yüksek olduğundan buradan dışarı çıkmak imkânsız.
+768|Çalışma Odası
+769|Camlarla çevrili olan çalışma odası.
+770|Az önceki sarsıntıyla camların hepsi kırılmış.
+771|Dip tarafta bir kapı var.
+772|...Kilidi açıktı.
+773|???
+774|Arşivdeki hastane planından yer altı katının varlığını fark eden 4 çocuk, aşağıya inen yolu arıyor.
+775|Kütüphanedeki Yapıların Tarihi.\n“Her yapı kusursuz hesaplara dayanılarak inşa edilir. Neden öyle yapıldığını düşünmek ilgi çekicidir.
+776|Özellikle sağlam yapılmış bir odada muhtemelen bir şey gizlidir.”
+777|Çalışma odasının camları kırılmış, dipteki odaya girilebilir hâle gelmişti.
+778|Dipteki odaya gidince zeminde bir tuhaflık fark ediyorlar.
+779|Personel Odası’ndaki malzeme rafında kürek, çekiç, levye gibi çeşitli aletler olduğunu hatırlayıp onları taşıyorlar.
+780|Dışarısı tuhaf biçimde gürültülü. ...İçlerinde kötü bir his var.
+781|4 çocuk güçlerini birleştirip zemini kırınca yer altına inen bir merdiven buldu.\nNereye çıktığı bile belli olmayan karanlığa bakan, hastaneden hiç çıkmamış 4 çocuk tereddüt ediyordu.
+782|{“Kaçın!”}
+783|—Malice Öğretmen’in sesini duydular.
+784|Elbette bu onlara öyle gelmişti; çevrelerine bakıyorlar ama Malice Öğretmen yok.\nYine de o sesten cesaret alan 4 çocuk merdivenden inmeye karar verdi.
+785|Karanlığa uzanan upuzun merdivenden dikkatle iniyorlar.
+786|—Yukarıdan büyük bir gürültü yankılanıyor. O sesten hastanenin çöktüğünü tahmin edebildiler.
+787|Tak tak tak tak
+788|Personel Odası’nda beyaz önlüklü adam, monitörlerin ışığıyla aydınlanmış, klavyede yazıyor.\nÇok sayıdaki ekranda güvenlik kameraları hastanenin her köşesini gösteriyordu.
+789|—Ben şeytanın araştırmasına ortak oluyorum.
+790|Ülkem yakında savaşa girecek. Bunun için diğer ülkelerinkinden üstün silahlara ihtiyacı var.\nÜstün silahlar geliştirebilmek için üstün zekâlı insanlar yaratmak: Bana verilen görev buydu.
+791|...Beynin, özellikle de ön lobun olağan dışı gelişmesini sağlayıp yapay olarak “dâhi” yaratmak.
+792|Hiçbir şeyden haberi olmayan çocukları ameliyat edip bu hastanede dâhi olarak yetiştiriyoruz.
+793|Her şey ülkem için. Kalbim çoktan öldü.
+794|Ameliyatlar başarılı olmuş gibi görünüyordu; ama bir gün, beyne yapılan ameliyatın bir yan etkisi ortaya çıktı.
+795|{“Hocam, avluda bir peri var!!!”}
+796|Denek No. 001 “Akane”, 7 yaşına girmek üzereyken ansızın böyle şeyler söylemeye başladı.\nAvluya gittiğimde elbette öyle bir şey yoktu. Periler yalnızca masallarda var olduğundan bu doğaldı.\nBu gerçeği Akane’ye söylediğimde kız başını tuttu... ve öldü.
+797|Denek No. 002 “Masami”, Denek No. 003 “Tamai”, Denek No. 004 “Airi”.\nHepsi var olmayan bir şeyi gördü ve onun var olmadığını anladıkları anda başlarını tutarak öldüler.
+798|Bu olguya [Yanılsama Hastalığı] adını vermeye karar verdim.
+799|Beyinlerinden ameliyat edilen çocuklar bir gün ansızın bir yanılsamaya kapılıyor. Aslında olmayan bir şeyin var olduğuna inanıyorlar.\nVe o yanılsamanın var olmadığını anladıklarında ölüyorlar.
+800|Çocukları yanılsamadan kurtarmak için bir plan yaptım.\nGördükleri yanılsamanın gerçekten var olduğuna, kaybolmasının nedeninin ise başka bir şey olduğuna onları inandırma planı.\nDefalarca başarısız oldum ve pek çok çocuk öldü.
+801|...Artık geri dönemem; bir araştırmacı olarak benim de gururum var.
+802|Hayatta kalan çocuk sayısı yalnızca 4.\nRuhumu şeytana sattığıma göre, tek bir çocukta bile başarılı olamazsam gerçekten de bir katilden başka bir şey değilim.
+803|Denek No. 028 “Hare”\nPegasus yanılsaması kayboluyor.\nKütüphaneye çeşitli kaynaklar yerleştirildi; Pegasus’un ömrünü doldurup öldüğüne inandırma başarılı.\n6 Temmuz. Yanılsamadan sorunsuzca kurtarıldı.
+804|Denek No. 055 “Yuki”\nBüyü yapabildiği yanılsamasını taşıyor. Bir daha yapmaması telkin edildi, başarısız.\nB planına geçildi. Plan sorunsuz ilerledi; büyücülerin 10 yaşında büyü yapamaz olduğuna inandırma başarılı.\n6 Temmuz. Yanılsamadan sorunsuzca kurtarıldı.
+805|Denek No. 099 “Hoshino”, Denek No. 100 “Taiyo”\nOrtak yanılsama taşıyorlar. Felsefe Taşı adlı hayalî bir nesne yaratıyorlar.\nOrtak yanılsamalarda anlatılanlar arasında tutarsızlıklar kolayca ortaya çıkar; geçmişte ortak yanılsama taşıyan deneklerin hiçbiri kurtarılamadı.\nFelsefe Taşı’nın Mari Sumizora tarafından çalındığına inandırma başarılı.\n7 Temmuz. Yanılsamadan sorunsuzca kurtarıldılar.
+806|—Çocukların gördüğü yanılsamalar bir gün hiçbir belirti vermeden ansızın kayboluyor.
+807|Buna hazırlıklı olmak için hastanenin dört bir yanına güvenlik kameraları yerleştirdim ve sürekli izledim.
+808|Hare bir gün Pegasus yanılsamasına kapıldı, sonra onu ansızın göremez oldu.\nEfsanevi Yaratıklar Ansiklopedisi gibi, aslında olmayan ansiklopedileri önceden hazırlatmıştım.
+809|Olay yaşanınca bunları kütüphaneye koymam yetti; çocuklar Pegasus’un ömrünü doldurup öldüğü sonucuna kendiliklerinden vardı.
+810|Yuki büyüye özeniyordu.
+811|Büyü yapmasını yasaklamanın sorunu çözmeye yeteceğini düşünmüştüm, ama kendi isteğiyle büyü yapmaya kalkıştı.\nBüyünün bir yanılsama olduğunu fark etmemesi için, 10 yaşında büyü yapılamaz olduğu sonucuna varmasını ve buna inanmasını sağladım.
+812|Asıl başa bela olan ise ortak yanılsama. Taiyo, {“taş parlıyor”} yanılsamasını söze döktü ve Hoshino da aynı şeyi görmeye başladı. Ortak yanılsamada herkes gördüğü şeyi belli belirsiz bir imgeden kurduğu için anlatılanlar arasında tutarsızlıklar kolayca ortaya çıkar; bunun yanılsama olduğunu fark ettikleri durumlar çoktur.
+813|Taiyo ile Hoshino, Felsefe Taşı’nı bir kutuya koyup avluya sakladıkları için bir tuhaflık fark etmemiş gibi görünüyor.
+814|Felsefe Taşı’nı Mari Sumizora’nın çaldığı sonucuna varmalarını sağladım ve onları ortak yanılsamadan sorunsuzca kurtardım.
+815|Ve sonra—.
+816|Mari Sumizora’nın yok olmasıyla en büyük sorun da çözüldü.
+817|4 çocuğun taşıdığı ortak yanılsama [Mari Sumizora] kayboldu.
+818|Çocukların gözünde Mari Sumizora’nın görünüşü nasıldı acaba?
+819|O kadın yalnızca çocukların yanılsamasında var; adının hangi karakterlerle yazıldığını bile bilmiyorum.
+820|Ama çocuklar yalnızca ondan söz ederken gerçekten mutlu görünüyordu.
+821|...Böylece 4 dâhi tamamlandı.
+822|Bu ülke, bu dünya bundan sonra ne olacak acaba? Yaptığım şey doğru muydu?
+823|Çocukların geleceğinde umut olmasını diliyorum.
+824|Kapanış “Yanılsamanın Malice’i”
+825|???
+826|Personel Odası ile Çalışma Odası’nın arasındaki gizemli oda.
+827|Lambalar ve diğer şeyler kırılmamış; özellikle sağlam yapıldığı tahmin edilebiliyor.
+828|Masa ve raflar var ama pek işe yarar bir şey yok gibi.
+829|??? odasının zemini
+830|Kapanış “Yanılsamanın Malice’i”
+831|4 çocuk yavaşça ve dikkatle yer altına iniyor.
+832|Sonsuza dek sürecekmiş gibi gelen merdivenin de nihayet sonu geldi.
+833|Yer altına elektrik geliyor olmalı, yer yer ışıklar yanıyor.
+834|{Hare: “Bundan sonra ne yapacağız? Hastaneden çıkmak bile benim için bir ilk...”}\nHare kaygıyla fısıldayınca sesi yer altı geçidinde yankılandı.
+835|{Yuki: “Merak etme, Hare yanımdaysa... biz birlikteysek bir yolunu buluruz.”}\nYuki çekine çekine yer altı geçidinde ilerliyor.
+836|{Hoshino: “Burası neresi acaba? Hastane... Malice Öğretmen iyi midir acaba...”}\nHoshino, Taiyo’ya bakarak böyle dedi.
+837|{Taiyo: “Unut şunu gitsin! Hazinemizi çaldı o!!”}\nTaiyo birden hatırlamış gibi sesini yükseltti.
+838|—Yer altı geçidinin ilerisinden ayak sesleri geliyor.
+839|Üstelik bir iki kişinin değil, on kişi kadar insanın ayak sesleri.
+840|İçgüdüleri kaçmalarını söylüyor. Kaçacak yer arayıp çevrelerine bakıyorlar ama 4 çocuğun indiği merdivenden başka yol yok.
+841|Küçük bir çocuğun sığabileceği bir kutu atılmış duruyor.\nHare ile Yuki, aralarında konuşmadan bile, bunun büyükler olarak yapmaları gereken doğal şey olduğunu düşündüler.
+842|Hoshino ile Taiyo’yu kutuya itip yalnızca {“Sakın ses çıkarmayın,”} diyerek kapağı kapatıyorlar.
+843|Birkaç saniye sonra, asker gibi giyinmiş kişiler Hare ile Yuki’nin karşısına çıktı.
+844|Taiyo ile Hoshino hiçbir şey yapamadan, karanlıkta yalnızca titriyordu.
+845|2035: Bir ülkenin araştırma tesisi bombalanır.
+846|Geniş bir yer altı tesisi keşfedilir; oradaki iki denek (Hare ve Yuki) düşman ülke tarafından kaçırılır.
+847|2036: Taiyo ile Hoshino, geniş yer altı tesisinde bir araştırma tesisi keşfeder.
+848|2038: Yer altındaki araştırma tesisini ele geçirir ve yer altını genişletmeye başlarlar.
+849|2039: Üçüncü Dünya Savaşı patlak verir.
+850|2042: Dünya nüfusu yarıya iner.
+851|2044: Taiyo ile Hoshino yer altında bir ülke kurmayı tamamlar.
+852|2045: Bir biyolojik silah geliştirme fabrikası bombalanır, virüs yayılır.
+853|2046: Dünya nüfusu onda birine iner.
+854|2047: Virüs gücünü yitirmeden tüm dünyaya yayılır.
+855|2048: Geriye kalan insanlık yer altına taşınır.
+856|2050: Yeryüzüne açılan girişlerin biri dışında tümü kapatılır, yer altı sığınağı genişletilir.
+857|2070: Yeryüzüne uzanan kule “Hyperion” tamamlanır.
+858|3000: Barış içinde bir dönem geçer.
+859|3048:
+860|Devamı “Yıldızlı Göğün Malice’i” oyununda.
+861|Yer altı hikâyesi, logolu ana görsel
+862|{“Bundan sonra ne yapacağız? Hastaneden çıkmak bile benim için bir ilk...”}\nHare kaygıyla fısıldayınca sesi yer altı geçidinde yankılandı.
+863|{“Merak etme, Hare yanımdaysa... biz birlikteysek bir yolunu buluruz.”}\nYuki çekine çekine yer altı geçidinde ilerliyor.
+864|{“Burası neresi acaba? Hastane... Malice Öğretmen iyi midir acaba...”}\nHoshino, Taiyo’ya bakarak böyle dedi.
+865|{“Unut şunu gitsin! Hazinemizi çaldı o!!”}\nTaiyo birden hatırlamış gibi sesini yükseltti.
+866|Dilleri anlaşılmıyor ama zarar vermeye niyetleri yok gibi.\nAskerler ikisini bağlayıp yer altı geçidinden ayrıldı.
+867|2035: Bir ülkenin araştırma tesisi bombalanır. Geniş bir yer altı tesisi keşfedilir, oradaki iki denek ele geçirilir.
+868|2036: İki denek (Hare ve Yuki) biyolojik silah araştırma geliştirme ekibine katılır.
+869|2044: Hare ile Yuki virüsü tamamlar.
+870|2045: Biyolojik silah geliştirme fabrikası bombalanır, virüs yayılır.
+871|2048: Tüm dünyada ekonomi tamamen durur.
+872|2049: Japonya’nın çeşitli yerlerinde virüse karşı antikor taşıyan insanlar ortaya çıkar.
+873|2050: Japonya’nın nüfusu yaklaşık 100.000’e iner.
+874|2100: Tüm Japonya’ya yayılan virüse “Malice” adı verilmişti; havayı mor bir ışıltıyla parlatıyordu.
+875|2101: Geriye kalan insanlar Japonya’nın dört bir yanında yerleşimler kurar ve yavaş yavaş gelişir.
+876|2500: Japonya’nın nüfusu 1.000.000’a ulaşır; eski uygarlığın bilimi ve benzeri birikimlerden yararlanılarak uygarlık yavaş yavaş geri kazanılır.
+877|2800: “Fukuoka”, “Osaka”, “Hokkaido”, “Nagoya” ve “Tokyo”da ayrı ayrı egemen devletler kurulur.
+878|2850: Eski “Tokyo”da kurulan [Tokyo Devleti]nin nüfusu 200.000’e ulaşır.
+879|3000: [Tokyo Devleti]nde “Malice”in kökünü kazımak ve insan ömrünü geri kazanmak için çeşitli araştırmalar yapılır.
+880|Sonuçta devlet, bilim gücünde uzmanlaşmış akılcı bir ülkeye dönüşür.
+881|3048
+882|Devamı “Yıkımın Malice’i” oyununda.
+883|Yeryüzü hikâyesi, logolu ana görsel
+884|[Soru-Cevap]
+885|Açıklama... denecek kadar büyük bir şey değil ama Yanılsamanın Malice’i üzerine kısa bir açıklama.
+886|Tamamlayıcı nitelikte, hikâyenin havası gözetilmeden yazıldı; ilgilenenler buyursun!
+887|Soru-Cevap
+888|Senaryo: Ibara Yugi
+889|İllüstrasyon: Erisaki
+890|Katkı: Orange
+891|Özel teşekkürler: Deneme oyunlarına katılan herkese (unvansız, sıra gözetmeksizin)
+892|Tamai, Zakuro, Mağaza Müdürü Miyabi, Nyanko
+893|Asuka, ATS, Tsumiki, Yuki
+894|SHO, Karakuro, Sogabe, Demi
+895|Shiro, Ugetsu, Shion, Hiroha Kanzashi
+896|Son olarak.
+897|Cinayet gizemi oyunu “Yanılsamanın Malice’i”ni oynadığınız için çok teşekkür ederiz.
+898|Aynı sitede başka ücretsiz cinayet gizemi oyunları da var, dilerseniz onları da oynayın!
+899|Ayrıca, cinayet gizemi oyunları yalnızca bir kez oynanabildiğinden sosyal medya gibi yerlerde sürprizbozan paylaşmak yasaktır.
+900|Aşağıdaki [Cinayet Gizemi Oyunundan Sonra] sayfasını okuyun.
+901|Buradan sonrası reklam!
+902|Vaktiniz varsa bir göz atarsanız seviniriz.
+903|Yanılsamanın Malice’i’nden 1000 yıl sonraki dünya.
+904|Yer altının ve yeryüzünün hikâyesi olan “Yıldızlı Göğün Malice’i” ve “Yıkımın Malice’i” tüm hızıyla oynanıyor!
+905|Japonya’nın dört bir yanındaki cinayet gizemi mekânlarında oynayabilirsiniz, ilgilenenler denesin!
+906|Yıldızlı Göğün Malice’i kutulu olarak da satılıyor; ona da destek verirseniz seviniriz!
+907|Güncel haberleri Twitter gibi yerlerde de paylaşıyoruz, dilerseniz takip edin.
+908|Görüşlerinizi yazar ya da retweet ederseniz yazar sevinçten havalara uçar!
+909|Ibara Yugi
+910|[Cinayet Gizemi Oyunundan Sonra]
+911|??? odasının zemini
+912|Zemini araştırırken altında bir boşluk olduğunu fark ettiniz.
+913|Alet olsa zemin kırılabilir gibi.
+914|—Bir gün, gökyüzünden bilgi düştü.
+915|Oyuncu sayısı: 7 oyuncu + oyun yöneticisi, toplam 8 kişi
+916|Süre: 4-5 saat
+917|Zorluk: Acemilere uygun
+918|Japonya’nın dört bir yanındaki cinayet gizemi mekânlarında oynanıyor.
+919|Kutulu sürüm için BOOTH’a bakın.
+920|Satın almak için buraya
+921|Görsel 24
+922|—Gökyüzü görünmüyor.
+923|Süre: 4 saat
+924|Zorluk: Orta – ileri düzey
+925|Oynatma lisansı ve benzeri konular için iletişim sayfasından bize ulaşın.
+926|“Yanılsamanın Malice’i Soru-Cevap”
+927|“Yanılsamanın Malice’i Soru-Cevap”
+928|Aslında yazmak istemediğim Soru-Cevap köşesi.
+929|Bir ek sayın.
+930|S. Mari Sumizora’nın yanılsama olduğu nasıl fark edilebilir?
+931|C. Fark ederseniz ölürsünüz, o yüzden fark edemezsiniz. Mari Sumizora, Hare’nin kapıldığı ilk yanılsamadır; adı da onun aklına gelivermiştir. Herkes onun sözleri üzerine Mari Sumizora’nın var olduğuna inanmıştı.
+932|Yani adı yalnızca sözle paylaşıldığından, herkes “Sumizora Mari” adının kanjilerini (Japonca yazı karakterlerini) farklı biliyor. (Bkz. 1. Bölüm karakter kâğıtları.)
+933|Dâhi bir oyuncu bunu fark ederse... ölür!
+934|S. 3. Bölüm’deki çıkarım yolu nasıl işliyor?
+935|C. 3. Bölüm’ün ilk yarısında, Felsefe Taşı’nı avludan çalabilecek suçluyu ararsınız.
+936|Felsefe Taşı’nı çalmak için koğuştan küreği alıp avluya gitmek gerekir.
+937|Yani: koğuşta yalnız kalmak → avluda yalnız kalmak.
+938|Bunu yapabilecek kişilerle sınırlıdır.
+939|Herkesin 6 Temmuz’daki hareketlerini dikkatle incelerseniz, Felsefe Taşı’nı çalması mümkün olan tek kişi Hoshino’dur.
+940|Hoshino köşeye sıkıştı mı? Kusura bakma, olur mu?
+941|S. 3. Bölüm’ün ikinci yarısında neler oluyordu?
+942|C. 3. Bölüm’ün ilk yarısında Kazu Honda, Personel Odası’nda güvenlik kameralarını izlerken Felsefe Taşı yanılsamasının kaybolduğunu ve suçlunun arandığını fark eder. Taiyo onu birinin çaldığını düşündüğüne göre, hastanede Felsefe Taşı yoksa bunun bir yanılsama olduğunu anlayacaklardır.
+943|Bunun üzerine Kazu Honda, suçu Mari Sumizora’nın üstüne atıp taşı onun götürdüğü izlenimini verecek bir plan yapar. Alelacele soruşturma raporunu ve diğer şeyleri hazırlayıp Personel Odası’nın kilidini açar, Arşiv’i dağıtır ve gizlenir.
+944|S. “Yeni” diye anlatılan şeyler Kazu Honda hazırladığı için mi öyle?
+945|C. Evet. Kazu Honda’nın hazırladığı kaynakların hepsi “yeni” diye yazılmıştır.
+946|S. Zeminde merdiven olduğu nasıl fark edilebilir?
+947|C. [???] sayfasını aşağı kaydırın!
+948|S. Pegasus var mı?
+949|C. Yok.
+950|S. Büyü var mı?
+951|C. Yok.
+952|S. Felsefe Taşı var mı?
+953|C. Yok.
+954|Cinayet Gizemi Oyunundan Sonra
+955|□ Cinayet gizemi oyunundan sonra
+956|Elinize sağlık! Bu keyifli zaman için teşekkürler!
+957|Bildiğiniz gibi, bir cinayet gizemi oyunu hayatta yalnızca bir kez oynanabilir.
+958|Bu yüzden sosyal medya gibi yerlerde sürprizbozan paylaşmak, diğer oyuncuların keyfini elinden almak olur.
+959|× Sürprizbozan rehberi: Yazılmaması gerekenler.
+960|Oyunun içeriğini genel olarak yazamazsınız.
+961|“Suçlu bendim” gibi şeyler bir yana, “Suçluyu bulamadım” bilgisi bile sürprizbozan sayılır.
+962|Sosyal medyanın doğası gereği katılımcıların paylaşımları anında görünür.
+963|Böyle bir paylaşım, onu yazan oyuncunun karakterinin suçlu olmadığını belli eder; bu tür yazılara da çok dikkat edin.
+964|“Bir suçlu vardı” demek bile sürprizbozan olabilir, o yüzden suçluyla ilgili hiçbir şey yazmazsanız içimiz rahat eder!
+965|〇 Sürprizbozan rehberi: Yazabilecekleriniz.
+966|“Hikâyenin dünyası harikaydı!” “Cinayet gizemi oyunları süper!” “Herkese tavsiye ederim!”
+967|“Cinayet gizemi oyunları süper♪” “Ibara Yugi’ye bayılıyorum!”
+968|Sürprizbozanlara bu kadar dikkat etmek sıkıcı gelebilir, ama bu tür şeyleri istediğiniz kadar yazabilirsiniz!
+969|Cinayet gizemi oyunlarının doğası gereği, senaryonun içeriğiyle ilgili hiçbir sürprizbozan veremiyoruz.
+970|Bu yüzden oynayan herkesin ağızdan ağıza tavsiyesi bizim için en iyi reklamdır.
+971|Eğer keyif aldıysanız, Twitter gibi yerlerde #イバラユーギ etiketiyle ya da oynadığınız senaryonun adını etiket yaparak paylaşımda bulunmanız bana büyük güç verir.
+972|Bir cinayet gizemi oyunu oynadığınız için teşekkür ederim.
+973|Birlikte yarattığınız hikâyeye azıcık da olsa yardımım dokunduysa, aranıza katılabildiysem, senaryonun yazarı olarak çok mutlu olurum.
+974|Yeni bir hikâyede görüşmek üzere.
+975|[Ibara Yugi]
+976|[1. Bölüm: Kanıt Listesi]
+977|[2. Bölüm: Kanıt Listesi]
+978|[3. Bölüm: Kanıt Listesi]

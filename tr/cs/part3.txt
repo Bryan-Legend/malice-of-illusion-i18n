@@ -1,0 +1,364 @@
+# Czech translation, part 3 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | text
+#
+#
+#
+#
+#
+#
+#
+625|Archiv 1
+626|Archiv byl odemčený.
+627|Někdo archiv celý rozházel.
+628|Ležel tam jeden lístek.
+629|„Mari Sumizora ukradla dokumenty a utekla.
+630|...Škody mohou být i jinde.“
+631|Kancelář personálu 1
+632|Kancelář personálu byla odemčená.
+633|Nikdo v ní nebyl, a tak jste se dovnitř vkradli.
+634|Byla tam odkládací police.
+635|Ležely na ní různé nástroje: lopaty, kladiva, páčidla a podobně.
+636|...Lopata vypadala trochu zašpiněně.
+637|Vzadu v kanceláři byly další dveře, ale ty byly zamčené.
+638|Knihovna
+639|Byl tam nový atlas drahokamů.
+640|Nalistovali jste stránku o kameni mudrců.
+641|Oslnivě zářící kámen, kterému se říká kámen mudrců.
+642|Vytvořit ho lze, jen když prvotřídní mistr dokáže zázrak.
+643|Že splní každé přání, je pouhá pohádka. Kámen mudrců má však jako drahokam vysokou hodnotu a obchoduje se s ním za velké částky.
+644|Kdo ho prodá, získá tolik peněz, že si může do konce života jen užívat.
+645|Archiv 2
+646|Někdo archiv celý rozházel.
+647|Na polici byl plán nemocnice.
+648|Nemocnice má podle všeho podzemí.
+649|Kudy se do něj dá dostat, není jasné.
+650|Kancelář personálu 2
+651|Byla tam kniha docházky.
+652|6. července podle všeho přišli do práce jen „Kazu Honda“ a „Mari Sumizora“.
+653|Kazu Honda je nejspíš ten dospělý v bílém plášti, který tu byl včera.
+654|A opravdu, na jmenovce na hrudi měl napsáno „Kazu Honda“.
+655|Kancelář personálu 3
+656|Na stole ležel nový papír s nadpisem „Zpráva o šetření“.
+657|„Věc: Mari Sumizora. Poslední dobou se z kanceláře personálu často ztrácejí věci.
+658|Nechali jsme Mari Sumizoru prověřit detektivem a podle všeho má obrovské dluhy.“
+659|Kancelář personálu 4
+660|Bylo tam mnoho monitorů a jen jeden z nich byl zapnutý.
+661|Běžel na něm obraz z bezpečnostní kamery.
+662|Byl na něm pokoj a dal se přehrát i záznam ze 6. července.
+663|6. července od 12 do 17 hodin Hoshino podle všeho pokoj vůbec neopustila.
+664|Všichni čtyři si povídali v pokoji, když se otevřely dveře.
+665|Dospělý v bílém plášti... Byl to Kazu Honda.
+666|{„Mari Sumizora ukradla z nemocnice dokumenty a další věci a utekla.“}
+667|{„Chovala se v mnoha ohledech podezřele a prověřovali jsme ji, ale než jsme jí stihli předložit důkazy, předběhla nás.“}
+668|{„I kámen mudrců je bezpochyby dílo Mari Sumizory.“}
+669|Pronášel slova bezvýrazně a bez citu. Všichni čtyři ho poslouchali jen napůl.
+670|Muž v bílém plášti dopověděl a odešel z pokoje.
+671|Paní učitelka Malice ukradla kámen mudrců.
+672|Důkazy, které se v nemocnici našly, a to, že paní učitelka Malice, která s nimi byla každý den, najednou zmizela, až příliš stačily k tomu, aby jeho slovům uvěřili.
+673|Hare přišel o Pegase, Yuki už nemohla kouzlit, Taiyo a Hoshino přišli o kámen mudrců, který někdo ukradl... a teď zmizela i paní učitelka Malice.
+674|Ten den usnuli všichni čtyři, aniž by řekli jediné slovo.
+675|Ťuk ťuk ťuk ťuk.
+676|V kanceláři personálu psal na klávesnici muž v bílém plášti, ozářený světlem monitorů.
+677|Na mnoha obrazovkách ukazovaly bezpečnostní kamery každý kout nemocnice.
+678|Pokusný subjekt č. 028 „Hare“
+679|Iluze Pegase mizí.
+680|Do knihovny připraveny různé materiály. Subjekt úspěšně přesvědčen, že Pegas zemřel, protože se dožil konce svého života.
+681|6. července. Vymanění z iluze proběhlo bez potíží.
+682|Pokusný subjekt č. 055 „Yuki“
+683|Chová iluzi, že umí kouzlit. Výzva, aby kouzla už nikdy nepoužívala, selhala.
+684|Přechod na plán B. Plán proběhl bez problémů. Subjekt úspěšně přesvědčen, že mágové v 10 letech ztrácejí schopnost kouzlit.
+685|Pokusný subjekt č. 099 „Hoshino“, pokusný subjekt č. 100 „Taiyo“
+686|Chovají sdílenou iluzi. Vytvořili fiktivní předmět zvaný kámen mudrců.
+687|U sdílených iluzí snadno vznikají rozpory ve výpovědích. U subjektů se sdílenou iluzí se vymanění dosud pokaždé nezdařilo.
+688|Subjekty úspěšně přesvědčeny, že kámen mudrců ukradla Mari Sumizora.
+689|7. července. Vymanění z iluze proběhlo bez potíží.
+690|Muž v bílém plášti dopsal, zhluboka vydechl a opřel se do křesla.
+691|— Vzápětí se ozval výbuch.
+692|Do poslední kapitoly →
+693|Poslední kapitola „Děti a iluze“
+694|Poslední kapitola „Děti a iluze“
+695|Náhlý výbuch a otřes vás vymrštily z postelí.
+696|Všichni čtyři vyběhli na chodbu, aby zjistili, co se stalo.
+697|Spadla světla a další věci a na chodbě byla spoušť, ale samotná budova vypadala nepoškozená.
+698|Je cítit slabý zápach spáleniny.\nMožná někde hoří. Odkud zápach vychází, není jasné, ale pokud tu zůstanete, nejspíš všichni zemřete.
+699|Kde jsou dospělí?\nV každém případě musíte spojit síly a utéct odsud.
+700|Za těch pár dní jste hodně ztratili, ale jste přece... rodina.
+701|Všichni čtyři se rozhodli prohledat nemocnici a pokusit se o útěk.
+702|V poslední kapitole můžete vstoupit na všechna místa.
+703|Pátrejte společně, všichni se přesouvejte na stejné místo a hledejte způsob, jak utéct.
+704|Začít můžete v kterékoli místnosti.
+705|Níže najdete také důkazy, které jste dosud (v kapitolách 1 až 3) našli, tedy osobní informace a výsledky pátrání. I ty můžete použít.
+706|Máte na to 10 minut. Během této doby se všichni společně domluvte a rozhodněte, jak utečete.
+707|Pokoj
+708|Nádvoří
+709|Studovna
+710|Plán nemocnice (s místností ???)
+711|[Kapitola 1: Seznam důkazů]
+712|Stará a zašlá obrázková kniha. Myslím, že jsme ji jako malí četli všichni čtyři spolu. Je to příběh o kameni mudrců, který prý splní jakékoli přání.
+713|[Kapitola 2: Seznam důkazů]
+714|・Knihovna 1 „O mázích“
+715|„Každý mág dokáže používat jen jeden druh kouzla. Je to vrozená schopnost, kterou nelze získat cvičením ani podobně. Může se stát, že se ta síla jednoho dne náhle probudí.“
+716|・Knihovna 2 „O mázích 2“
+717|„Jakmile mágové dosáhnou 10 let, kouzlit už nemohou.“
+718|・Pokoj 1 „Něčí deník“
+719|Deník psaný na starém a zašlém papíře. Ležel pod postelí.
+720|„Najednou nemůžu kouzlit. Proč asi?“
+721|Na papíře bylo napsáno „Miyabi“. Tak se jmenovalo dítě, které už dávno propustili.
+722|・Pokoj 2 „Deník Yuki 1“
+723|„Poprvé jsem kouzlila. Mohla jsem si promluvit s maminkou, kterou jsem nikdy předtím nepotkala. Se stejnou duší se dá mluvit jen jednou, takže už se s ní nesetkám, ale i za to jedno setkání jsem byla šťastná.“
+724|・Pokoj 3 „Deník Yuki 2“
+725|„Pán v bílém plášti mi řekl, že už kouzlit nesmím a že nesmím nikdy nikomu prozradit, že to umím. Kdyby se to prý někdo dozvěděl, bylo by zle. Dokud nepůjde o něco opravdu vážného, nechám si to, že umím kouzlit, pro sebe...“
+726|・Archiv 1 „Zdravotní karta: Yuki“
+727|Archiv byl odemčený, takže se dalo vejít dovnitř. Nový dokument.
+728|„U pacientky Yuki se probudily schopnosti mága. Mágové jsou pronásledováni, proto je nutné, aby tajila, že je mág.“
+729|・Archiv 2 „Zdravotní karta: Hare“
+730|„Pacienta Hare mají zřejmě zvířata ráda. Přilnul k němu i Pegas, který si na lidi zvyká jen těžko.“
+731|・Archiv 3 „Zdravotní karta: Hoshino a Taiyo“
+732|„Pacienti Hoshino a Taiyo mají šikovné ruce a dokážou vyrobit cokoli. Jejich budoucnost je slibná.“
+733|[Kapitola 3: Seznam důkazů]
+734|・Kancelář personálu: Kancelář personálu byla odemčená. Nikdo v ní nebyl, a tak jste se dovnitř vkradli.
+735|Byla tam odkládací police. Ležely na ní různé nástroje: lopaty, kladiva, páčidla a podobně.
+736|Byla tam kniha docházky. 6. července podle všeho přišli jen „Kazu Honda“ a „Mari Sumizora“.
+737|Kazu Honda je nejspíš ten dospělý v bílém plášti, který tu byl včera.
+738|A opravdu, na jmenovce na hrudi měl napsáno „Kazu Honda“.
+739|„Věc: Mari Sumizora. Poslední dobou se z kanceláře personálu často ztrácejí věci. Nechali jsme Mari Sumizoru prověřit detektivem a zjistilo se, že má obrovské dluhy.“
+740|Bylo tam mnoho monitorů a jen jeden z nich byl zapnutý. Běžel na něm obraz z bezpečnostní kamery.
+741|Byl na něm pokoj a dal se přehrát i záznam ze 6. července.
+742|6. července od 12 do 17 hodin Hoshino podle všeho pokoj neopustila.
+743|・Archiv: Archiv byl odemčený.
+744|Archiv je celý rozházený. Ležel tam něčí lístek.
+745|„Mari Sumizora ukradla dokumenty a utekla. Škody mohou být i jinde.“
+746|Archiv je celý rozházený. Na polici byl plán nemocnice. Nemocnice má podle všeho podzemí. Kudy se do něj dá dostat, není jasné.
+747|・Knihovna: Atlas drahokamů: Nová kniha. Nalistovali jste stránku o kameni mudrců. Oslnivě zářící kámen, kterému se říká kámen mudrců. Vytvořit ho lze, jen když prvotřídní mistr dokáže zázrak.
+748|Že splní každé přání, je pouhá pohádka. Kámen mudrců má však jako drahokam vysokou hodnotu a obchoduje se s ním za velké částky. Kdo ho prodá, získá tolik peněz, že si může do konce života jen užívat.
+749|...Až 10 minut uplyne, domluvte se, jak utečete, a pokračujte dál.
+750|Pokoj
+751|Pokoj čtyř dětí.
+752|Police je převržená a světla rozbitá.
+753|Naštěstí se zdá, že nikdo není zraněný.
+754|Pokoj má okno s výhledem na nádvoří, ale žádné okno, kterým by se dalo dostat ven, tu není.
+755|[Tělo Kazu Hondy]
+756|Muž v bílém plášti leží mrtvý pod převrženou policí. Nejspíš kvůli tomu otřesu před chvílí.
+757|[Monitory]
+758|Všechny ty monitory při otřesu spadly a jsou rozbité.
+759|[Dokumenty]
+760|Police se rozbila a na zemi ležely papíry s nadpisem „Materiály k pokusným subjektům“.
+761|Pokusný subjekt č. 010 „Yuu“. Iluze fénixe, úmrtí.
+762|Pokusný subjekt č. 011 „Miyabi“. Iluze kouzel, úmrtí.
+763|[Dveře]
+764|Vzadu v kanceláři personálu jsou dveře. Jsou ale zamčené a nejdou otevřít.
+765|Nádvoří
+766|Nahoře je otevřené a je vidět nebe.
+767|Střecha je však příliš vysoko, takže dostat se odsud ven není možné.
+768|Studovna
+769|Studovna, která byla obklopená sklem.
+770|Při otřesu před chvílí se všechno sklo rozbilo.
+771|Vzadu jsou dveře.
+772|...Byly odemčené.
+773|???
+774|Z plánu nemocnice, který byl v archivu, všichni čtyři pochopili, že existuje podzemí, a hledali cestu dolů.
+775|Dějiny architektury z knihovny.\n„Každá budova je postavena podle dokonalých výpočtů. Je zajímavé přemýšlet, proč má právě takovou podobu.
+776|V místnosti, která je postavena obzvlášť bytelně, se nejspíš něco skrývá.“
+777|Sklo ve studovně se rozbilo a dalo se projít do zadní místnosti.
+778|Když tam vešli, všimli si, že s podlahou není něco v pořádku.
+779|Vzpomněli si, že na odkládací polici v kanceláři personálu byly různé nástroje, lopaty, kladiva, páčidla a podobně, a přinesli je.
+780|Venku byl podivný rozruch. ...Měli zlou předtuchu.
+781|Když všichni čtyři společnými silami prorazili podlahu, našli žebřík vedoucí do podzemí.\nDívali se do tmy, o které ani nevěděli, kam vede, a protože nikdy neopustili nemocnici, váhali.
+782|{„Utíkejte!“}
+783|— Uslyšeli hlas paní učitelky Malice.
+784|Samozřejmě se jim to jen zdálo. Rozhlédli se, ale paní učitelka Malice tam nebyla.\nTen hlas jim však dodal odvahu a všichni čtyři se rozhodli po žebříku slézt.
+785|Opatrně lezli po dlouhém, předlouhém žebříku dolů do tmy.
+786|— Shora se ozval ohromný rachot. Podle zvuku se dalo usoudit, že se nemocnice zřítila.
+787|Ťuk ťuk ťuk ťuk
+788|V kanceláři personálu psal na klávesnici muž v bílém plášti, ozářený světlem monitorů.\nNa mnoha obrazovkách ukazovaly bezpečnostní kamery každý kout nemocnice.
+789|— Podílím se na ďábelském výzkumu.
+790|Moje země brzy zahájí válku. K tomu potřebuje lepší zbraně než ostatní země.\nVytvořit lidi s výjimečným mozkem, aby mohly vzniknout výjimečné zbraně, takový úkol jsem dostal.
+791|...Vyvolat abnormální rozvoj koncového mozku, především čelního laloku, a uměle tak vytvořit „génie“.
+792|Operujeme děti, které nic netuší, a v této nemocnici z nich vychováváme génie.
+793|Všechno je to pro mou zemi. Moje srdce už dávno zemřelo.
+794|Operace se zdály být úspěšné, ale jednoho dne se objevil vedlejší účinek zásahu do mozku.
+795|{„Pane doktore, na nádvoří je víla!!!“}
+796|Pokusný subjekt č. 001 „Akane“ začala z ničeho nic říkat takové věci v době, kdy jí mělo být 7 let.\nŠel jsem na nádvoří a nic takového tam samozřejmě nebylo. Není divu, víly existují jen v pohádkách.\nKdyž jsem to Akane řekl, chytila se za hlavu... a zemřela.
+797|Pokusný subjekt č. 002 „Masami“, pokusný subjekt č. 003 „Tamai“, pokusný subjekt č. 004 „Airi“.\nVšichni viděli něco, co neexistuje, a ve chvíli, kdy pochopili, že to neexistuje, se chytili za hlavu a zemřeli.
+798|Rozhodl jsem se tento jev pojmenovat [syndrom iluzí].
+799|Děti, které podstoupily operaci mozku, jednoho dne z ničeho nic propadnou iluzi. Uvěří, že existuje něco, co tu ve skutečnosti není.\nA když pochopí, že ta iluze neexistuje, zemřou.
+800|Vymyslel jsem plán, jak děti z iluzí vymanit.\nPlán, jak je přesvědčit, že iluze, které vidí, opravdu existují a zmizely z jiného důvodu.\nMnohokrát jsem selhal a velmi mnoho dětí zemřelo.
+801|...Už není cesty zpět. I já mám svou hrdost vědce.
+802|Přežily jen 4 děti.\nKdyž už jsem zaprodal duši ďáblu, musím uspět alespoň u jednoho z nich. Jinak jsem opravdu jen vrah.
+803|Pokusný subjekt č. 028 „Hare“\nIluze Pegase mizí.\nDo knihovny připraveny různé materiály. Subjekt úspěšně přesvědčen, že Pegas zemřel, protože se dožil konce svého života.\n6. července. Vymanění z iluze proběhlo bez potíží.
+804|Pokusný subjekt č. 055 „Yuki“\nChová iluzi, že umí kouzlit. Výzva, aby kouzla už nikdy nepoužívala, selhala.\nPřechod na plán B. Plán proběhl bez problémů. Subjekt úspěšně přesvědčen, že mágové v 10 letech ztrácejí schopnost kouzlit.\n6. července. Vymanění z iluze proběhlo bez potíží.
+805|Pokusný subjekt č. 099 „Hoshino“, pokusný subjekt č. 100 „Taiyo“\nChovají sdílenou iluzi. Vytvořili fiktivní předmět zvaný kámen mudrců.\nU sdílených iluzí snadno vznikají rozpory ve výpovědích. U subjektů se sdílenou iluzí se vymanění dosud pokaždé nezdařilo.\nSubjekty úspěšně přesvědčeny, že kámen mudrců ukradla Mari Sumizora.\n7. července. Vymanění z iluze proběhlo bez potíží.
+806|— Iluze, které děti vidí, jednoho dne bez varování náhle zmizí.
+807|Abych na to mohl reagovat, nainstaloval jsem po celé nemocnici bezpečnostní kamery a neustále ji sledoval.
+808|Hare jednoho dne propadl iluzi Pegase a pak ho najednou přestal vídat.\nAtlas bájných tvorů a další atlasy věcí, které neexistují, jsem nechal vyrobit předem.
+809|Když k tomu došlo, stačilo je dát do knihovny a děti samy vyvodily, že Pegas zemřel, protože se dožil konce svého života.
+810|Yuki toužila po kouzlech.
+811|Myslel jsem, že to vyřeší pouhý zákaz kouzlení, ale ona se o kouzlo sama pokusila.\nAby nepoznala, že kouzla byla iluze, dovedl jsem ji k závěru a přesvědčení, že v 10 letech už se kouzlit nedá.
+812|A ošemetná je sdílená iluze. Taiyo vyslovil iluzi, že {„ten kámen září“}, a totéž začala vidět i Hoshino. Ve sdílené iluzi si každý z mlhavé představy vytváří to, co vidí, takže ve výpovědích snadno vznikají rozpory a děti často poznají, že jde o iluzi.
+813|Taiyo a Hoshino dali kámen mudrců do krabičky a schovali ho na nádvoří, takže si zřejmě ničeho podivného nevšimli.
+814|Dovedl jsem je k závěru, že kámen mudrců ukradla Mari Sumizora, a bez potíží je ze sdílené iluze vymanil.
+815|A pak —.
+816|Zmizením Mari Sumizory se vyřešil i největší problém.
+817|Sdílená iluze, kterou všichni čtyři chovali, [Mari Sumizora], zmizela.
+818|Jak asi Mari Sumizora v očích dětí vypadala?
+819|Existuje jen v iluzi dětí a já ani nevím, jakými znaky se její jméno píše.
+820|Ale jen když o ní mluvily, vypadaly děti opravdu šťastně.
+821|...A tím jsou 4 géniové dokončeni.
+822|Co teď bude s touto zemí, s tímto světem? Bylo to, co jsem udělal, správné?
+823|Přeji si, aby v budoucnosti těch dětí byla naděje.
+824|Závěr „Malice iluzí“
+825|???
+826|Záhadná místnost mezi kanceláří personálu a studovnou.
+827|Světla a ostatní věci tu nejsou rozbité, z čehož lze usoudit, že je místnost postavena obzvlášť bytelně.
+828|Stojí tu stoly a police, ale nic, co by se dalo nějak zvlášť použít, tu podle všeho není.
+829|Podlaha místnosti ???
+830|Závěr „Malice iluzí“
+831|Pomalu a opatrně slézali všichni čtyři do podzemí.
+832|I žebřík, který se zdál nekonečný, nakonec skončil.
+833|V podzemí zřejmě fungovala elektřina, místy tu svítila světla.
+834|{Hare: „Co teď máme dělat? Vždyť jsem ještě nikdy nebyl ani venku z nemocnice...“}\nZašeptal Hare s obavami a jeho hlas se rozlehl podzemní chodbou.
+835|{Yuki: „To bude dobré. S Hare... když budeme spolu, nějak to zvládneme.“}\nYuki se bojácně vydala podzemní chodbou.
+836|{Hoshino: „Kde to jsme? Jestlipak je nemocnice... jestlipak je paní učitelka Malice v pořádku...“}\nŘekla Hoshino a podívala se na Taiyo.
+837|{Taiyo: „Na tu zapomeň! Vždyť nám ukradla náš poklad!!“}\nTaiyo zvýšil hlas, jako by si na to právě vzpomněl.
+838|— Z hloubi podzemní chodby se ozvaly kroky.
+839|A nebyly to kroky jednoho nebo dvou lidí. Muselo jich být tak deset.
+840|Pud jim velel utéct. Rozhlíželi se, kam by se ukryli, ale kromě žebříku, po kterém všichni čtyři přišli, žádná jiná cesta nebyla.
+841|Ležela tam odhozená bedna, do které by se vešlo malé dítě.\nHare a Yuki se ani nemuseli domlouvat. Brali to jako samozřejmou věc, kterou mají ti starší udělat.
+842|Strčili Hoshino a Taiyo do bedny, řekli jim jen: {„Za nic na světě nevydejte ani hlásku,“} a zavřeli víko.
+843|O pár vteřin později se před Hare a Yuki objevili lidé oblečení jako vojáci.
+844|Taiyo a Hoshino nemohli dělat nic, jen se ve tmě třásli.
+845|2035: Výzkumné zařízení jistého státu je bombardováno.
+846|Je objeveno rozlehlé podzemní zařízení a dva pokusné subjekty, které v něm byly (Hare a Yuki), unese nepřátelský stát.
+847|2036: V rozlehlém podzemním zařízení objeví Taiyo a Hoshino výzkumné zařízení.
+848|2038: Ovládnou podzemní výzkumné zařízení a rozšiřují podzemí.
+849|2039: Vypuká třetí světová válka.
+850|2042: Světová populace klesá na polovinu.
+851|2044: Taiyo a Hoshino dokončí v podzemí vlastní stát.
+852|2045: Továrna na vývoj biologických zbraní je bombardována a šíří se virus.
+853|2046: Světová populace klesá na desetinu.
+854|2047: Virus neslábne a šíří se do celého světa.
+855|2048: Zbytek lidstva se přestěhuje do podzemí.
+856|2050: Všechny vchody na povrch kromě jednoho jsou uzavřeny a podzemní kryt se rozšiřuje.
+857|2070: Je dokončena věž „Hyperion“, která vede na povrch.
+858|3000: Uplývá doba míru.
+859|3048:
+860|Pokračování ve hře „Malice hvězdného nebe“.
+861|Hlavní obrázek podzemní větve s logem
+862|{„Co teď máme dělat? Vždyť jsem ještě nikdy nebyl ani venku z nemocnice...“}\nZašeptal Hare s obavami a jeho hlas se rozlehl podzemní chodbou.
+863|{„To bude dobré. S Hare... když budeme spolu, nějak to zvládneme.“}\nYuki se bojácně vydala podzemní chodbou.
+864|{„Kde to jsme? Jestlipak je nemocnice... jestlipak je paní učitelka Malice v pořádku...“}\nŘekla Hoshino a podívala se na Taiyo.
+865|{„Na tu zapomeň! Vždyť nám ukradla náš poklad!!“}\nTaiyo zvýšil hlas, jako by si na to právě vzpomněl.
+866|Řeči vojáků nerozuměli, ale nezdálo se, že by jim chtěli ublížit.\nVojáci oba spoutali a podzemní chodbu opustili.
+867|2035: Je bombardováno výzkumné zařízení jistého státu. Je objeveno rozlehlé podzemní zařízení a dva pokusné subjekty, které v něm byly, jsou zajištěny.
+868|2036: Dva pokusné subjekty (Hare a Yuki) se připojují k týmu pro výzkum a vývoj biologických zbraní.
+869|2044: Hare a Yuki dokončí virus.
+870|2045: Továrna na vývoj biologických zbraní je bombardována a virus se šíří.
+871|2048: Ekonomika na celém světě se úplně zastaví.
+872|2049: V různých částech Japonska se objevují lidé s protilátkami proti viru.
+873|2050: Počet obyvatel Japonska klesá asi na 100 000.
+874|2100: Viru, který se rozšířil po celém Japonsku, se říkalo „Malice“ a rozzářil ovzduší fialovou barvou.
+875|2101: Lidé, kteří zbyli, zakládají po celém Japonsku osady a postupně se rozvíjejí.
+876|2500: Japonsko má 1 milion obyvatel. S využitím vědy a dalších odkazů staré civilizace ji lidé postupně obnovují.
+877|2800: Ve městech a oblastech „Fukuoka“, „Osaka“, „Hokkaido“, „Nagoja“ a „Tokio“ vznikají samostatné vládnoucí státy.
+878|2850: Počet obyvatel [Tokijského státu], založeného v bývalém „Tokiu“, dosahuje 200 000.
+879|3000: V [Tokijském státě] probíhá rozsáhlý výzkum s cílem vymýtit „Malice“ a získat zpět délku lidského života.
+880|Díky tomu se vyvine v racionální stát, který vyniká vědou.
+881|3048
+882|Pokračování ve hře „Malice zpustošení“.
+883|Hlavní obrázek povrchové větve s logem
+884|[Otázky a odpovědi]
+885|Vysvětlení... je na to možná silné slovo, ale tady je jednoduchý výklad ke hře Malice iluzí.
+886|Je to jen doplněk a nebere ohledy na atmosféru příběhu, takže si ho přečtěte, pokud vás to zajímá!
+887|Otázky a odpovědi
+888|Scénář: Ibara Yugi
+889|Ilustrace: Erisaki
+890|Spolupráce: Orange
+891|Zvláštní poděkování: všem, kdo se zúčastnili testovacích her (bez titulů, v náhodném pořadí)
+892|Tamai, Zakuro, vedoucí Miyabi, Nyanko
+893|Asuka, ATS, Tsumiki, Yuki
+894|SHO, Karakuro, Sogabe, Demi
+895|Shiro, Ugetsu, Shion, Hiroha Kanzashi
+896|Na závěr.
+897|Moc vám děkujeme, že jste si zahráli detektivní hru „Malice iluzí“.
+898|Na stejném webu najdete i další detektivní hry zdarma, tak si je klidně také zahrajte!
+899|Detektivní hru si lze zahrát jen jednou, proto je zakázáno prozrazovat její děj na sociálních sítích a podobně.
+900|Přečtěte si prosím [Po skončení detektivní hry] níže.
+901|A teď trocha reklamy!
+902|Budeme rádi, když si ji přečtete, máte-li čas.
+903|Svět 1000 let po hře Malice iluzí.
+904|Příběhy z podzemí a z povrchu, „Malice hvězdného nebe“ a „Malice zpustošení“, se právě hrají!
+905|Můžete si je zahrát ve specializovaných hernách po celém Japonsku, takže pokud vás to láká, jděte do toho!
+906|Malice hvězdného nebe se prodává i v krabicové verzi, takže budeme rádi, když podpoříte i tu!
+907|Nejnovější informace zveřejňujeme také na Twitteru a jinde, budeme rádi za sledování.
+908|Za dojmy nebo retweet autor vyskočí radostí do stropu!
+909|Ibara Yugi
+910|[Po skončení detektivní hry]
+911|Podlaha místnosti ???
+912|Při zkoumání podlahy jste si všimli, že je pod ní dutina.
+913|S nářadím by se podlaha nejspíš dala prorazit.
+914|— Jednoho dne spadlo z nebe vědění.
+915|Počet hráčů: 7 hráčů + vypravěč, celkem 8 lidí
+916|Délka hry: 4 až 5 hodin
+917|Obtížnost: pro začátečníky
+918|Hraje se ve specializovaných hernách po celém Japonsku.
+919|Krabicovou verzi najdete na BOOTH.
+920|Koupit můžete zde
+921|Obrázek 24
+922|— Nebe není vidět.
+923|Délka hry: 4 hodiny
+924|Obtížnost: pro středně pokročilé až pokročilé
+925|Ohledně licence k uvádění a podobně nás prosím kontaktujte přes kontaktní formulář.
+926|„Malice iluzí: Otázky a odpovědi“
+927|„Malice iluzí: Otázky a odpovědi“
+928|Koutek otázek a odpovědí, který se mi vlastně psát nechtělo.
+929|Je to takový bonus.
+930|Ot.: Jak se dá poznat, že Mari Sumizora je iluze?
+931|Odp.: Kdo to pozná, zemře, takže se to poznat nedá. Mari Sumizora je první iluze, kterou Hare měl, a i její jméno ho prostě napadlo. Všichni ostatní jeho slova přijali a věřili, že existuje.
+932|Její jméno proto sdíleli jen ústně a každý z nich si znaky jména „Sumizora Mari“ představuje jinak. (Viz karty postav v kapitole 1.)
+933|Kdyby si toho všiml nějaký geniální hráč... zemře!
+934|Ot.: Jak má vést logická stopa v kapitole 3?
+935|Odp.: V první části kapitoly 3 se hledá pachatel, který mohl kámen mudrců z nádvoří ukrást.
+936|Kdo chce kámen mudrců ukrást, musí si v pokoji vzít lopatu a jít na nádvoří.
+937|Jinými slovy: být sám v pokoji → být sám na nádvoří.
+938|Připadá v úvahu jen ten, kdo to mohl udělat.
+939|Když důkladně prověříte, co kdo 6. července dělal, zjistíte, že kámen mudrců mohla ukrást jedině Hoshino.
+940|Dostala se Hoshino do úzkých? Promiň, ano?
+941|Ot.: Co se vlastně dělo ve druhé části kapitoly 3?
+942|Odp.: V první části kapitoly 3 sleduje Kazu Honda v kanceláři personálu bezpečnostní kamery a dojde mu, že iluze kamene mudrců zmizela a děti hledají pachatele. Protože si Taiyo myslí, že kámen někdo ukradl, poznaly by děti, že šlo o iluzi, kdyby kámen mudrců v nemocnici nebyl.
+943|Kazu Honda proto vymyslel plán, že vinu svalí na Mari Sumizoru a bude to vypadat, že si kámen odnesla. Narychlo připravil zprávu o šetření a další věci, odemkl kancelář personálu, rozházel archiv a ukryl se.
+944|Ot.: Je u některých věcí napsáno „nový“, protože je připravil Kazu Honda?
+945|Odp.: Ano. Všechny materiály, které připravil Kazu Honda, jsou popsané jako „nové“.
+946|Ot.: Jak se dá zjistit, že je pod podlahou žebřík?
+947|Odp.: Na stránce [???] se posuňte dolů!
+948|Ot.: Existuje Pegas?
+949|Odp.: Ne.
+950|Ot.: Existují kouzla?
+951|Odp.: Ne.
+952|Ot.: Existuje kámen mudrců?
+953|Odp.: Ne.
+954|Po skončení detektivní hry
+955|□ Po skončení detektivní hry
+956|Skvělá práce! Děkujeme za příjemně strávený čas!
+957|Jak víte, detektivní hru tohoto typu si můžete zahrát jen jednou za život.
+958|Prozrazením děje na sociálních sítích a podobně proto připravíte ostatní hráče o zábavu.
+959|× Co o hře psát nesmíte.
+960|O obsahu hry v zásadě psát nelze.
+961|„Pachatele jsem hrál já“ je samozřejmě prozrazení, ale i „Na pachatele jsme nepřišli“ už prozrazuje děj.
+962|Na sociálních sítích se příspěvky účastníků z podstaty věci objevují v reálném čase.
+963|Z takového příspěvku vyplyne, že postava toho, kdo ho napsal, není pachatel, takže si dejte dobrý pozor i na ně.
+964|Děj může prozradit i pouhá věta „byl tam pachatel“, takže nejjistější bude o pachateli nepsat vůbec nic!
+965|〇 Co o hře psát můžete.
+966|„Svět té hry byl nádherný!“ „Detektivní hry jsou nejlepší!“ „Všem doporučuju!“
+967|„Detektivní hry jsou nejlepší♪“ „Miluju Ibara Yugi!“
+968|Tolik opatrnosti kvůli prozrazení děje možná působí upjatě, ale takovéhle věci můžete psát, kolik chcete!
+969|Z podstaty detektivních her nemůžeme o obsahu scénáře prozradit vůbec nic.
+970|Nejlepší reklamou je proto doporučení všech, kdo si hru zahráli.
+971|Pokud se vám hra líbila, velmi nás povzbudí, když o ní napíšete na Twitter nebo jinam s hashtagem #イバラユーギ nebo s názvem scénáře, který jste hráli.
+972|Děkuji, že jste si zahráli detektivní hru.
+973|Jestli se mi podařilo alespoň trochu pomoct příběhu, který jste společně vytvořili, a patřit k vám, jako tvůrce scénáře mě to moc těší.
+974|Setkáme se zase v dalším příběhu.
+975|[Ibara Yugi]
+976|[Kapitola 1: Seznam důkazů]
+977|[Kapitola 2: Seznam důkazů]
+978|[Kapitola 3: Seznam důkazů]

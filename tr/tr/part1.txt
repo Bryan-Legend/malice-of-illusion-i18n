@@ -1,0 +1,355 @@
+# Turkish translation, part 1 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | text
+#
+#
+#
+#
+#
+#
+#
+0|Cinayet gizemi oyunu “Yanılsamanın Malice’i”
+1|Yanılsamanın Malice’i, logolu ana görsel
+2|Cinayet gizemi oyunu “Yanılsamanın Malice’i”
+3|Oyuncu sayısı: Yalnızca 4 kişi. GM (oyun yöneticisi) gerekmez.
+4|Süre: yaklaşık 2 saat 30 dakika
+5|İlk kez oynayacaklara ve acemilere uygun bir cinayet gizemi oyunu.
+6|Bir görüşme uygulamanız (LINE, Discord vb.) varsa yalnızca akıllı telefonla oynayabilirsiniz.
+7|GM olmadan oynarken içinizden bir kişi yönlendirici olsun.
+8|Tüm oyuncular bu sayfayı açtıktan sonra aşağıdaki “Cinayet Gizemi Oyununa Başlamadan Önce” sayfasını okumanızı öneririz. Böylece oyun daha akıcı ilerler.
+9|[Cinayet Gizemi Oyununa Başlamadan Önce]
+10|Beyaz duvarlar ve tavan, uzun bir koridor.
+11|Saydam camlar, beyaz önlüklü yetişkinler, soğuk bakışlar.
+12|Ruhsuz bir oda, dört yatak.
+13|...Malice Öğretmen.
+14|—Çocukların dünyası bundan ibaretti.
+15|[Yanılsamanın Malice’i]
+16|(Karakterler)
+17|“Hare”
+18|11 yaşında, erkek. Hastanenin en büyüğü. Kıvırcık siyah saçlarıyla tanınır.
+19|“Yuki”
+20|10 yaşında, kız. Çok zeki, sınavlarda hep birinci.
+21|“Hoshino”
+22|9 yaşında, kız. En küçükleri ama kibar ve olgun. Elleri çok becerikli.
+23|“Taiyo”
+24|9 yaşında, erkek. Elleri becerikli, bir şeyler yapmayı seven, hayat dolu bir oğlan.
+25|Aranızda konuşup bu 4 karakterden hangisini kimin oynayacağına karar verin.
+26|Karar verdikten sonra devam edin.
+27|Hare
+28|Yuki
+29|Hoshino
+30|Taiyo
+31|Devam →
+32|Cinayet Gizemi Oyununa Başlamadan Önce
+33|□ Cinayet gizemi oyunu nedir?
+34|Cinayet gizemi oyunlarında biri ölür, bir şey çalınır ya da bambaşka bir şey olur; kısacası büyük ihtimalle bir olay yaşanır.
+35|Her biriniz bu olaya karışan karakterlerden birini canlandırırsınız.
+36|“Canlandırmak” diyoruz ama tümüyle o karaktere bürünmeniz gibi zor bir şey istemiyoruz!
+37|İçinizden nasıl geliyorsa öyle yapın. “Bu karakter ben olsaydım ne yapardım?”
+38|Bu kadar rahat bir havayla oynamanızı dileriz.
+39|Ayrıca bir cinayet gizemi oyunu hayatta yalnızca bir kez oynanabilir.
+40|Bu yüzden, oyunun tadını sonuna kadar çıkarabilmeniz için dikkat etmenizi istediğimiz birkaç nokta var.
+41|・Birincisi, elinizden geldiğince “meta” sözlerden kaçının.
+42|Meta ne demek? Kısaca, “eserde yer alan bilgiler dışındaki şeylere dayanarak çıkarım yapmak” demektir.
+43|Örneğin: “GM’ye çok soru soruyorsun, demek ki suçlu sensin!” ya da “Karakter kâğıdını okuman uzun sürdü, demek ki suçlu sensin!”
+44|Yani bu tür çıkarımlarla kesin hüküm vermektir.
+45|Aklınıza böyle şeylerin gelmesi elde değil, ama bunları diğer oyunculara çıkarım diye sunmak oyunun keyfini kaçırır. Elinizden geldiğince kendinize saklayın.
+46|Karakter kâğıdındaki bilgileri olduğu gibi sesli okumaktan da kaçının.
+47|Karakter kâğıdında yazanlar sizin anılarınızdır.
+48|“Burada öyle yazıyor!” demek yerine, elinizden geldiğince kendi sözlerinizle anlatın.
+49|・İkincisi, duygularınıza kapılmayın.
+50|Cinayet gizemi oyunlarında yalan söylemek gerektiği için ister istemez birinden şüphelendiğiniz ya da sizden şüphelenildiği anlar olur.
+51|Bunların yalnızca oyun gereği olduğunu karşılıklı olarak kabul edin. Bağırmamaya, azarlamamaya, karşınızdakini peşinen reddetmemeye, kimseyi üzecek şeyler yapmamaya özen gösterin.
+52|Rol gereği sesinizi yükseltseniz bile başkaları bunun rol olup olmadığını anlayamaz.
+53|“Şimdi rol gereği bağıracağım!” diye önceden haber vermeniz ince bir davranış olur.
+54|・Son olarak, eğlenin.
+55|Meta konuşmayın! Duygularınıza kapılmayın! Art arda sıralanan yasaklar sizi sıkabilir, ama bunların hepsi eğlenmeniz için verilmiş tavsiyeler.
+56|Birbirinize karşı gelebilir, şüphelenebilir, şüpheli duruma düşebilirsiniz. Yaptıklarınıza bakıp “Batırdım!” diye düşündüğünüz de olabilir.
+57|Ama cinayet gizemi oyunlarında başarısızlık diye bir şey yoktur.
+58|Bunların hepsi, birlikte yarattığınız, bir kez yaşanan, hiçbir şeye benzemeyen “tek bir hikâye”yi oluşturur.
+59|Aynı hikâyeyi yaratan yol arkadaşları olarak keyfini çıkarın!
+60|Giriş
+61|[Kurallar]
+62|“Yanılsamanın Malice’i” adlı cinayet gizemi oyununun kuralları şöyle.
+63|Temel olarak, her sayfadaki yönergeleri izlerseniz sorunsuzca oynayabilirsiniz.
+64|Herkes dilediği gibi yalan söyleyebilir, ama gereksiz yalanlardan kaçının.
+65|Karakterinizin duygularına yakın durarak oynamanızı da öneririz; oyundan daha çok keyif alırsınız.
+66|Aklınıza takılan başka şeyler olabilir, ama oyun ilerledikçe nasıl oynandığını da anlayacaksınız. Yalnızca bir kez yaşanacak bu hikâyenin tadını çıkarın.
+67|Haydi, hepiniz seçtiğiniz karakteri bir kez daha kontrol edin ve kesinlikle karıştırmadan kendi karakterinizin kâğıdını açıp dikkatle okuyun.
+68|Karakter kâğıtları küçük, ayrı bir pencerede açılır. Başka bir sekmede de açabilirsiniz. Dilediğiniz zaman, dilediğiniz kadar tekrar okuyabilirsiniz.
+69|Karakter kâğıdınızı okumayı bitirince buraya dönün.
+70|Okuma süresi yaklaşık 5 dakika.
+71|Herkes okumayı bitirince alttaki “Devam” düğmesiyle ilerleyin.
+72|Karakter Kâğıdı “Hare”
+73|Karakter Kâğıdı “Taiyo”
+74|Karakter Kâğıdı “Yuki”
+75|Karakter Kâğıdı “Hoshino”
+76|1. Bölüm: Hare
+77|“Hare”
+78|Karakter Kâğıdı
+79|Hare olduğunuzdan eminseniz aşağı kaydırın.
+80|“Hare”
+81|Ben Hare, 11 yaşındayım. Bu hastanenin en büyüğü benmişim.
+82|Eskiden benim yaşlarımda bir sürü çocuk daha vardı ama hepsi taburcu oldu.
+83|Aynı koğuşta kaldığım üç kişiyle, Yuki, Hoshino ve Taiyo’yla yıllardır birlikteyiz.
+84|Yuki benden bir yaş küçük bir kız. Dersleri çok iyi; benden küçük olduğu hâlde değerlendirme puanı benimkinden yüksek.
+85|Hoshino ile Taiyo’nun ikisi de 9 yaşında. Benden 2 yaş küçük bu ikisine değerlendirme puanında yenilecek değilim.
+86|Ama ikisinin de elleri çok becerikli. Bize verilen kâğıt parçalarını katlayıp şaşılacak kadar ince işler çıkarıyorlar.
+87|...Herkesten sakladığım bir sırrım var. Avluda gizlice bir Pegasus’la buluşuyorum.
+88|Pegasus, beyaz kanatları ve boynuzu olan, ata benzer bir hayvan. Yaklaşık 3 yıl önce avluda yere yığılmış yatıyordu, ona yardım ettim.
+89|Ondan sonra, avluda tek başıma olduğumda arada bir gökyüzünden inip beni görmeye gelmeye başladı.
+90|Geceleri koğuştan gizlice çıkıp Pegasus’u görmek için avluya gittiğim de giderek arttı.
+91|Elbette Pegasus’la konuşamıyorum. Ama nedense birine söylersem bir daha beni görmeye gelmez gibi hissediyorum, o yüzden hep sakladım.
+92|Yetişkinlerin hepsi bize makine gibi soğuk gözlerle bakıyor.
+93|Ama aralarında farklı bir yetişkin de vardı: Bizden sorumlu öğretmenimiz Mari Sumizora (炭空マリ) Hanım.
+94|Diğer yetişkinlerin aksine, ne zaman bir şey yapsak hemen “Böyle şeyler yapılmaz!” diye kızıyor.
+95|Bir gün İngilizce sözlükte tesadüfen “malice” kelimesini gördüm. Kötü niyet demekmiş.
+96|Dördümüz “Bu, hep kızan Sumizora Öğretmen’in ta kendisi!” diye gülüştük.
+97|Sonra “Mari Sumizora → Mari-Su → Malice” gibi bir çağrışımla ona Malice Öğretmen demeye başladık.
+98|Gerçi yüzüne karşı öyle deyince mutlaka kızıyor.
+99|Yaklaşık bir haftadır Pegasus beni görmeye gelmiyor.
+100|Bugüne kadar hiç böyle olmamıştı. Acaba bir şey mi oldu?
+101|Pegasus’un başı dertteyse ona yardım etmek istiyorum. Onu bir daha göremeyecek olsam bile.
+102|...Herkese danışayım. Yuki, Hoshino ve Taiyo mutlaka yardım eder.
+103|(Hedef)
+104|Pegasus’un kaybolmasının nedenini bul.
+105|[Sana Özel Bilgiler]
+106|・Tanıtım kitabı “Hastane Hakkında”
+107|Yeni bir kitap. Bu hastaneyi anlatıyor.
+108|“Küçük yaşta anne babasını kaybeden çocuklar için kurulmuş bir hastane. Burada parası olmayan çocuklar da tedavi görebilir.”
+109|・Resimli kitap “Kız ve Büyü”
+110|Eski ve yıpranmış bir resimli kitap. Sanırım küçükken dördümüz birlikte okumuştuk. Büyücülere özenen bir kızın hikâyesi.
+111|Büyücüler yalnızca tek bir büyü öğrenebilir. Kitap, kızın hangi büyüyü öğreneceği konusunda yaşadığı ikilemi anlatıyor.
+112|1. Bölüm: Taiyo
+113|“Taiyo”
+114|Taiyo olduğunuzdan eminseniz aşağı kaydırın.
+115|Ben Taiyo, 9 yaşındayım! Hoshino’yla yaşıtız ama ben 2 ay önce doğdum, yani en küçük olan Hoshino.
+116|Eskiden bizim yaşlarda bir sürü çocuk daha vardı ama hepsi taburcu oldu.
+117|Aynı koğuştaki üç kişiyle, Hare, Yuki ve Hoshino’yla doğduğumuzdan beri hep birlikteyiz.
+118|Hare en büyüğümüz, 11 yaşında. Abi gibi; iyi kalpli, kafası çalışıyor, başım sıkışınca hep yardım ediyor.
+119|Yuki 10 yaşında. Acayip güzel, üstelik değerlendirme puanında hep birinci olan bir dâhi. Hoshino biraz ondan örnek alsa ya.
+120|Hoshino’yla ben yaşıtız... Yani, ben daha büyüğüm tabii, değil mi? Ama yaşımız aynı olunca birlikte çok oynuyoruz.
+121|Elleri çok becerikli; birlikte origami yaparken inanılmaz şeyler çıkarıyor.
+122|Ben de bir şeyler yapmaya bayılırım, o yüzden Hoshino’yla oynamak eğlenceli. ...Ondan hoşlandığımdan falan değil ha.
+123|...Hare’nin son zamanlarda bir derdi var gibi. Arada gökyüzüne bakıp iç çekiyor.
+124|Bir şey mi oldu acaba? Elimden bir şey gelirse her zaman varım!
+125|Yetişkinlerin hepsi bize makine gibi soğuk gözlerle bakıyor. Neyse, artık alıştım.
+126|Ama aralarında tuhaf bir yetişkin de var: Bizden sorumlu öğretmenimiz Mari Sumizora (隅空マリ) Hanım.
+127|Diğer yetişkinlerin aksine, ne zaman bir şey yapsak hemen “Böyle şeyler yapılmaz!” diye kızıyor.
+128|Hare bize “İngilizce sözlükte ‘malice’ diye bir kelime gördüm. Kötü niyet demekmiş,” dedi.
+129|Dördümüz “Bu, hep kızan Sumizora Öğretmen’in ta kendisi!” diye gülüştük. Sonra “Mari Sumizora → Mari-Su → Malice” gibi bir çağrışımla ona Malice Öğretmen demeye başladık.
+130|Gerçi yüzüne karşı öyle deyince daha da çok azar işitiyoruz.
+131|—Bir gün Hare, asık bir suratla gelip üçümüze danıştı.
+132|“Aslında herkesten sakladığım bir şey var.”
+133|Ne ola ki? Son zamanlardaki derdiyle ilgili mi acaba?
+134|“Avluda gizlice bir Pegasus’la buluşuyordum. Ama son zamanlarda gelmez oldu... Pegasus’un başı dertteyse ona yardım etmek istiyorum. Ne olduğunu öğrenmek istiyorum, bana yardım eder misiniz?”
+135|Pek anlamadım ama Hare’nin başı dertteyse tabii ki yardım ederim!
+136|Sen o işi bana bırak!
+137|(Hedef)
+138|Pegasus’un kaybolmasının nedenini bul.
+139|・Kütüphane: Yapıların Tarihi
+140|“Her yapı kusursuz hesaplara dayanılarak inşa edilir. Neden öyle yapıldığını düşünmek ilgi çekicidir.
+141|Özellikle sağlam yapılmış bir odada muhtemelen bir şey gizlidir.”
+142|・Resimli kitap “Çocuk ve Kanatlı At”
+143|Eski ve yıpranmış bir resimli kitap. Sanırım küçükken dördümüz birlikte okumuştuk. Yaralı bir Pegasus’a yardım edip onunla arkadaş olan bir oğlanın hikâyesi.
+144|Pegasus’a binip engin gökyüzünde uçtuğu sahneye hepimiz özenirdik.
+145|1. Bölüm: Yuki
+146|“Yuki”
+147|Yuki olduğunuzdan eminseniz aşağı kaydırın.
+148|Ben Yuki, 10 yaşındayım. Bu hastanenin eskilerindenim.
+149|Eskiden benim yaşlarımda bir sürü çocuk daha vardı ama hepsi taburcu oldu.
+150|Aynı koğuşta kaldığım üç kişiyle, Hare, Hoshino ve Taiyo’yla yıllardır birlikteyiz.
+151|Hare benden bir yaş büyük, iyi kalpli bir oğlan. Başım sıkışınca hep yardım eder.
+152|Hoshino ile Taiyo’nun ikisi de 9 yaşında. İkisinin de elleri çok becerikli; bize verilen kâğıt parçalarını katlayıp şaşılacak kadar ince işler çıkarıyorlar. Belki ileride bu tür işlerle uğraşırlar, kim bilir?
+153|Benim tek iyi olduğum şey ders çalışmak. Değerlendirme puanında hep birinciyim ama başka bir yeteneğim yok.
+154|...Hare son zamanlarda bir tuhaf. Geceleri tek başına koğuştan çıkıyor falan.
+155|Ama bana hiçbir şey söylemiyor. Benim sormam da havalı olmaz diye fark etmemiş gibi yapıyorum.
+156|Bana hep yardım eden Hare’nin başı dertteyse ona yardım etmek istiyorum.
+157|Gerçi bir yandan keyfi yerinde gibi, başı dertte görünmüyor.
+158|Yetişkinlerin hepsi bize makine gibi soğuk gözlerle bakıyor.
+159|Ama aralarında farklı bir yetişkin de vardı: Bizden sorumlu öğretmenimiz Mari Sumizora (住空マリ) Hanım.
+160|Diğer yetişkinlerin aksine, ne zaman bir şey yapsak hemen “Böyle şeyler yapılmaz!” diye kızıyor.
+161|Hare bize “İngilizce sözlükte tesadüfen ‘malice’ diye bir kelime gördüm. Kötü niyet demekmiş,” dedi.
+162|Dördümüz “Bu, hep kızan Sumizora Öğretmen’in ta kendisi!” diye gülüştük. Sonra “Mari Sumizora → Mari-Su → Malice” gibi bir çağrışımla ona Malice Öğretmen demeye başladık.
+163|Gerçi yüzüne karşı öyle deyince mutlaka kızıyor. Malice Öğretmen kızınca korkutucu oluyor, ama güzel siyah gözleriyle dosdoğru bize bakıyor.
+164|—Bir gün Hare, asık bir suratla gelip üçümüze danıştı.
+165|Zaten biliyordum ama bilmiyormuş gibi yapıp onu dinliyorum.
+166|Görünüşe göre Hare her zamanki gibi birine yardım etmeye çalışıyor. Bana hep yardım eden Hare’ye ben de yardım etmek istiyorum.
+167|Elbette yardım ederim.
+168|・Not “Anka Kuşu”
+169|Eski ve yıpranmış bir not. Kütüphanede bir kitabı açınca arasından tek sayfalık bir not çıktı.
+170|“Feniks birdenbire ortadan kayboldu. Bir nedeni mi var acaba? Araştırayım.”
+171|Notta “Yuu” yazıyordu. 4 yıl önce taburcu olan bir çocuğun adı.
+172|・Tıp kitabı “Efsanevi Yaratıkların Tedavisi”
+173|Yeni bir tıp kitabı. Çeşitli hayvanların tedavi yöntemlerini içeriyor. Pegasus sayfasını açınca Pegasus hakkında bir yazı buldum.
+174|“Pegasus hastalanmaz. İyileşme gücü de yüksektir; çoğu yarayı bir anda iyileştirdiği için tedaviye gerek yoktur.”
+175|1. Bölüm: Hoshino
+176|“Hoshino”
+177|Hoshino olduğunuzdan eminseniz aşağı kaydırın.
+178|Ben Hoshino, 9 yaşındayım. Hastanenin en küçüğüyüm.
+179|Eskiden benim yaşlarımda bir sürü çocuk daha vardı ama hepsi taburcu oldu. Onları özlüyorum.
+180|Aynı koğuşta kaldığım üç kişiyle, Hare, Yuki ve Taiyo’yla hep birlikteyiz.
+181|Hare en büyüğümüz, 11 yaşında. Bir ağabey gibi güvenilir ve iyi kalpli biridir.
+182|Yuki 10 yaşında, benim için bir abla gibidir. Son derece zekidir, değerlendirme puanında hep birincidir.
+183|Bu ikisinin yanında Taiyo daha tam bir çocuk. İkimiz de 9 yaşındayız, aramızda yalnızca birkaç ay var, ama benden büyük diye bana büyüklük taslıyor.
+184|Gerçi elleri çok becerikli, benimle origami yapıp oynuyor; elbette pek çok iyi yanı da var.
+185|...Hare son zamanlarda bir tuhaf. Hep dalıp gidiyor, durmadan gökyüzüne bakıyor.
+186|Belki küçük olduğum için benden yardım istemekte zorlanıyordur. Ama doğduğumdan beri hep birlikte olduğum Hare, Yuki ve Taiyo benim için aile gibidir.
+187|Başı dertteyse ona yardım etmek istiyorum.
+188|Yetişkinlerin hepsi bize makine gibi soğuk gözlerle bakıyor.
+189|Ama aralarında farklı bir yetişkin de var: Bizden sorumlu öğretmenimiz Mari Sumizora (澄空マリ) Hanım.
+190|Diğer yetişkinlerin aksine, ne zaman bir şey yapsak hemen “Böyle şeyler yapılmaz!” diye kızıyor.
+191|Hare bize “İngilizce sözlükte ‘malice’ diye bir kelime gördüm. Kötü niyet demekmiş,” dedi.
+192|Dördümüz “Bu, hep kızan Sumizora Öğretmen’in ta kendisi!” diye gülüştük. Sonra “Mari Sumizora → Mari-Su → Malice” gibi bir çağrışımla ona Malice Öğretmen demeye başladık.
+193|Gerçi yüzüne karşı öyle deyince mutlaka kızıyor.
+194|Az çok fark etmiştim ama benim sormam zordu. Bize danışmasına içtenlikle sevindim.
+195|Elbette, hangimizin başı dertteyse yardım etmek isterim. Bundan doğal bir şey yok.
+196|・Resimli kitap “Dilekler ve Felsefe Taşı”
+197|Eski ve yıpranmış bir resimli kitap. Sanırım küçükken dördümüz birlikte okumuştuk.
+198|Her dileği gerçekleştirdiği söylenen Felsefe Taşı’nın çevresinde geçen bir hikâye.
+199|Türlü türlü dilekleri, bunların sonunda yaşananları, insanın güzel ve çirkin yanlarını ustalıkla anlatıyor.
+200|・Ansiklopedi “Efsanevi Yaratıklar Ansiklopedisi”
+201|Yeni bir ansiklopedi. Çeşitli hayvanları içeriyor. Pegasus sayfasını açınca Pegasus hakkında bir yazı buldum.
+202|“Pegasus kısa ömürlü bir canlıdır; ömrü yaklaşık 3 yılda sona erer. Gönül bağı kurduğu kişiler ölümünü fark etmesin diye, kimsenin göremeyeceği bir yere uçup sessizce uykuya dalma alışkanlığı vardır.”
+203|1. Bölüm “Hare ve Pegasus”
+204|1. Bölüm “Hare ve Pegasus”
+205|—6 Temmuz 2035. Sabahın erken saatleri.
+206|Sabah güneşinin vurduğu hastanede 4 çocuk uyandı. Hare, her zamankinden farklı, biraz ciddi bir havayla söze başladı.
+207|{“Pegasus’a bir şey olmuş olabilir, ne yapsam acaba?”}
+208|Hare’nin başı dertteyse elbette ona yardım etmek istiyorlar.
+209|Ama doğduklarından beri hep hastanede büyüyen bu 4 çocuğun Pegasus hakkında neredeyse hiç bilgisi yok.
+210|Neyse ki bu hastanede bir kütüphane var ve orada çeşit çeşit kitap bulunuyor.
+211|Pegasus’u araştırıp nedeni ortaya çıkaralım.
+212|1. Bölüm’de kütüphanede kitap okuyabilirsiniz.
+213|Her birinizin kütüphanede okuduğu kitaplar [Sana Özel Bilgiler] başlığının altında yazılıdır.
+214|1. Bölüm bir alıştırmadır. Elinizden geldiğince tüm bilgileri paylaşın ve konuşma pratiği yapın.
+215|1. Bölüm’de yalnızca toplu görüşme (herkesin birlikte konuşması) yapılabilir. Pegasus’a ne olduğunu aranızda tartışın.
+216|Haydi, 7 dakikalık 1. Bölüm başlıyor.
+217|...7 dakika dolunca devam edin.
+218|{“Hey! Ne yapıyorsunuz siz?! Kütüphaneye izinsiz girilmez!”}
+219|—Bu, Malice Öğretmen’in sesi!
+220|4 çocuk telaşla kaçmaya çalışır ama elbette kaçacak yer yoktur; hemencecik yakalanırlar.
+221|{Hare: “Mari... Öğretmenim! Özür dilerim, yardım etmelerini ben istedim. Onların suçu yok!”}
+222|Hare başını eğip özür diledi.
+223|{Yuki: “Mari... Öğretmenim. Hare’nin başı dertteydi, ona yardım etmek istedim. Kütüphaneye izinsiz ben de girdim, ben de aynı derecede suçluyum.”}
+224|Yuki de dürüstçe özür diler.
+225|{Hoshino: “Mari... Öğretmenim. Bizi sonra azarlayabilirsiniz, lütfen Hare’nin anlatacaklarını dinleyin. Rica ediyorum.”}
+226|Hoshino da dimdik durup başını eğdi.
+227|{Taiyo: “Malice... yok yani, Mari Öğretmenim!! Ben de yalvarıyorum!! Hare’nin başı dertte!”}
+228|Taiyo ellerini birleştirip yalvarır.
+229|4 çocuğun bu hâlini gören Malice Öğretmen hafifçe gülümser, sonra bunu gizlemek ister gibi söze girer.
+230|{“Kimmiş o Malice?! Sonra bana özür yazısı yazacaksınız, tamam mı? ...Neyse, önce Hare’nin anlatacaklarını dinleyelim.”}
+231|Pegasus’un kaybolduğu. Pegasus’un yaralanmadığı, hastalanmadığı. Hare’nin Pegasus’la ilk karşılaşmasının üstünden yaklaşık 3 yıl geçtiği... Pegasus’un ömrünün yaklaşık 3 yıl olduğu ve kimseye fark ettirmeden sessizce öldüğü.
+232|4 çocuğun kütüphanede topladığı bilgilerden cevap çoktan belliydi.
+233|Ama bunu kabullenmek istemediler; Malice Öğretmen’in daha güzel bir cevap vereceğine inanarak ona sordular.
+234|Malice Öğretmen sessizce başını iki yana sallar ve Hare’ye {“Pegasus’a bir mezar yapalım, olur mu?”} der.
+235|Hare zeki bir çocuktu, Malice Öğretmen’in sözlerinin anlamını elbette kavramıştı; ama hiçbir cevap vermeden koşup gitti.
+236|2. Bölüm “Yuki ve Son Büyü”
+237|2. Bölüm “Yuki ve Son Büyü”
+238|2. Bölüm’de ek karakter kâğıtları dağıtılır.
+239|Kendi karakterinizin kâğıdını açıp dikkatle okuyun.
+240|Karakter kâğıtları küçük, ayrı bir pencerede açılır. Başka bir sekmede de açabilirsiniz. Dilediğiniz zaman, dilediğiniz kadar tekrar okuyabilirsiniz.
+241|2. Bölüm: Hare
+242|Duygularıma kapılıp kütüphaneden fırladım, koğuşa döndüm. Biraz ağladım, yavaş yavaş sakinleştim.
+243|Herkes koğuşa dönüyor. Elimden geldiğince her zamanki gibi gülümseyip “Deminki için özür dilerim,” dedim.
+244|Bir süre sonra beyaz önlüklü bir yetişkin bizi almaya geliyor.
+245|Soğuk bir sesle “Vakit geldi,” dendi ve çalışma odasına geçtik. Her zamanki gibi, camlarla çevrili odada beyaz önlüklü yetişkinlerin gözetiminde ders çalışıyoruz. Bu, çok eskiden beri süregelen günlük hayatımız; bizim için “olağan” olan bu.
+246|Bu ortam pek hoş değil ama bir şeyler öğrenmeyi sevmiyor değilim.
+247|Malice Öğretmen sert, sık sık da kızıyor; ama diğer yetişkinlerin aksine camın öbür tarafından bize soğuk gözlerle bakmıyor.
+248|Bize kendisi gibi birer insan olarak davranıyor.
+249|—Her zamanki gibi bir gün daha sona ermek üzere.
+250|Aynı koğuştaki dördümüz çok iyi anlaşıyoruz, gerçek bir aile gibiyiz.
+251|Gece sessizliğe bürünüyor. Uyuyamadım ve gizlice odadan çıktım.
+252|...Pegasus’un ömrü doldu ve öldü.
+253|Bunu anladım, herkesi daha fazla endişelendiremem. Ama son bir kez gece göğüne bakıp veda etmek istedim. Avluya gidip dalgın dalgın gökyüzüne bakıyorum.
+254|“Hare, iyi misin?”
+255|Ansızın gelen sesle arkamı döndüm; Yuki oradaydı.
+256|“Evet, sağ ol Yuki. Artık iyiyim.”
+257|Yine endişelendirdim onu. Becerebildiğim en güzel gülümsemeyle böyle diyorum.
+258|—Yuki kararını vermiş gibi ayağa kalktı. Dosdoğru gözlerimin içine bakıp konuşmaya başladı.
+259|“...Hare, bunu hep sakladım ama aslında ben büyü yapabiliyorum.”
+260|Büyü mü? Duymuştum ama gerçekten mi? Tam böyle soracakken Yuki sözümü kesti.
+261|“Ölmüş bir insanla ya da hayvanla yalnızca bir kez konuşabilmeyi sağlayan bir büyü. Hastanenin dışındaki dünyada büyücüler zulüm görüyormuş, yetişkinler kimseye söylemememi tembihlemişti. Ama seni böyle acı çekerken görünce dayanamadım...”
+262|Yuki’nin yüzü ciddiydi; sözlerine inanmak istedim.
+263|Pegasus’la bir kez daha konuşabilirsem ona “teşekkür ederim” demek istiyorum.
+264|Yuki büyü sözlerine benzer bir şeyler söylüyor.
+265|...Defalarca tekrarlıyor ama hiçbir şey olmuyor.
+266|“...Yeter artık, Yuki.”
+267|Yuki’nin suçu yok, biliyorum. Beni avutmaya çalıştı. Ama o yalanı affedemedim.
+268|Ona öfkeyle bakıp avludan ayrıldım.
+269|Nedense koridorda Hoshino ile Taiyo vardı. Ama konuşacak hâlde değildim, doğruca koğuşa döndüm.
+270|2. Bölüm: Yuki
+271|Hare kütüphaneden koşup gitti. En büyüğümüz o ya. Eminim gözyaşlarını kimseye göstermek istemiyordur.
+272|Biraz sonra koğuşa döndüğümüzde Hare her zamanki hâliyle gülümseyip “Deminki için özür dilerim,” dedi.
+273|Bir süre sonra beyaz önlüklü bir yetişkin bizi almaya geliyor.
+274|Soğuk bir sesle “Vakit geldi,” dendi ve çalışma odasına geçtik. Her zamanki gibi, camlarla çevrili odada beyaz önlüklü yetişkinlerin gözetiminde ders çalışıyoruz. Bu, çok eskiden beri süregelen günlük hayatımız; bizim için “olağan” olan bu.
+275|Ama elbette yetişkinlerin soğuk bakışlarından bıkıyorum. Neden yalnızca bizim taburcu olamadığımızı da öğrenmek istiyordum.
+276|Bunun cevabını Malice Öğretmen’e kaç kez sorduysam mahcup bir yüz ifadesi takınmakla yetindi, hiçbir şey söylemedi.
+277|Ders çalışmakta iyiyim, o yüzden seviyorum da; ama bir tek bu ortamı sevemiyorum.
+278|—Gece çöküyor, her zamanki gibi bir gün daha sona ermek üzere.
+279|Uyumadan önce dördümüz konuşurken gerçekten mutluyum.
+280|Gece geç saatte Hare gizlice odadan çıktı.
+281|...Hare’de bir tuhaflık olduğunu az çok fark etmiştim.
+282|Avluya gittiğimde Hare gece göğüne bakıyordu.
+283|Seslenince şaşkınlıkla bana bakıyor, hemen ardından yüzü yumuşuyor.
+284|Hare’nin hüzünlü gülümsemesini görünce kararımı verdim.
+285|—Büyü yapacağım.
+286|Anlattıklarımı duyan Hare bir şey soracak oldu ama sözünü kesip devam ettim.
+287|“Ölmüş bir insanla ya da hayvanla yalnızca bir kez konuşabilmeyi sağlayan bir büyü. Hastanenin dışındaki dünyada büyücüler zulüm görüyormuş, yetişkinler kimseye söylemememi tembihlemişti. Ama seni böyle acı çekerken görünce dayanamadım...
+288|Eskiden bu büyüyü yapıp ölmüş annemle bir kez konuştum.”
+289|Büyü sözlerini söylüyorum.
+290|...Pegasus’un ruhu görünmüyor. Neden?!
+291|Defalarca tekrarlıyorum ama hiçbir şey olmuyor.
+292|Hare bana öfkeyle bakıp avludan ayrıldı.
+293|Neden öyle bakıyorsun? İnan bana Hare, gerçekten büyü yapabiliyordum, yalan söylemedim.
+294|Telaşla peşinden gidecekken koridorda Hoshino ile Taiyo bana seslendi.
+295|Bu saatte bu ikisinin burada ne işi var?
+296|Ama bu sorudan çok, Hare benden nefret mi etti korkusu ağır bastı ve avluda olanları ikisine anlatmaya karar verdim.
+297|2. Bölüm: Taiyo
+298|Hare kütüphaneden koşup gitti. Pegasus öldü çünkü... Erkek adam gözyaşını kızlara göstermek istemez, anlıyorum onu!
+299|Biraz sonra koğuşa döndüğümüzde Hare hiçbir şey olmamış gibi “Deminki için özür dilerim,” diye gülümsedi.
+300|Bir süre sonra beyaz önlüklü bir yetişkin bizi almaya geldi.
+301|Düz bir sesle “Vakit geldi,” deniyor, biz de çalışma odasına geçiyoruz. Camlarla çevrili odada beyaz önlüklü yetişkinlerin gözetiminde ders çalışıyoruz. Bu, çok eskiden beri süregelen günlük hayatımız; bizim için “olağan” olan bu.
+302|Derslerle aram o kadar iyi değil, hem sürekli izlenince insan yoruluyor.
+303|Bir tek Malice Öğretmen bize öyle gözlerle bakmıyor. Sert ama... iyi bir öğretmen.
+304|Uyumadan önce yatakta dördümüz konuşurken acayip eğleniyoruz. Öylece yavaş yavaş uykuya daldım.
+305|“...Taiyo, Taiyo!!”
+306|Biraz kötü bir rüya görüyordum. Hoshino’nun sesi geliyor. Gözümü aralayınca Hoshino’nun beni sarstığını gördüm.
+307|Pencereden bakınca gökyüzü zifiri karanlıktı, hâlâ gecenin ortası olduğunu tahmin ettim.
+308|“Ne var ya... bu saatte?” diye sordum. Hoshino, Hare ile Yuki’nin koğuşta olmadığını söyledi.
+309|Az önceki rüyayı hatırlıyorum. Hoshino’yla gizlice sakladığımız hazinenin, “Felsefe Taşı”nın kaybolduğu rüyayı.
+310|“Yoksa sakladığımız ‘Felsefe Taşı’nı almaya mı gittiler!?”
+311|Uyku sersemliğiyle ağzımdan kaçtı işte. Sakin kafayla düşünsem, Hare’yle Yuki hırsızlık yapacak insanlar değil ki.
+312|Benim lafım Hoshino’yu da huzursuz etti herhâlde, avluya gitmeye karar veriyoruz.
+313|Loş koridordan avluya doğru giderken biri koşarak geldi.
+314|Hare bu. Hare hiçbir şey demeden yanımızdan geçip koğuşa döndü.
+315|Alışılmadık şekilde kızgın gibiydi. Ne oldu acaba diye afallamışken ardından Yuki de avludan çıkıyor.
+316|“Hare benden nefret etmiş olabilir... Yalan söylemiyorum, bana inanmanızı istiyorum.
+317|Bunu birlikte kanıtlamamızı istiyorum.”
+318|Yuki’nin gözleri dolmuştu, ha ağladı ha ağlayacak bir sesle bize böyle dedi.
+319|Hare’nin bir kızı ağlatacağını hayal bile edemiyorum.
+320|Kızlara hep nazik davranmalısın diye başımın etini yiyen o hâlbuki.
+321|Ne oldu ki?
+322|Hoshino ve ben, Yuki’nin sakinleşmesini biraz bekledik, sonra anlatacaklarını dinlemeye karar verdik.
+323|Çünkü Hare’yle Yuki’nin kavga ettiğini görmek istemiyorum.
+324|2. Bölüm: Hoshino
+325|Hare kütüphaneden koşup gitti. Arkadaşı Pegasus’un öldüğünü öğrendiği için.
+326|Biraz sonra koğuşa döndüğümüzde Hare hiçbir şey olmamış gibi “Deminki için özür dilerim,” diye gülümsedi.
+327|Bir süre sonra beyaz önlüklü bir yetişkin bizi almaya geliyor.
+328|Düz bir sesle “Vakit geldi,” dendi ve çalışma odasına geçtik. Camlarla çevrili odada beyaz önlüklü yetişkinlerin gözetiminde ders çalışıyoruz. Bu, çok eskiden beri süregelen günlük hayatımız; bizim için “olağan” olan bu.
+329|Bu olağan günler beni de yoruyor. Yine de keyif alıyorsam bu, herkes yanımda olduğu içindi.
+330|Bir de yetişkinlerin arasında bizimle aynı seviyeden bakıp kızan, gülen Malice Öğretmen olduğu içindi.
+331|Taiyo’yla bir şeyler yapmayı da çok seviyorum. Aslında yalnızca ikimizin bildiği bir sır da var.
+332|Uyumadan önce yatakta dördümüz konuşurken mutluyum.
+333|O gün nedense içimde bir huzursuzluk vardı, gece geç saatte uyandım.
+334|Yataklara bakınca Hare ile Yuki’nin olmadığını gördüm. Aramaya gitsem mi diye düşündüm ama tek başıma gitmek biraz korkutucuydu, Taiyo’yu uyandırdım.
+335|“Ne var ya... bu saatte?” diyerek başta söylenen Taiyo da durumu anlatınca kalktı.
+336|Taiyo telaşla böyle diyor.
+337|Yok canım, Hare ile Yuki’nin hazinemizi çalması imkânsız.
+338|Ama öyle deyince ister istemez aklıma takıldı. Avluya gömdüğümüz Felsefe Taşı’na bakmak için Taiyo’yla koğuştan çıktık.
+339|...Çünkü o, yalnızca Taiyo ile benim sırrımız.
+340|Loş koridordan avluya doğru giderken biri koşarak geldi. Hare’ydi; koşarak yanımızdan geçip koğuşa döndü.
+341|Hare kızgın görünüyordu. Ne oldu acaba diye afallamışken ardından Yuki avludan çıktı.
+342|“Hare benden nefret etmiş olabilir... Yalan söylemiyorum, bunu birlikte kanıtlamamızı istiyorum.”
+343|Yuki, ha ağladı ha ağlayacak bir sesle bize böyle diyor.
+344|Taiyo ve ben, Yuki’nin sakinleşmesini biraz bekledik, sonra anlatacaklarını dinlemeye karar verdik.

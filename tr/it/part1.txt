@@ -1,0 +1,355 @@
+# Italian translation, part 1 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | text
+#
+#
+#
+#
+#
+#
+#
+0|Murder mystery “Malice dell’illusione”
+1|Immagine principale di Malice dell’illusione con logo
+2|Murder mystery “Malice dell’illusione”
+3|Giocatori: esattamente 4. Non serve un GM (game master).
+4|Durata: circa 2 ore e 30 minuti
+5|È un murder mystery adatto a chi gioca per la prima volta e ai principianti.
+6|Con un’app per le chiamate (LINE, Discord ecc.) basta uno smartphone per giocare.
+7|Se giocate senza GM, una persona conduca la partita.
+8|Quando tutti i giocatori hanno aperto questa pagina, vi consigliamo di leggere qui sotto “Prima di iniziare un murder mystery”: la partita scorrerà più agevolmente.
+9|[Prima di iniziare un murder mystery]
+10|Pareti e soffitti bianchi, un lungo corridoio.
+11|Vetri trasparenti, adulti in camice bianco, sguardi gelidi.
+12|Una stanza asettica, quattro letti.
+13|...La signorina Malice.
+14|— Per i bambini, il mondo era tutto lì.
+15|[Malice dell’illusione]
+16|(I personaggi)
+17|“Hare”
+18|11 anni, maschio. Il più grande dell’ospedale. Lo si riconosce dai capelli neri e ricci.
+19|“Yuki”
+20|10 anni, femmina. Intelligente, sempre la prima nei test.
+21|“Hoshino”
+22|9 anni, femmina. La più piccola, ma educata e matura. Abile con le mani.
+23|“Taiyo”
+24|9 anni, maschio. Un bambino pieno di energia, abile con le mani e appassionato di lavoretti.
+25|Parlatene tra voi e decidete quale di questi 4 personaggi interpreterà ciascuno.
+26|Quando avete deciso, andate avanti.
+27|Hare
+28|Yuki
+29|Hoshino
+30|Taiyo
+31|Avanti →
+32|Prima di iniziare un murder mystery
+33|□ Che cos’è un murder mystery?
+34|In un murder mystery può morire qualcuno, può essere rubato qualcosa, o può accadere tutt’altro: in ogni caso, con ogni probabilità ci sarà un caso da risolvere.
+35|Ognuno di voi interpreterà uno dei personaggi coinvolti.
+36|Diciamo “interpretare”, ma non è niente di così difficile come immedesimarsi del tutto nel personaggio!
+37|Fate come vi viene più naturale: “Se fossi questo personaggio, che cosa farei?”
+38|Ci piacerebbe che giocaste con questo spirito leggero.
+39|Inoltre, a un murder mystery si può giocare una sola volta nella vita.
+40|Perciò, per farvelo godere al massimo, ecco alcune avvertenze.
+41|・Primo: evitate il più possibile i discorsi “meta”.
+42|Che cosa vuol dire meta? In parole semplici, “dedurre da qualcosa che non sia un’informazione presente nella storia”.
+43|Per esempio: “Fai troppe domande al GM, quindi il colpevole sei tu!” oppure “Ci hai messo tanto a leggere la scheda, quindi il colpevole sei tu!”
+44|Cioè trarre conclusioni affrettate con ragionamenti di questo tipo.
+45|Se vi vengono in mente, non potete farci nulla; ma esporle agli altri giocatori come deduzioni rovina il divertimento, quindi tenetele il più possibile per voi.
+46|Evitate anche di leggere ad alta voce, parola per parola, le informazioni della scheda del personaggio.
+47|Quello che c’è scritto nella scheda sono i vostri ricordi.
+48|Invece di dire “Qui c’è scritto così!”, cercate il più possibile di raccontarlo agli altri con parole vostre.
+49|・Secondo: non fatevi prendere dalle emozioni.
+50|In un murder mystery bisogna anche mentire, perciò è inevitabile sospettare degli altri o finire tra i sospettati.
+51|Ricordate tutti che fa parte del gioco, e cercate di non alzare la voce, non urlare, non zittire gli altri e non fare nulla che metta a disagio.
+52|Anche se alzate la voce per recitare, gli altri non possono sapere se state recitando o no.
+53|È una gentilezza avvisare prima: “Adesso alzo la voce, ma è solo recitazione!”
+54|・Infine: divertitevi.
+55|Niente discorsi meta! Niente emozioni fuori controllo! Una lista di soli divieti può sembrare rigida, ma sono tutti consigli per divertirsi.
+56|Forse vi ritroverete avversari, sospetterete e sarete sospettati, e magari, ripensando alle vostre azioni, vi direte: “Ho sbagliato tutto!”
+57|Ma in un murder mystery non esiste il fallimento.
+58|Tutto quanto, insieme, forma “una storia” creata da voi: unica, irripetibile, diversa da ogni altra.
+59|Siete compagni che creano la stessa storia: divertitevi!
+60|Introduzione
+61|[Regole]
+62|Ecco le regole del murder mystery “Malice dell’illusione”.
+63|In linea di massima, basta seguire le istruzioni di ogni pagina per giocare senza problemi.
+64|Tutti possono mentire liberamente, ma evitate le bugie inutili.
+65|Vi consigliamo anche di giocare restando vicini ai sentimenti del vostro personaggio: vi divertirete ancora di più.
+66|Forse avrete altri dubbi, ma capirete come si gioca man mano che andate avanti. Godetevi questa storia che si vive una volta sola.
+67|Bene: ricontrollate tutti quale personaggio avete scelto e, facendo molta attenzione a non sbagliare, aprite la scheda del vostro personaggio e leggetela con cura.
+68|Le schede dei personaggi si aprono in una piccola finestra separata. Potete aprirle anche in un’altra scheda del browser. Potete rileggere la vostra quando volete, tutte le volte che volete.
+69|Quando avete finito di leggere la scheda del personaggio, tornate qui.
+70|Tempo di lettura: circa 5 minuti.
+71|Quando tutti hanno finito di leggere, proseguite con “Avanti” in fondo alla pagina.
+72|Scheda del personaggio “Hare”
+73|Scheda del personaggio “Taiyo”
+74|Scheda del personaggio “Yuki”
+75|Scheda del personaggio “Hoshino”
+76|Capitolo 1: Hare
+77|“Hare”
+78|Scheda del personaggio
+79|Se sei sicuro di essere Hare, scorri verso il basso.
+80|“Hare”
+81|Sono Hare, ho 11 anni. A quanto pare sono il più grande di questo ospedale.
+82|C’erano anche tanti altri bambini più o meno della mia età, ma sono stati dimessi tutti.
+83|Con i tre che dividono la camera con me, Yuki, Hoshino e Taiyo, stiamo insieme ormai da anni.
+84|Yuki è una bambina di un anno più piccola di me. Ha ottimi voti e, anche se è più piccola, i suoi punteggi di valutazione sono più alti dei miei.
+85|Hoshino e Taiyo hanno tutti e due 9 anni. Con loro, che hanno due anni meno di me, nei punteggi non perdo di certo.
+86|Però sono abili con le mani: con i pezzetti di carta che ci danno piegano e creano cose incredibilmente minuziose.
+87|...C’è una cosa che tengo nascosta a tutti. Mi incontro in segreto con un Pegaso, nel cortile.
+88|Il Pegaso è un animale simile a un cavallo, con le ali bianche e un corno. Circa 3 anni fa l’ho trovato a terra nel cortile e l’ho aiutato.
+89|Da allora, quando ero da solo nel cortile, ogni tanto scendeva dal cielo a trovarmi.
+90|Ultimamente mi capita sempre più spesso di sgattaiolare fuori dalla camera, di notte, per andare nel cortile a trovare il Pegaso.
+91|Naturalmente con un Pegaso non si può parlare, ma ho come la sensazione che, se lo dicessi a qualcuno, non verrebbe più a trovarmi. Così l’ho sempre tenuto segreto.
+92|Gli adulti ci guardano tutti con occhi freddi, come fossero macchine.
+93|Però c’era anche un’adulta diversa dagli altri: la signorina Mari Sumizora (炭空マリ), l’insegnante che ci segue.
+94|A differenza degli altri adulti, appena facciamo qualcosa si arrabbia subito: “Non si fanno queste cose!”
+95|Per caso, in un dizionario d’inglese, ho visto la parola malice. Pare che significhi cattiveria, malevolenza.
+96|Noi quattro abbiamo riso insieme: “È proprio la signorina Sumizora, che è sempre arrabbiata!”
+97|Da allora, con un’associazione del tipo “Mari Sumizora → Mari-Su → Malice”, abbiamo cominciato a chiamarla signorina Malice.
+98|Quando la chiamiamo così davanti a lei, puntualmente si arrabbia, però.
+99|Da circa una settimana il Pegaso non viene più a trovarmi.
+100|Non era mai successo prima. Sarà capitato qualcosa?
+101|Se il Pegaso è in difficoltà, voglio aiutarlo. Anche se questo volesse dire non rivederlo mai più.
+102|...Proverò a parlarne con gli altri. Yuki, Hoshino e Taiyo mi aiuteranno di sicuro.
+103|(Obiettivo)
+104|Scoprire perché il Pegaso è scomparso.
+105|[Informazioni esclusive]
+106|・Opuscolo “Informazioni sull’ospedale”
+107|Un libro nuovo. Parla di questo ospedale.
+108|“Un ospedale costruito per i bambini che hanno perso i genitori in tenera età. Qui possono curarsi anche i bambini senza denaro.”
+109|・Libro illustrato “La bambina e la magia”
+110|Un libro illustrato vecchio e logoro. Mi pare che l’abbiamo letto tutti e quattro da piccoli. È la storia di una bambina che sognava di diventare una maga.
+111|Un mago può imparare una sola magia. Il racconto parla della bambina, combattuta su quale magia imparare.
+112|Capitolo 1: Taiyo
+113|“Taiyo”
+114|Se sei sicuro di essere Taiyo, scorri verso il basso.
+115|Sono Taiyo, 9 anni! Hoshino ha la mia età, ma io sono nato 2 mesi prima, quindi la più piccola è lei.
+116|C’erano anche un sacco di altri bambini più o meno della nostra età, ma sono stati dimessi tutti.
+117|Con i tre che stanno in camera con me, Hare, Yuki e Hoshino, stiamo insieme da quando siamo nati.
+118|Hare è il più grande, ha 11 anni. È come un fratellone: è gentile, è pure intelligente, e se sono nei guai mi aiuta sempre.
+119|Yuki ha 10 anni. È bella da matti ed è un genio: nei punteggi di valutazione è sempre la prima. Hoshino dovrebbe prendere esempio.
+120|Io e Hoshino abbiamo la stessa età... cioè, il più grande sono io, eh? Però gli anni sono quelli, quindi giochiamo spesso insieme.
+121|È brava con le mani, e quando facciamo gli origami insieme tira fuori delle cose da paura.
+122|Anche a me piace un sacco costruire roba, quindi giocare con Hoshino è divertente. ...Mica mi piace lei o cose del genere, sia chiaro.
+123|...Hare ultimamente sembra avere qualche pensiero. Ogni tanto guarda il cielo e sospira.
+124|Sarà successo qualcosa? Se posso dare una mano, io ci sono sempre!
+125|Gli adulti ci guardano tutti con occhi freddi, come fossero macchine. Ormai ci ho fatto l’abitudine, comunque.
+126|Però c’è anche un’adulta strana: la signorina Mari Sumizora (隅空マリ), l’insegnante che ci segue.
+127|A differenza degli altri adulti, appena facciamo qualcosa si arrabbia subito: “Non si fanno queste cose!”
+128|Hare ci ha raccontato: “In un dizionario d’inglese ho visto la parola malice. Pare che significhi cattiveria, malevolenza.”
+129|Noi quattro abbiamo riso insieme: “È proprio la signorina Sumizora, che è sempre arrabbiata!” Da allora, con un’associazione del tipo “Mari Sumizora → Mari-Su → Malice”, abbiamo cominciato a chiamarla signorina Malice.
+130|Se la chiamiamo così davanti a lei, ci sgrida ancora di più, però.
+131|— Un giorno Hare, scuro in volto, è venuto a confidarsi con noi tre.
+132|“In realtà c’è una cosa che vi ho tenuto nascosta.”
+133|Che sarà? C’entrerà con i pensieri che aveva ultimamente?
+134|“Mi incontravo di nascosto con un Pegaso, nel cortile. Ma da un po’ non viene più... Se è in difficoltà, voglio aiutarlo. Voglio sapere che cosa è successo. Mi date una mano?”
+135|Non ci ho capito granché, ma se Hare è nei guai è ovvio che lo aiuto!
+136|Lascia fare a me!
+137|(Obiettivo)
+138|Scoprire perché il Pegaso è scomparso.
+139|・Biblioteca: Storia dell’architettura
+140|“Ogni edificio è costruito sulla base di calcoli perfetti. È interessante chiedersi perché sia strutturato in un certo modo.
+141|In una stanza costruita in modo particolarmente robusto si nasconderà qualcosa.”
+142|・Libro illustrato “Il bambino e il cavallo alato”
+143|Un libro illustrato vecchio e logoro. Mi pare che l’abbiamo letto tutti e quattro da piccoli. È la storia di un bambino che aiuta un Pegaso ferito e diventa suo amico.
+144|La scena in cui vola nel cielo in groppa al Pegaso ha fatto sognare tutti quanti.
+145|Capitolo 1: Yuki
+146|“Yuki”
+147|Se sei sicuro di essere Yuki, scorri verso il basso.
+148|Sono Yuki, 10 anni. In questo ospedale sono una veterana.
+149|C’erano anche tanti altri bambini più o meno della mia età, ma sono stati dimessi tutti.
+150|Con i tre che dividono la camera con me, Hare, Hoshino e Taiyo, stiamo insieme ormai da anni.
+151|Hare è un bambino gentile, di un anno più grande di me. Quando sono in difficoltà mi aiuta sempre.
+152|Hoshino e Taiyo hanno tutti e due 9 anni. Sono abili con le mani: con i pezzetti di carta che ci danno piegano e creano cose incredibilmente minuziose. Chissà se da grandi costruiranno oggetti per lavoro?
+153|Io sono brava solo a studiare: nei punteggi di valutazione sono sempre la prima, ma non ho altri talenti.
+154|...Hare ultimamente è strano. Di notte, per esempio, sgattaiola da solo fuori dalla camera.
+155|Ma Hare non mi dice niente, e chiederglielo io mi farebbe fare una brutta figura, così faccio finta di non essermene accorta.
+156|Hare mi aiuta sempre: se è in difficoltà, voglio aiutarlo.
+157|Però in qualche modo sembra contento, quindi non credo che sia in difficoltà.
+158|Gli adulti ci guardano tutti con occhi freddi, come fossero macchine.
+159|Però c’era anche un’adulta diversa dagli altri: la signorina Mari Sumizora (住空マリ), l’insegnante che ci segue.
+160|A differenza degli altri adulti, appena facciamo qualcosa si arrabbia subito: “Non si fanno queste cose!”
+161|Hare ci ha raccontato: “Per caso, in un dizionario d’inglese, ho visto la parola malice. Pare che significhi cattiveria, malevolenza.”
+162|Noi quattro abbiamo riso insieme: “È proprio la signorina Sumizora, che è sempre arrabbiata!” Da allora, con un’associazione del tipo “Mari Sumizora → Mari-Su → Malice”, abbiamo cominciato a chiamarla signorina Malice.
+163|Quando la chiamiamo così davanti a lei, puntualmente si arrabbia, però. La signorina Malice arrabbiata fa paura, ma ci guarda dritto in faccia, con i suoi begli occhi neri.
+164|— Un giorno Hare, scuro in volto, è venuto a confidarsi con noi tre.
+165|Lo sapevo già, ma lo ascolto facendo finta di niente.
+166|A quanto pare Hare, come sempre, sta cercando di aiutare qualcuno. Io voglio aiutare Hare, che mi aiuta sempre.
+167|Ma certo che ti aiuto.
+168|・Biglietto “La fenice”
+169|Un biglietto vecchio e logoro. Aprendo un libro della biblioteca, ci ho trovato in mezzo un foglietto.
+170|“La fenice è sparita all’improvviso. Ci sarà un motivo? Proverò a indagare.”
+171|Sul biglietto c’era scritto “Yuu”. È il nome di uno dei bambini dimessi 4 anni fa.
+172|・Testo medico “La cura degli animali fantastici”
+173|Un testo medico nuovo. Riporta come curare vari animali. Aprendolo alla pagina del Pegaso, c’erano delle informazioni sul Pegaso.
+174|“Il Pegaso non si ammala. Ha anche un’elevata capacità di guarigione e risana in un istante quasi ogni ferita, perciò non ha bisogno di cure.”
+175|Capitolo 1: Hoshino
+176|“Hoshino”
+177|Se sei sicuro di essere Hoshino, scorri verso il basso.
+178|Mi chiamo Hoshino e ho 9 anni. Sono la più piccola dell’ospedale.
+179|C’erano anche tanti altri bambini più o meno della mia età, ma sono stati dimessi tutti. Che tristezza.
+180|Con i tre che dividono la camera con me, Hare, Yuki e Taiyo, sono insieme da sempre.
+181|Hare è il più grande, ha 11 anni. È una persona gentile su cui si può contare, come un fratello maggiore.
+182|Yuki ha 10 anni ed è come una sorella maggiore. È intelligentissima e nei punteggi di valutazione è sempre la prima.
+183|In confronto a loro due, Taiyo è ancora proprio un bambino: abbiamo tutti e due 9 anni e ci separano solo pochi mesi, eppure si dà delle arie perché è più grande di me.
+184|Certo, è abile con le mani, fa gli origami insieme a me e ha anche tantissimi pregi.
+185|...Hare ultimamente è strano. Sta sempre con la testa fra le nuvole e non fa che guardare il cielo.
+186|Forse gli riesce difficile contare su di me perché sono più piccola, ma Hare, Yuki e Taiyo, con cui sto da quando sono nata, per me sono come una famiglia.
+187|Se è in difficoltà, vorrei aiutarlo.
+188|Gli adulti ci guardano tutti con occhi freddi, come fossero macchine.
+189|Però c’è anche un’adulta diversa dagli altri: la signorina Mari Sumizora (澄空マリ), l’insegnante che ci segue.
+190|A differenza degli altri adulti, appena facciamo qualcosa si arrabbia subito: “Non si fanno queste cose!”
+191|Hare ci ha raccontato: “In un dizionario d’inglese ho visto la parola malice. Pare che significhi cattiveria, malevolenza.”
+192|Noi quattro abbiamo riso insieme: “È proprio la signorina Sumizora, che è sempre arrabbiata!” Da allora, con un’associazione del tipo “Mari Sumizora → Mari-Su → Malice”, abbiamo cominciato a chiamarla signorina Malice.
+193|Quando la chiamiamo così davanti a lei, puntualmente si arrabbia, però.
+194|In qualche modo me n’ero accorta, ma mi era difficile chiederglielo, perciò sono stata sinceramente felice che si sia confidato con noi.
+195|Naturalmente, se qualcuno di noi è in difficoltà, voglio aiutare. È una cosa ovvia.
+196|・Libro illustrato “I desideri e la pietra filosofale”
+197|Un libro illustrato vecchio e logoro. Mi pare che l’abbiamo letto tutti e quattro da piccoli.
+198|È una storia sulla pietra filosofale, che si dice esaudisca qualsiasi desiderio.
+199|Un racconto che descrive con maestria i desideri più vari e ciò che ne consegue, il lato bello e quello brutto degli esseri umani.
+200|・Enciclopedia illustrata “Enciclopedia degli animali fantastici”
+201|Un’enciclopedia illustrata nuova. Riporta vari animali. Aprendola alla pagina del Pegaso, c’erano delle informazioni sul Pegaso.
+202|“Il Pegaso è una creatura dalla vita breve: arriva al termine dei suoi giorni in circa 3 anni. Per non far capire che sta morendo a coloro a cui ha aperto il cuore, è solito volare via verso un luogo dove nessuno può vederlo e lì addormentarsi in silenzio.”
+203|Capitolo 1 “Hare e il Pegaso”
+204|Capitolo 1 “Hare e il Pegaso”
+205|— 6 luglio 2035. Mattina presto.
+206|Nell’ospedale illuminato dal sole del mattino, i 4 bambini si svegliarono. Hare comincia a parlare, con un’aria un po’ più seria del solito.
+207|{“Forse è successo qualcosa al Pegaso. Che cosa posso fare?”}
+208|Se Hare è in difficoltà, è naturale volerlo aiutare.
+209|Ma i 4 bambini sono cresciuti in ospedale da quando sono nati e dei Pegasi non sanno quasi nulla.
+210|Per fortuna in questo ospedale c’è una biblioteca, con libri di ogni genere.
+211|Fate ricerche sul Pegaso e scoprite la causa.
+212|Nel Capitolo 1 potete leggere i libri della biblioteca.
+213|I libri letti da ciascuno in biblioteca sono riportati nella sezione [Informazioni esclusive].
+214|Il Capitolo 1 è un tutorial. Scambiatevi per quanto possibile tutte le informazioni e fate pratica nel parlare.
+215|Nel Capitolo 1 è consentita solo la discussione di gruppo (tutti insieme). Discutete di che cosa è successo al Pegaso.
+216|Bene, il Capitolo 1 comincia ora. Avete 7 minuti.
+217|...Trascorsi 7 minuti, andate avanti.
+218|{“Ehi! Che cosa state facendo? Non si entra in biblioteca senza permesso!”}
+219|— È la voce della signorina Malice!
+220|I 4 bambini cercano in tutta fretta di scappare, ma naturalmente non c’è via di fuga e vengono scoperti senza difficoltà.
+221|{Hare: “Signorina Ma... Mari! Mi scusi, sono stato io a chiedere agli altri di aiutarmi. Loro non hanno colpa!”}
+222|Hare chinò la testa e si scusò.
+223|{Yuki: “Signorina Ma... Mari. Hare era in difficoltà e volevo aiutarlo. In biblioteca senza permesso ci sono entrata anch’io.”}
+224|Anche Yuki si scusa con sincerità.
+225|{Hoshino: “Signorina Ma... Mari. Poi ci sgriderà, ma vorrei che ascoltasse quello che ha da dire Hare. La prego.”}
+226|Anche Hoshino, ben dritta, chinò la testa.
+227|{Taiyo: “Signorina Malice... ehm, no, signorina Mari!! La prego anch’io!! Hare è nei guai!”}
+228|Taiyo la implora a mani giunte.
+229|Vedendoli così, la signorina Malice sorride appena e, come per nasconderlo, prende la parola.
+230|{“Chi sarebbe Malice?! Dopo mi scriverete una lettera di scuse, intesi? ...Intanto, sentiamo che cos’ha da dire Hare.”}
+231|Che il Pegaso era sparito. Che un Pegaso non si ferisce e non si ammala. Che erano passati circa 3 anni da quando Hare l’aveva incontrato per la prima volta... Che la vita di un Pegaso dura circa 3 anni e che va incontro alla morte di nascosto, senza farlo capire a nessuno.
+232|Dalle informazioni trovate in biblioteca, i 4 bambini conoscevano già la risposta.
+233|Ma non vogliono accettarla e, convinti che la signorina Malice saprà darne una più bella, la interrogano.
+234|La signorina Malice scuote piano la testa e dice a Hare: {“Facciamo una tomba per il Pegaso, va bene?”}
+235|Hare è intelligente e naturalmente capisce il senso delle parole della signorina Malice, ma corse via senza rispondere.
+236|Capitolo 2 “Yuki e l’ultima magia”
+237|Capitolo 2 “Yuki e l’ultima magia”
+238|Nel Capitolo 2 vengono distribuite altre schede dei personaggi.
+239|Aprite la scheda del vostro personaggio e leggetela con cura.
+240|Le schede dei personaggi si aprono in una piccola finestra separata. Potete aprirle anche in un’altra scheda del browser. Potete rileggere la vostra quando volete, tutte le volte che volete.
+241|Capitolo 2: Hare
+242|In preda alle emozioni, sono corso fuori dalla biblioteca e sono tornato in camera. Ho pianto un po’ e ho cominciato a calmarmi.
+243|Gli altri tornano in camera. “Scusate per prima”, ho detto sorridendo, il più possibile come al solito.
+244|Dopo un po’ un adulto in camice bianco viene a prenderci.
+245|“È ora”, ci ha detto in tono freddo, e ci siamo spostati nella sala studio. Come sempre studiamo in una stanza circondata da vetri, sorvegliati da adulti in camice bianco. È la nostra vita quotidiana da sempre, e per noi è “normale”.
+246|Non è un ambiente piacevole, ma imparare qualcosa, di per sé, non mi dispiace.
+247|La signorina Malice è severa e si arrabbia spesso, ma a differenza degli altri adulti non ci guarda con occhi freddi dall’altra parte del vetro.
+248|Ci tratta da esseri umani come lei.
+249|— Una giornata come tutte le altre sta per finire.
+250|Noi 4 della stessa camera andiamo d’accordo, siamo come una vera famiglia.
+251|La notte si fa silenziosa. Non riuscivo a dormire e sono sgattaiolato fuori dalla camera.
+252|...Il Pegaso è morto, era arrivato al termine dei suoi giorni.
+253|Questo l’ho capito, e non posso far preoccupare gli altri più di così. Ma volevo guardare un’ultima volta il cielo notturno e dirgli addio. Vado nel cortile e guardo il cielo, assorto.
+254|“Hare, stai bene?”
+255|A quella voce improvvisa mi sono voltato: c’era Yuki.
+256|“Sì, grazie, Yuki. Ora sto bene.”
+257|Alla fine l’ho fatta preoccupare. Glielo dico con il sorriso migliore che mi riesce.
+258|— Yuki si è alzata in piedi, come se avesse preso una decisione. Mi fissa con occhi sinceri e comincia a parlare.
+259|“...Hare, l’ho sempre tenuto nascosto, ma in realtà so usare la magia.”
+260|La magia? Ne ho sentito parlare, ma davvero? Sto per chiederglielo, ma Yuki mi interrompe.
+261|“È una magia che permette di parlare, una volta sola, con una persona o un animale che è morto. Pare che nel mondo fuori dall’ospedale i maghi siano perseguitati, e gli adulti mi hanno detto di non dirlo a nessuno. Ma vederti soffrire così... non ce l’ho fatta più.”
+262|Il viso di Yuki era serio, e mi è venuta voglia di credere alle sue parole.
+263|Se posso parlare ancora una volta con il Pegaso, voglio dirgli “grazie”.
+264|Yuki recita qualcosa che sembra una formula magica.
+265|...La ripete tante volte, ma non succede nulla.
+266|“...Basta così, Yuki.”
+267|Yuki non ha colpa, lo so. Ha cercato di consolarmi. Ma quella bugia non sono riuscito a perdonarla.
+268|Le ho lanciato un’occhiataccia e ho lasciato il cortile.
+269|Non so perché, in corridoio c’erano Hoshino e Taiyo, ma non ero proprio dell’umore per parlare con loro e sono tornato dritto in camera.
+270|Capitolo 2: Yuki
+271|Hare è corso via dalla biblioteca. È il più grande, dopotutto. Di sicuro non vuole farsi vedere piangere.
+272|Dopo aver aspettato un po’ siamo tornati in camera, e Hare sorrideva come al solito: “Scusate per prima”.
+273|Dopo un po’ un adulto in camice bianco viene a prenderci.
+274|“È ora”, ci ha detto in tono freddo, e ci siamo spostati nella sala studio. Come sempre studiamo in una stanza circondata da vetri, sorvegliati da adulti in camice bianco. È la nostra vita quotidiana da sempre, e per noi è “normale”.
+275|Certo, però, non ne posso più degli sguardi freddi degli adulti, e volevo sapere perché solo noi non possiamo essere dimessi.
+276|L’ho chiesto tante volte alla signorina Malice, ma fa soltanto una faccia dispiaciuta e non mi dice niente.
+277|Studiare mi riesce bene e quindi mi piace, ma questo ambiente proprio non riesco a farmelo piacere.
+278|— Scende la notte, e una giornata come tutte le altre sta per finire.
+279|Quando parliamo tutti e 4 insieme prima di dormire, sono davvero felice.
+280|A notte fonda, Hare è sgattaiolato fuori dalla camera.
+281|...Che Hare fosse strano, in qualche modo me n’ero accorta, sai.
+282|Sono andata nel cortile: Hare guardava il cielo notturno.
+283|Quando lo chiamo, mi guarda sorpreso e subito il suo viso si fa sereno.
+284|Vedendo il suo sorriso triste, ho preso una decisione.
+285|— Userò la magia.
+286|Sentite le mie parole, Hare stava per chiedermi qualcosa, ma l’ho interrotto e ho continuato.
+287|“È una magia che permette di parlare, una volta sola, con una persona o un animale che è morto. Pare che nel mondo fuori dall’ospedale i maghi siano perseguitati, e gli adulti mi hanno detto di non dirlo a nessuno. Ma vederti soffrire così... non ce l’ho fatta più...
+288|Tanto tempo fa, con questa magia, ho parlato una sola volta con la mia mamma, che è morta.”
+289|Recito la formula.
+290|...L’anima del Pegaso non compare. Perché?!
+291|La ripeto tante volte, ma non succede nulla.
+292|Hare mi ha lanciato un’occhiataccia e ha lasciato il cortile.
+293|Perché mi guardi così? Credimi, Hare: la magia sapevo usarla davvero. Non ho detto una bugia.
+294|Ho cercato in fretta di corrergli dietro, ma in corridoio mi hanno chiamata Hoshino e Taiyo.
+295|Che ci fanno quei due in un posto così, a quest’ora?
+296|Ma più di quella domanda poté la paura che Hare mi odiasse, e ho deciso di raccontare a loro due quello che era successo nel cortile.
+297|Capitolo 2: Taiyo
+298|Hare è corso via dalla biblioteca. È perché il Pegaso è morto... Un uomo non vuole farsi vedere piangere dalle donne. Ti capisco, amico!
+299|Dopo aver aspettato un po’ siamo tornati in camera, e Hare, con la faccia di uno a cui non è successo niente, ha sorriso: “Scusate per prima”.
+300|Dopo un po’ un adulto in camice bianco è venuto a prenderci.
+301|“È ora”, ci dice in tono piatto, e ci spostiamo nella sala studio. Studiamo in una stanza circondata da vetri, sorvegliati da adulti in camice bianco. È la nostra vita quotidiana da sempre, e per noi è “normale”.
+302|Studiare non è proprio il mio forte, e stare sempre sotto gli occhi di qualcuno mi stanca.
+303|Solo la signorina Malice non ci guarda con quegli occhi. È severa, ma... è una brava insegnante.
+304|Quando parliamo tutti e 4 a letto prima di dormire è il massimo. E così, piano piano, mi sono addormentato.
+305|“...Taiyo, Taiyo!!”
+306|Stavo facendo un sogno un po’ brutto. Sento la voce di Hoshino. Ho socchiuso gli occhi: Hoshino mi stava scuotendo.
+307|Dalla finestra il cielo era nero come la pece, quindi doveva essere ancora notte fonda.
+308|“Ma che c’è... a quest’ora”, ho chiesto a Hoshino, e mi ha detto che Hare e Yuki erano spariti dalla camera.
+309|Mi torna in mente il sogno di poco prima. Un sogno in cui il tesoro che io e Hoshino teniamo nascosto, la “pietra filosofale”, non c’era più.
+310|“Non è che sono andati a prendere la ‘pietra filosofale’ che abbiamo nascosto?!”
+311|Ero mezzo addormentato e mi è scappata. A pensarci a mente fredda, figuriamoci se Hare e Yuki si mettono a rubare.
+312|Forse le mie parole hanno messo in ansia anche Hoshino, perché alla fine andiamo nel cortile.
+313|Mentre andavamo verso il cortile lungo il corridoio buio, è arrivato qualcuno di corsa.
+314|È Hare. Ci è passato accanto senza dire niente ed è tornato in camera.
+315|Sembrava arrabbiato, cosa rara per lui. Sono lì, scosso, a chiedermi che cosa fosse successo, e dal cortile spunta anche Yuki.
+316|“Forse Hare adesso mi odia... Io non sto mentendo, voglio che mi crediate.
+317|Voglio che mi aiutiate a dimostrarlo.”
+318|Così ci ha detto Yuki, con gli occhi lucidi e la voce di chi sta per piangere.
+319|Hare che fa piangere una bambina: impossibile da immaginare.
+320|Proprio lui che mi ripete sempre fino alla noia che con le bambine bisogna essere gentili.
+321|Ma che è successo?
+322|Io e Hoshino abbiamo aspettato un po’ che Yuki si calmasse, poi abbiamo deciso di ascoltarla.
+323|Perché io Hare e Yuki che litigano non li voglio proprio vedere.
+324|Capitolo 2: Hoshino
+325|Hare è corso via dalla biblioteca. Aveva saputo che il Pegaso, suo amico, era morto.
+326|Dopo aver aspettato un po’ siamo tornati in camera, e Hare, come se non fosse successo nulla, ha sorriso: “Scusate per prima”.
+327|Dopo un po’ un adulto in camice bianco viene a prenderci.
+328|“È ora”, ci ha detto in tono piatto, e ci siamo spostati nella sala studio. Studiamo in una stanza circondata da vetri, sorvegliati da adulti in camice bianco. È la nostra vita quotidiana da sempre, e per noi è “normale”.
+329|Anche queste giornate normali mi stancano; se erano comunque belle, è perché c’erano tutti loro.
+330|E perché tra gli adulti c’era la signorina Malice, che si arrabbia e ride insieme a noi, alla nostra altezza.
+331|Mi piace tanto anche creare cose con Taiyo e, a dire il vero, noi due abbiamo anche un segreto.
+332|Quando parliamo tutti e 4 a letto prima di dormire, sono felice.
+333|Quel giorno, non so perché, avevo un brutto presentimento e mi sono svegliata a notte fonda.
+334|Guardo i letti: Hare e Yuki non ci sono. Ho pensato di andare a cercarli, ma da sola avevo un po’ paura, così ho svegliato Taiyo.
+335|“Ma che c’è... a quest’ora.” Taiyo all’inizio era seccato, ma quando gli ho spiegato la situazione si è alzato.
+336|Così dice Taiyo, agitato.
+337|Ma no, è impossibile che Hare e Yuki rubino il nostro tesoro.
+338|Però, dopo quelle parole, il pensiero non mi lasciava in pace, e sono uscita dalla camera con Taiyo per controllare la pietra filosofale sepolta nel cortile.
+339|...Perché quello è un segreto soltanto mio e di Taiyo.
+340|Mentre andavamo verso il cortile lungo il corridoio buio, è arrivato qualcuno di corsa. Era Hare: ci è passato accanto correndo ed è tornato in camera.
+341|Hare sembrava arrabbiato. Ero scossa e mi chiedevo che cosa fosse successo, quando dal cortile è comparsa anche Yuki.
+342|“Forse Hare adesso mi odia... Io non sto mentendo, voglio che mi aiutiate a dimostrarlo.”
+343|Così ci dice Yuki, con la voce di chi sta per piangere.
+344|Io e Taiyo abbiamo aspettato un po’ che Yuki si calmasse, poi abbiamo deciso di ascoltarla.

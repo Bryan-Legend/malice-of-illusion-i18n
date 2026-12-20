@@ -1,0 +1,356 @@
+# German translation, part 1 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | German text
+#
+#
+#
+#
+#
+#
+#
+#
+0|Krimispiel „Malice der Illusion“
+1|Titelbild von Malice der Illusion mit Logo
+2|Krimispiel „Malice der Illusion“
+3|Personenzahl: genau 4, keine Spielleitung (GM) nötig.
+4|Spieldauer: ca. 2 Stunden 30 Minuten
+5|Ein Krimispiel, das sich gut für den Einstieg und für Unerfahrene eignet.
+6|Mit einer Anruf-App (LINE, Discord usw.) könnt ihr allein mit dem Smartphone spielen.
+7|Wenn ihr ohne Spielleitung spielt, übernimmt bitte eine Person die Moderation.
+8|Sobald alle diese Seite geöffnet haben, empfehlen wir euch, unten „Bevor ihr mit einem Krimispiel beginnt“ zu lesen. Dann läuft das Spiel reibungsloser.
+9|[Bevor ihr mit einem Krimispiel beginnt]
+10|Weiße Wände und Decken, ein langer Flur.
+11|Durchsichtiges Glas, Erwachsene in weißen Kitteln, kalte Blicke.
+12|Ein steriles Zimmer, vier Betten.
+13|… Frau Malice.
+14|– Für die Kinder war das die ganze Welt.
+15|[Malice der Illusion]
+16|(Die Figuren)
+17|„Hare“
+18|11 Jahre, Junge. Der Älteste im Krankenhaus. Erkennbar an seinen schwarzen Locken.
+19|„Yuki“
+20|10 Jahre, Mädchen. Klug und in Tests immer die Beste.
+21|„Hoshino“
+22|9 Jahre, Mädchen. Die Jüngste, aber höflich und sehr erwachsen. Geschickt mit den Händen.
+23|„Taiyo“
+24|9 Jahre, Junge. Ein lebhafter Junge mit geschickten Händen, der für sein Leben gern bastelt.
+25|Besprecht bitte miteinander, wer welche dieser 4 Figuren übernimmt.
+26|Wenn ihr euch entschieden habt, geht es weiter.
+27|Hare
+28|Yuki
+29|Hoshino
+30|Taiyo
+31|Weiter →
+32|Bevor ihr mit einem Krimispiel beginnt
+33|□ Was ist ein Krimispiel (Murder Mystery)?
+34|In einem Krimispiel stirbt jemand, etwas wird gestohlen, oder es geht um etwas völlig anderes – irgendein Vorfall wird sich aber wohl ereignen.
+35|Ihr spielt jeweils eine der Figuren, die in diesen Vorfall verwickelt sind.
+36|„Spielen“ heißt dabei nicht, dass ihr vollkommen in der Figur aufgehen müsst. So schwierig ist es nicht!
+37|Macht es so, wie es euch leichtfällt: Was würde ich tun, wenn ich diese Figur wäre?
+38|Geht einfach mit dieser lockeren Einstellung an die Sache heran.
+39|Außerdem ist ein Krimispiel ein Spiel, das man nur ein einziges Mal im Leben spielen kann.
+40|Damit ihr möglichst viel Freude daran habt, gibt es ein paar Dinge zu beachten.
+41|・Erstens: Vermeidet nach Möglichkeit Meta-Aussagen.
+42|Was heißt „Meta“? Einfach gesagt: „Schlüsse aus etwas ziehen, das nicht zu den Informationen innerhalb der Geschichte gehört.“
+43|Zum Beispiel: „Du stellst der Spielleitung so viele Fragen, also bist du’s gewesen!“ oder „Du hast so lange für deinen Charakterbogen gebraucht, also bist du’s gewesen!“
+44|Gemeint ist, jemanden mit solchen Schlüssen vorschnell festzunageln.
+45|Dass euch solche Gedanken durch den Kopf gehen, lässt sich nicht vermeiden. Wenn ihr sie aber den anderen als Schlussfolgerung präsentiert, leidet der Spielspaß. Behaltet sie also möglichst für euch.
+46|Vermeidet es bitte auch, die Informationen auf eurem Charakterbogen wortwörtlich vorzulesen.
+47|Was auf dem Charakterbogen steht, sind eure Erinnerungen.
+48|Sagt also nicht „Hier steht’s doch!“, sondern gebt es den anderen möglichst in euren eigenen Worten weiter.
+49|・Zweitens: Werdet nicht emotional.
+50|Da Lügen bei einem Krimispiel dazugehört, kommt es zwangsläufig vor, dass ihr andere verdächtigt oder selbst verdächtigt werdet.
+51|Macht euch gegenseitig klar, dass alles nur Teil des Spiels ist, und achtet darauf, nicht laut zu werden, niemanden anzubrüllen, nichts von vornherein abzuschmettern und nichts zu tun, was anderen die Laune verdirbt.
+52|Selbst wenn ihr beim Schauspielern die Stimme erhebt: Die anderen können nicht erkennen, ob das gespielt ist oder nicht.
+53|Nett ist es, vorher Bescheid zu sagen: „Ich werde jetzt laut, aber das ist nur gespielt!“
+54|・Und zuletzt: Habt Spaß.
+55|Keine Meta-Aussagen! Nicht emotional werden! Das klingt nach lauter steifen Verboten, aber all das sind nur Tipps, damit ihr Spaß habt.
+56|Vielleicht steht ihr gegeneinander, verdächtigt andere oder werdet verdächtigt, und vielleicht blickt ihr auf euer Verhalten zurück und denkt: „Das habe ich vermasselt!“
+57|Aber bei einem Krimispiel gibt es kein Scheitern.
+58|All das zusammen ergibt „eine einzige Geschichte“, die ihr gemeinsam erschafft, die es nur einmal gibt und die keiner anderen gleicht.
+59|Ihr erschafft als Gefährten dieselbe Geschichte – also viel Spaß!
+60|Einführung
+61|[Regeln]
+62|Dies sind die Regeln des Krimispiels „Malice der Illusion“.
+63|Im Grunde müsst ihr nur den Anweisungen auf den einzelnen Seiten folgen, dann läuft alles wie von selbst.
+64|Ihr dürft alle nach Belieben lügen, verzichtet aber bitte auf unnötige Lügen.
+65|Noch mehr Freude habt ihr, wenn ihr euch beim Spielen in die Gefühle eurer Figur hineinversetzt. Das können wir nur empfehlen.
+66|Vielleicht habt ihr noch andere Fragen, aber wie es funktioniert, versteht ihr im Laufe des Spiels. Genießt also diese Geschichte, die es nur einmal gibt.
+67|Nun vergewissert euch bitte alle noch einmal, welche Figur ihr gewählt habt. Öffnet dann den Bogen eurer eigenen Figur – verwechselt ihn auf keinen Fall – und lest ihn gründlich durch.
+68|Charakterbögen öffnen sich in einem kleinen separaten Fenster. Ihr könnt sie auch in einem eigenen Tab öffnen. Ihr dürft euren Bogen jederzeit und beliebig oft nachlesen.
+69|Wenn ihr euren Charakterbogen gelesen habt, kommt bitte hierher zurück.
+70|Die Lesezeit beträgt ca. 5 Minuten.
+71|Wenn alle fertig gelesen haben, geht unten über „Weiter“ zum nächsten Abschnitt.
+72|Charakterbogen „Hare“
+73|Charakterbogen „Taiyo“
+74|Charakterbogen „Yuki“
+75|Charakterbogen „Hoshino“
+76|Kapitel 1: Hare
+77|„Hare“
+78|Charakterbogen
+79|Wenn du ganz sicher Hare bist, scrolle bitte nach unten.
+80|„Hare“
+81|Ich bin Hare, 11 Jahre alt. Anscheinend bin ich der Älteste in diesem Krankenhaus.
+82|Früher gab es hier viele andere Kinder in meinem Alter, aber sie sind alle entlassen worden.
+83|Mit den dreien aus meinem Zimmer, Yuki, Hoshino und Taiyo, bin ich schon seit Jahren zusammen.
+84|Yuki ist ein Mädchen und ein Jahr jünger als ich. Sie hat ausgezeichnete Noten, und obwohl sie jünger ist, bekommt sie höhere Bewertungspunkte als ich.
+85|Hoshino und Taiyo sind beide 9. Gegen zwei, die ganze 2 Jahre jünger sind, verliere ich bei den Punkten dann doch nicht.
+86|Aber die beiden sind geschickt mit den Händen und falten aus den Papierresten, die wir bekommen, erstaunlich feine Sachen.
+87|… Es gibt etwas, das ich vor allen geheim halte. Ich treffe mich im Innenhof heimlich mit einem Pegasus.
+88|Ein Pegasus ist ein Tier wie ein Pferd, mit weißen Flügeln und einem Horn. Vor ungefähr 3 Jahren lag er zusammengebrochen im Innenhof, und ich habe ihm geholfen.
+89|Seitdem kommt er mich manchmal aus dem Himmel besuchen, wenn ich allein im Innenhof bin.
+90|Immer öfter schleiche ich mich auch nachts aus dem Krankenzimmer, um im Innenhof den Pegasus zu treffen.
+91|Unterhalten kann ich mich mit dem Pegasus natürlich nicht. Aber irgendwie habe ich das Gefühl, dass er nicht mehr kommt, wenn ich jemandem davon erzähle. Darum habe ich es die ganze Zeit geheim gehalten.
+92|Die Erwachsenen sehen uns alle mit kalten Augen an, wie Maschinen.
+93|Nur eine Erwachsene war anders: Frau Mari Sumizora (炭空マリ), unsere Betreuungslehrerin.
+94|Anders als die anderen Erwachsenen wird sie sofort böse, wenn wir etwas anstellen: „So etwas macht man doch nicht!“
+95|Zufällig bin ich im Englischwörterbuch auf das Wort „malice“ gestoßen. Es bedeutet anscheinend Bosheit.
+96|Wir vier haben gelacht: „Das ist ja Frau Sumizora, die ist doch immer böse!“
+97|Und dann wurde daraus, so ungefähr „Mari Sumizora → Mari-Su → Malice“, der Name Frau Malice.
+98|Wenn wir sie direkt so nennen, wird sie allerdings jedes Mal böse.
+99|Seit ungefähr einer Woche kommt der Pegasus mich nicht mehr besuchen.
+100|So etwas ist noch nie vorgekommen. Ob etwas passiert ist?
+101|Wenn der Pegasus in Not ist, will ich ihm helfen. Selbst wenn ich ihn dann nie wiedersehen kann.
+102|… Ich werde mit den anderen darüber reden. Yuki, Hoshino und Taiyo helfen mir bestimmt.
+103|(Ziel)
+104|Finde heraus, warum der Pegasus verschwunden ist.
+105|[Eigene Informationen]
+106|・Broschüre „Über das Krankenhaus“
+107|Ein neues Buch. Es beschreibt dieses Krankenhaus.
+108|‚Ein Krankenhaus, errichtet für Kinder, die in jungen Jahren ihre Eltern verloren haben. Hier können auch Kinder ohne Geld behandelt werden.‘
+109|・Bilderbuch „Das Mädchen und die Magie“
+110|Ein altes, abgegriffenes Bilderbuch. Ich glaube, wir haben es als kleine Kinder zu viert gelesen. Es handelt von einem Mädchen, das davon träumt, Magierin zu sein.
+111|Wer Magie beherrscht, kann nur einen einzigen Zauber lernen. Die Geschichte erzählt, wie das Mädchen mit sich ringt, welchen es lernen soll.
+112|Kapitel 1: Taiyo
+113|„Taiyo“
+114|Wenn du ganz sicher Taiyo bist, scrolle bitte nach unten.
+115|Ich bin Taiyo, 9 Jahre alt! Hoshino ist genauso alt, aber ich bin 2 Monate früher geboren, also ist Hoshino die Jüngste.
+116|Früher waren hier jede Menge andere Kinder in unserem Alter, aber die sind alle entlassen worden.
+117|Mit den dreien aus meinem Zimmer, Hare, Yuki und Hoshino, bin ich schon seit unserer Geburt zusammen.
+118|Hare ist mit 11 der Älteste. Er ist wie ein großer Bruder: nett, schlau, und wenn ich nicht weiterweiß, hilft er mir immer.
+119|Yuki ist 10. Sie ist superhübsch und ein Genie, bei den Punkten immer auf Platz eins. Von der könnte sich Hoshino ruhig mal was abgucken.
+120|Hoshino und ich sind gleich alt … na ja, eigentlich bin ich ja älter, ne? Aber vom Alter her sind wir gleich, also spielen wir oft zusammen.
+121|Sie hat geschickte Hände, und wenn wir zusammen Origami falten, kommt sie mit den irrsten Sachen an.
+122|Ich bastle selber auch total gern, deshalb macht’s Spaß, mit Hoshino zu spielen. … Nicht, dass ich in sie verknallt wär oder so, klar?
+123|… Hare scheint in letzter Zeit was zu bedrücken. Manchmal guckt er in den Himmel und seufzt.
+124|Ob was passiert ist? Wenn ich was tun kann, bin ich jederzeit zur Stelle!
+125|Die Erwachsenen gucken uns alle mit kalten Augen an, wie Maschinen. Na ja, daran hab ich mich gewöhnt.
+126|Aber eine ist dabei, die ist komisch: Frau Mari Sumizora (隅空マリ), unsere Betreuungslehrerin.
+127|Anders als die anderen Erwachsenen wird sie sofort böse, wenn wir was anstellen: „So etwas macht man doch nicht!“
+128|Hare hat uns erzählt: „Ich bin im Englischwörterbuch auf das Wort ‚malice‘ gestoßen. Es bedeutet anscheinend Bosheit.“
+129|Wir vier haben gelacht: „Das ist ja Frau Sumizora, die ist doch immer böse!“ Und dann wurde daraus, so ungefähr „Mari Sumizora → Mari-Su → Malice“, der Name Frau Malice.
+130|Wenn wir sie direkt so nennen, kriegen wir allerdings erst recht Ärger.
+131|– Eines Tages kam Hare mit finsterer Miene zu uns dreien, weil er was mit uns bereden wollte.
+132|„Also … es gibt da etwas, das ich euch verheimlicht habe.“
+133|Was das wohl ist? Ob es damit zu tun hat, was ihn in letzter Zeit bedrückt?
+134|„Ich habe mich im Innenhof heimlich mit einem Pegasus getroffen. Aber in letzter Zeit kommt er nicht mehr … Wenn der Pegasus in Not ist, will ich ihm helfen. Ich will wissen, was passiert ist. Helft ihr mir?“
+135|Ich kapier’s nicht so ganz, aber wenn Hare in Not ist, dann helf ich natürlich!
+136|Verlass dich auf mich!
+137|(Ziel)
+138|Finde heraus, warum der Pegasus verschwunden ist.
+139|・Bibliothek: Geschichte der Baukunst
+140|‚Jedes Gebäude wird auf der Grundlage vollkommener Berechnungen errichtet. Es ist reizvoll, darüber nachzudenken, warum es gerade so gebaut wurde.
+141|In einem Raum, der besonders robust gebaut ist, dürfte etwas verborgen sein.‘
+142|・Bilderbuch „Der Junge und das geflügelte Pferd“
+143|Ein altes, abgegriffenes Bilderbuch. Ich glaub, wir haben es als kleine Kinder zu viert gelesen. Ein Junge hilft einem verletzten Pegasus, und die beiden werden Freunde.
+144|Von der Stelle, wo er auf dem Pegasus durch den weiten Himmel fliegt, haben wir alle geträumt.
+145|Kapitel 1: Yuki
+146|„Yuki“
+147|Wenn du ganz sicher Yuki bist, scrolle bitte nach unten.
+148|Ich bin Yuki, 10 Jahre alt. Ich gehöre zu denen, die schon am längsten in diesem Krankenhaus sind.
+149|Früher gab es hier viele andere Kinder in meinem Alter, aber sie sind alle entlassen worden.
+150|Mit den dreien aus meinem Zimmer, Hare, Hoshino und Taiyo, bin ich schon seit Jahren zusammen.
+151|Hare ist ein Jahr älter als ich und ein lieber Junge. Wenn ich in Schwierigkeiten stecke, hilft er mir immer.
+152|Hoshino und Taiyo sind beide 9. Sie sind geschickt mit den Händen und falten aus den Papierresten, die wir bekommen, erstaunlich feine Sachen. Ob sie später mal etwas Handwerkliches machen?
+153|Ich kann nur lernen, sonst nichts. Bei den Bewertungspunkten bin ich immer die Beste, aber andere Talente habe ich keine.
+154|… Hare benimmt sich in letzter Zeit merkwürdig. Er schleicht sich zum Beispiel nachts allein aus dem Krankenzimmer.
+155|Aber er sagt mir nichts davon, und selbst nachzufragen fände ich uncool. Also tue ich so, als hätte ich nichts gemerkt.
+156|Hare hilft mir immer. Wenn er in Not ist, will ich ihm auch helfen.
+157|Aber irgendwie wirkt er fröhlich, also scheint er nicht in Schwierigkeiten zu stecken.
+158|Die Erwachsenen sehen uns alle mit kalten Augen an, wie Maschinen.
+159|Nur eine Erwachsene war anders: Frau Mari Sumizora (住空マリ), unsere Betreuungslehrerin.
+160|Anders als die anderen Erwachsenen wird sie gleich böse, wenn wir etwas anstellen: „So etwas macht man doch nicht!“
+161|Hare hat uns erzählt: „Zufällig bin ich im Englischwörterbuch auf das Wort ‚malice‘ gestoßen. Es bedeutet anscheinend Bosheit.“
+162|Wir vier haben gelacht: „Das ist ja Frau Sumizora, die ist doch immer böse!“ Und dann wurde daraus, so ungefähr „Mari Sumizora → Mari-Su → Malice“, der Name Frau Malice.
+163|Wenn wir sie direkt so nennen, wird sie allerdings jedes Mal böse. Frau Malice ist zum Fürchten, wenn sie böse ist, aber sie sieht uns mit ihren schönen schwarzen Augen direkt an.
+164|– Eines Tages kam Hare mit finsterer Miene zu uns dreien, weil er etwas mit uns besprechen wollte.
+165|Ich wusste es zwar schon, aber ich tue so, als wüsste ich nichts, und höre ihm zu.
+166|Anscheinend will Hare wieder einmal jemandem helfen. Hare hilft mir immer, also will ich ihm helfen.
+167|Natürlich mache ich mit.
+168|・Notizzettel „Phönix“
+169|Ein alter, abgegriffener Notizzettel. Er steckte in einem Buch, das ich in der Bibliothek aufgeschlagen habe.
+170|‚Der Phönix ist plötzlich verschwunden. Ob es dafür einen Grund gibt? Ich gehe der Sache nach.‘
+171|Auf dem Zettel stand der Name „Yuu“. So hieß ein Kind, das vor 4 Jahren entlassen wurde.
+172|・Medizinisches Buch „Behandlung von Fabelwesen“
+173|Ein neues medizinisches Buch. Es beschreibt, wie man verschiedenste Tiere behandelt. Auf der Seite über den Pegasus fand ich einen Eintrag.
+174|‚Der Pegasus wird nicht krank. Auch seine Heilkraft ist groß, und die meisten Verletzungen heilt er im Nu, sodass keine Behandlung nötig ist.‘
+175|Kapitel 1: Hoshino
+176|„Hoshino“
+177|Wenn du ganz sicher Hoshino bist, scrolle bitte nach unten.
+178|Ich bin Hoshino und 9 Jahre alt. Ich bin die Jüngste im Krankenhaus.
+179|Früher gab es hier viele andere Kinder in meinem Alter, aber sie sind alle entlassen worden. Ich vermisse sie.
+180|Mit den dreien aus meinem Zimmer, Hare, Yuki und Taiyo, bin ich schon immer zusammen.
+181|Hare ist mit 11 Jahren der Älteste. Er ist freundlich, und man kann sich auf ihn verlassen wie auf einen großen Bruder.
+182|Yuki ist 10 und wie eine große Schwester. Sie ist unglaublich klug und hat immer die höchsten Bewertungspunkte.
+183|Verglichen mit den beiden ist Taiyo noch ein richtiges Kind. Er ist auch 9 und nur ein paar Monate älter als ich, und trotzdem spielt er sich deswegen auf.
+184|Er ist geschickt mit den Händen und faltet mit mir Origami, und natürlich hat er auch viele gute Seiten.
+185|… Hare benimmt sich in letzter Zeit merkwürdig. Er ist ständig in Gedanken und sieht immer nur in den Himmel.
+186|Vielleicht fällt es ihm schwer, sich an mich zu wenden, weil ich jünger bin. Aber Hare, Yuki und Taiyo, mit denen ich seit meiner Geburt zusammen bin, sind für mich wie eine Familie.
+187|Wenn er in Not ist, möchte ich ihm helfen.
+188|Die Erwachsenen sehen uns alle mit kalten Augen an, wie Maschinen.
+189|Nur eine Erwachsene ist anders: Frau Mari Sumizora (澄空マリ), unsere Betreuungslehrerin.
+190|Anders als die anderen Erwachsenen wird sie sofort böse, wenn wir etwas tun: „So etwas macht man doch nicht!“
+191|Hare hat uns erzählt: „Ich bin im Englischwörterbuch auf das Wort ‚malice‘ gestoßen. Es bedeutet anscheinend Bosheit.“
+192|Wir vier haben gelacht: „Das ist ja Frau Sumizora, die ist doch immer böse!“ Und dann wurde daraus, so ungefähr „Mari Sumizora → Mari-Su → Malice“, der Name Frau Malice.
+193|Wenn wir sie direkt so nennen, wird sie allerdings jedes Mal böse.
+194|Irgendwie hatte ich es schon bemerkt, aber es fiel mir schwer, selbst nachzufragen. Darum habe ich mich ehrlich gefreut, dass er mit uns gesprochen hat.
+195|Wenn jemand von uns in Not ist, möchte ich natürlich helfen. Das ist doch selbstverständlich.
+196|・Bilderbuch „Die Wünsche und der Stein der Weisen“
+197|Ein altes, abgegriffenes Bilderbuch. Ich glaube, wir haben es als kleine Kinder zu viert gelesen.
+198|Es handelt vom Stein der Weisen, der angeblich jeden Wunsch erfüllt.
+199|Eine Geschichte über allerlei Wünsche und das, was am Ende aus ihnen wird. Sie schildert sehr gekonnt die schönen und die hässlichen Seiten der Menschen.
+200|・Bestimmungsbuch „Lexikon der Fabelwesen“
+201|Ein neues Bestimmungsbuch. Es enthält verschiedenste Tiere. Auf der Seite über den Pegasus fand ich einen Eintrag.
+202|‚Der Pegasus ist ein kurzlebiges Geschöpf, dessen natürliche Lebensspanne nach etwa 3 Jahren endet. Damit jene, denen er sein Herz geöffnet hat, nichts von seinem Tod erfahren, fliegt er an einen Ort, an dem ihn niemand sieht, und entschläft dort still.‘
+203|Kapitel 1 „Hare und der Pegasus“
+204|Kapitel 1 „Hare und der Pegasus“
+205|– 6. Juli 2035. Früher Morgen.
+206|Im Krankenhaus, in das die Morgensonne schien, wachten die 4 Kinder auf. Hare beginnt zu erzählen, und die Stimmung ist etwas ernster als sonst.
+207|{„Dem Pegasus ist vielleicht etwas zugestoßen. Was soll ich nur tun?“}
+208|Wenn Hare in Not ist, wollen sie ihm natürlich helfen.
+209|Aber die 4 sind seit ihrer Geburt im Krankenhaus aufgewachsen und wissen so gut wie nichts über Pegasusse.
+210|Zum Glück gibt es in diesem Krankenhaus eine Bibliothek mit allen möglichen Büchern.
+211|Informiert euch über den Pegasus und findet die Ursache heraus.
+212|In Kapitel 1 könnt ihr in der Bibliothek Bücher lesen.
+213|Welche Bücher ihr jeweils in der Bibliothek gelesen habt, steht auf eurem Bogen unter [Eigene Informationen].
+214|Kapitel 1 ist ein Tutorial. Tauscht möglichst alle Informationen aus und übt, miteinander ins Gespräch zu kommen.
+215|In Kapitel 1 ist nur die Gruppenbesprechung (alle reden gemeinsam) erlaubt. Besprecht, was mit dem Pegasus geschehen ist.
+216|Dann beginnt jetzt Kapitel 1. Ihr habt 7 Minuten.
+217|… Wenn die 7 Minuten um sind, geht es weiter.
+218|{„He! Was macht ihr da?! Ihr könnt doch nicht einfach in die Bibliothek gehen!“}
+219|– Das ist die Stimme von Frau Malice!
+220|Die 4 wollen hastig weglaufen, aber natürlich gibt es kein Entkommen, und sie werden im Handumdrehen erwischt.
+221|{Hare: „Frau Ma… Mari! Es tut mir leid, ich habe die anderen gebeten, mir zu helfen. Sie können nichts dafür!“}
+222|Hare verbeugte sich und bat um Entschuldigung.
+223|{Yuki: „Frau Ma… Mari. Hare war in Not, darum wollte ich ihm helfen. Ich bin genauso ohne Erlaubnis in die Bibliothek gegangen.“}
+224|Auch Yuki entschuldigt sich aufrichtig.
+225|{Hoshino: „Frau Ma… Mari. Sie dürfen nachher gern mit uns schimpfen, aber bitte hören Sie sich an, was Hare zu sagen hat. Ich bitte Sie.“}
+226|Auch Hoshino stellte sich gerade hin und verbeugte sich.
+227|{Taiyo: „Frau Malice … äh, nee, Frau Mari!! Ich bitte Sie auch!! Hare steckt in der Klemme!“}
+228|Taiyo legt flehend die Hände aneinander.
+229|Als Frau Malice die 4 so sieht, muss sie ein wenig lächeln, und wie um es zu verbergen, ergreift sie das Wort.
+230|{„Wer ist hier Malice?! Ihr schreibt mir nachher einen Entschuldigungsaufsatz, verstanden? … Aber jetzt hören wir uns erst einmal an, was Hare zu sagen hat.“}
+231|Dass der Pegasus verschwunden ist. Dass ein Pegasus weder an Verletzungen noch an Krankheiten leidet. Dass seit Hares erster Begegnung mit dem Pegasus etwa 3 Jahre vergangen waren … Dass die Lebensspanne eines Pegasus rund 3 Jahre beträgt und dass er seinem Tod still und heimlich entgegengeht, damit niemand davon erfährt.
+232|Aus dem, was die 4 in der Bibliothek herausgefunden hatten, kannten sie die Antwort längst.
+233|Aber sie wollten sie nicht wahrhaben, und so fragen sie Frau Malice, im Glauben, dass sie ihnen eine schönere Antwort geben wird.
+234|Frau Malice schüttelt still den Kopf und sagt zu Hare: {„Lass uns dem Pegasus ein Grab machen, ja?“}
+235|Hare ist klug und versteht natürlich, was Frau Malice damit meint, doch er lief davon, ohne etwas zu erwidern.
+236|Kapitel 2 „Yuki und die letzte Magie“
+237|Kapitel 2 „Yuki und die letzte Magie“
+238|In Kapitel 2 werden weitere Charakterbögen ausgeteilt.
+239|Öffnet bitte den Bogen eurer eigenen Figur und lest ihn gründlich durch.
+240|Charakterbögen öffnen sich in einem kleinen separaten Fenster. Ihr könnt sie auch in einem eigenen Tab öffnen. Ihr dürft euren Bogen jederzeit und beliebig oft nachlesen.
+241|Kapitel 2: Hare
+242|Von meinen Gefühlen überwältigt, bin ich aus der Bibliothek gestürzt und ins Krankenzimmer zurückgelaufen. Ich habe ein bisschen geweint und mich langsam beruhigt.
+243|Die anderen kommen ins Krankenzimmer zurück. „Tut mir leid wegen vorhin“, sagte ich und lächelte, so gut es ging, wie immer.
+244|Nach einer Weile kommt ein Erwachsener in weißem Kittel, um uns abzuholen.
+245|„Es ist Zeit“, hieß es in kaltem Ton, und wir gingen in den Lernraum. Wie immer lernen wir in einem von Glas umgebenen Raum, beaufsichtigt von Erwachsenen in weißen Kitteln. So sieht unser Alltag seit jeher aus, und für uns ist das „normal“.
+246|Angenehm ist diese Umgebung nicht, aber das Lernen an sich mag ich eigentlich ganz gern.
+247|Frau Malice ist streng und wird oft böse, aber anders als die anderen Erwachsenen sieht sie uns nicht mit kalten Augen von der anderen Seite der Scheibe aus an.
+248|Sie behandelt uns als Menschen wie sie selbst.
+249|– Ein Tag wie jeder andere geht zu Ende.
+250|Wir 4 aus dem Zimmer verstehen uns gut, wir sind wie eine richtige Familie.
+251|Es wird still in der Nacht. Ich konnte nicht schlafen und schlich mich aus dem Zimmer.
+252|… Die Lebenszeit des Pegasus war abgelaufen, und er ist gestorben.
+253|Das habe ich verstanden, und ich darf den anderen nicht noch mehr Sorgen machen. Aber ein letztes Mal wollte ich in den Nachthimmel sehen und Abschied nehmen. Ich gehe in den Innenhof und blicke gedankenverloren zum Himmel hinauf.
+254|„Hare, ist alles in Ordnung?“
+255|Plötzlich sprach mich jemand an. Ich drehte mich um, und da stand Yuki.
+256|„Ja, danke, Yuki. Mir geht’s wieder gut.“
+257|Jetzt habe ich ihr doch Sorgen gemacht. Ich sage es mit dem besten Lächeln, das ich zustande bringe.
+258|– Yuki stand auf, als hätte sie einen Entschluss gefasst. Sie sieht mich fest an und beginnt zu sprechen.
+259|„… Hare, ich habe es die ganze Zeit geheim gehalten, aber in Wirklichkeit kann ich Magie anwenden.“
+260|Magie? Davon habe ich schon gehört, aber wirklich? Ich will sie gerade fragen, da fällt Yuki mir ins Wort.
+261|„Eine Magie, mit der man mit verstorbenen Menschen und Tieren sprechen kann, ein einziges Mal. In der Welt außerhalb des Krankenhauses werden Magier anscheinend verfolgt, darum haben mir die Erwachsenen gesagt, ich darf es niemandem verraten. Aber als ich gesehen habe, wie schlecht es dir geht, habe ich es nicht mehr ausgehalten …“
+262|Yuki sah ganz ernst aus, und ich wollte ihren Worten glauben.
+263|Wenn ich nur noch ein einziges Mal mit dem Pegasus sprechen könnte, würde ich ihm „Danke“ sagen.
+264|Yuki spricht etwas, das wie ein Zauberspruch klingt.
+265|… Sie wiederholt es immer wieder, aber nichts geschieht.
+266|„… Lass gut sein, Yuki.“
+267|Yuki kann nichts dafür, das weiß ich. Sie wollte mich trösten. Aber diese Lüge konnte ich ihr nicht verzeihen.
+268|Ich warf ihr einen wütenden Blick zu und verließ den Innenhof.
+269|Auf dem Flur standen aus irgendeinem Grund Hoshino und Taiyo, aber mir war überhaupt nicht danach, mit ihnen zu reden, und ich ging geradewegs ins Krankenzimmer zurück.
+270|Kapitel 2: Yuki
+271|Hare ist aus der Bibliothek gerannt. Er ist eben der Älteste. Bestimmt will er nicht, dass alle ihn weinen sehen.
+272|Als wir etwas später ins Krankenzimmer zurückkamen, lächelte Hare ganz wie immer und sagte: „Tut mir leid wegen vorhin.“
+273|Nach einer Weile kommt ein Erwachsener in weißem Kittel, um uns abzuholen.
+274|„Es ist Zeit“, hieß es in kaltem Ton, und wir gingen in den Lernraum. Wie immer lernen wir in einem von Glas umgebenen Raum, beaufsichtigt von Erwachsenen in weißen Kitteln. So sieht unser Alltag seit jeher aus, und für uns ist das „normal“.
+275|Aber natürlich habe ich die kalten Blicke der Erwachsenen satt, und ich wollte wissen, warum nur wir nicht entlassen werden.
+276|Sooft ich Frau Malice auch danach frage, sie macht nur ein schuldbewusstes Gesicht und verrät mir nichts.
+277|Lernen mag ich, weil ich es gut kann, aber mit dieser Umgebung kann ich mich einfach nicht anfreunden.
+278|– Die Nacht bricht herein, und ein Tag wie jeder andere geht zu Ende.
+279|Wenn wir vor dem Schlafen zu viert reden, bin ich wirklich glücklich.
+280|Spät in der Nacht schlich sich Hare aus dem Zimmer.
+281|… Dass mit Hare etwas nicht stimmt, hatte ich irgendwie schon gemerkt, weißt du.
+282|Als ich in den Innenhof kam, blickte Hare in den Nachthimmel.
+283|Ich spreche ihn an, er sieht mich überrascht an, und gleich darauf wird sein Gesicht ganz sanft.
+284|Als ich sein trauriges Lächeln sah, fasste ich einen Entschluss.
+285|– Ich werde Magie anwenden.
+286|Als Hare hörte, was ich sagte, wollte er etwas fragen, aber ich ließ ihn nicht zu Wort kommen und sprach weiter.
+287|„Eine Magie, mit der man mit verstorbenen Menschen und Tieren sprechen kann, ein einziges Mal. In der Welt außerhalb des Krankenhauses werden Magier anscheinend verfolgt, darum haben mir die Erwachsenen gesagt, ich darf es niemandem verraten. Aber als ich gesehen habe, wie schlecht es dir geht, habe ich es nicht mehr ausgehalten …
+288|Früher habe ich mit dieser Magie ein einziges Mal mit meiner toten Mutter gesprochen.“
+289|Ich sage den Zauberspruch auf.
+290|… Die Seele des Pegasus erscheint nicht. Warum?!
+291|Ich wiederhole es immer wieder, aber nichts geschieht.
+292|Hare warf mir einen wütenden Blick zu und verließ den Innenhof.
+293|Warum siehst du mich so an? Glaub mir, Hare, ich konnte wirklich Magie anwenden, ich habe nicht gelogen.
+294|Ich wollte ihm schnell hinterher, da sprachen mich auf dem Flur Hoshino und Taiyo an.
+295|Was machen die beiden um diese Zeit hier?
+296|Aber die Angst, dass Hare mich jetzt nicht mehr mag, war stärker als diese Frage, und ich beschloss, den beiden zu erzählen, was im Innenhof geschehen war.
+297|Kapitel 2: Taiyo
+298|Hare ist aus der Bibliothek gerannt. Weil der Pegasus tot ist … Ein Mann will vor Mädchen nicht heulen, versteh ich!
+299|Als wir etwas später ins Krankenzimmer zurückkamen, lächelte Hare, als wär nichts gewesen: „Tut mir leid wegen vorhin.“
+300|Nach einer Weile kam ein Erwachsener in weißem Kittel, um uns abzuholen.
+301|„Es ist Zeit“, heißt es in gleichgültigem Ton, und wir gehen in den Lernraum. In einem von Glas umgebenen Raum lernen wir, beaufsichtigt von Erwachsenen in weißen Kitteln. So sieht unser Alltag seit jeher aus, und für uns ist das „normal“.
+302|Lernen ist nicht so mein Ding, und wenn man die ganze Zeit angestarrt wird, macht einen das fertig.
+303|Nur Frau Malice guckt uns nicht mit solchen Augen an. Sie ist streng, aber … sie ist eine gute Lehrerin.
+304|Wenn wir vor dem Schlafen zu viert im Bett quatschen, ist das das Allergrößte. Ich bin dann langsam eingeschlafen.
+305|„… Taiyo, Taiyo!!“
+306|Ich hatte gerade einen ziemlich blöden Traum. Ich höre Hoshinos Stimme. Als ich die Augen einen Spalt aufmachte, rüttelte Hoshino mich.
+307|Draußen vor dem Fenster war der Himmel stockdunkel, es musste also noch mitten in der Nacht sein.
+308|„Was ist denn … um diese Uhrzeit?“, fragte ich Hoshino, und sie sagte mir, dass Hare und Yuki nicht mehr im Krankenzimmer waren.
+309|Mir fällt der Traum von eben wieder ein. Darin war der Schatz weg, den Hoshino und ich heimlich versteckt haben: der „Stein der Weisen“.
+310|„Vielleicht wollen die den ‚Stein der Weisen‘ holen, den wir versteckt haben!?“
+311|Ich war noch halb im Schlaf, da ist mir das so rausgerutscht. Wenn man in Ruhe drüber nachdenkt, würden Hare und Yuki doch nie was klauen.
+312|Vielleicht wurde Hoshino durch meine Worte auch unruhig, jedenfalls gehen wir zum Innenhof.
+313|Als wir durch den dämmrigen Flur Richtung Innenhof gehen, kam uns jemand entgegengerannt.
+314|Es ist Hare. Er lief wortlos an uns vorbei, zurück ins Krankenzimmer.
+315|Irgendwie sah er wütend aus, und das ist selten bei ihm. Während ich noch verdattert überlege, was passiert ist, kommt auch Yuki aus dem Innenhof.
+316|„Vielleicht mag Hare mich jetzt nicht mehr … Ich lüge nicht, bitte glaubt mir.
+317|Bitte helft mir, das zu beweisen.“
+318|Das sagte Yuki zu uns, mit feuchten Augen und einer Stimme, als würde sie gleich losheulen.
+319|Dass Hare ein Mädchen zum Weinen bringt, kann ich mir gar nicht vorstellen.
+320|Dabei predigt er mir doch immer, dass man zu Mädchen nett sein muss.
+321|Was ist da bloß passiert?
+322|Hoshino und ich warteten ein bisschen, bis Yuki sich beruhigt hatte, und beschlossen, ihr zuzuhören.
+323|Ich will nämlich nicht, dass Hare und Yuki sich streiten.
+324|Kapitel 2: Hoshino
+325|Hare ist aus der Bibliothek gerannt. Er hatte nämlich erfahren, dass sein Freund, der Pegasus, gestorben ist.
+326|Als wir etwas später ins Krankenzimmer zurückkamen, lächelte Hare, als wäre nichts gewesen: „Tut mir leid wegen vorhin.“
+327|Nach einer Weile kommt ein Erwachsener in weißem Kittel, um uns abzuholen.
+328|„Es ist Zeit“, hieß es in gleichgültigem Ton, und wir gingen in den Lernraum. In einem von Glas umgebenen Raum lernen wir, beaufsichtigt von Erwachsenen in weißen Kitteln. So sieht unser Alltag seit jeher aus, und für uns ist das „normal“.
+329|Auch diese normalen Tage machen mich müde. Dass ich trotzdem Freude hatte, lag daran, dass die anderen da waren.
+330|Und daran, dass es unter den Erwachsenen Frau Malice gab, die auf Augenhöhe mit uns schimpft und lacht.
+331|Ich bastle auch sehr gern mit Taiyo, und ehrlich gesagt haben wir beide sogar ein Geheimnis.
+332|Wenn wir vor dem Schlafen zu viert im Bett reden, bin ich glücklich.
+333|An diesem Tag war ich aus irgendeinem Grund unruhig und wachte spät in der Nacht auf.
+334|Als ich zu den Betten sah, waren Hare und Yuki nicht da. Ich überlegte, ob ich sie suchen gehe, aber allein war es mir ein wenig unheimlich, und so weckte ich Taiyo.
+335|„Was ist denn … um diese Uhrzeit?“ Erst war Taiyo mürrisch, aber als ich ihm alles erklärte, stand er für mich auf.
+336|Das sagt Taiyo ganz aufgeregt.
+337|Das kann doch nicht sein. Hare und Yuki würden niemals unseren Schatz stehlen.
+338|Aber wenn jemand so etwas sagt, lässt es einem doch keine Ruhe. Also verließ ich mit Taiyo das Krankenzimmer, um nach dem Stein der Weisen zu sehen, den wir im Innenhof vergraben hatten.
+339|… Denn das ist ein Geheimnis, das nur Taiyo und ich teilen.
+340|Als wir durch den dämmrigen Flur Richtung Innenhof gingen, kam uns jemand entgegengerannt. Es war Hare. Er lief an uns vorbei und kehrte ins Krankenzimmer zurück.
+341|Hare sah wütend aus. Während ich noch verstört überlegte, was geschehen war, kam auch Yuki aus dem Innenhof.
+342|„Vielleicht mag Hare mich jetzt nicht mehr … Ich lüge nicht, bitte helft mir, das zu beweisen.“
+343|Das sagt Yuki zu uns, mit einer Stimme, als würde sie gleich weinen.
+344|Taiyo und ich warteten ein wenig, bis Yuki sich beruhigt hatte, und beschlossen, ihr zuzuhören.

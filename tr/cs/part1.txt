@@ -1,0 +1,355 @@
+# Czech translation, part 1 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | text
+#
+#
+#
+#
+#
+#
+#
+0|Detektivní hra „Malice iluzí“
+1|Hlavní obrázek hry Malice iluzí s logem
+2|Detektivní hra „Malice iluzí“
+3|Počet hráčů: přesně 4. Vypravěč (GM) není potřeba.
+4|Délka hry: asi 2 hodiny 30 minut
+5|Detektivní hra typu murder mystery vhodná pro nováčky a začátečníky.
+6|Máte-li aplikaci pro hovory (LINE, Discord apod.), stačí vám ke hře jen chytrý telefon.
+7|Hrajete-li bez vypravěče, ať se vedení hry ujme jeden z vás.
+8|Až budou mít tuto stránku otevřenou všichni hráči, doporučujeme přečíst si níže „Než začnete hrát detektivní hru“. Hra pak půjde hladčeji.
+9|[Než začnete hrát detektivní hru]
+10|Bílé zdi a stropy, dlouhá chodba.
+11|Průhledné sklo, dospělí v bílých pláštích, chladné pohledy.
+12|Strohý pokoj, čtyři postele.
+13|...Paní učitelka Malice.
+14|— Pro děti to byl celý svět.
+15|[Malice iluzí]
+16|(Představení postav)
+17|„Hare“
+18|11 let, chlapec. Nejstarší v nemocnici. Poznáte ho podle černých kudrnatých vlasů.
+19|„Yuki“
+20|10 let, dívka. Je chytrá a v testech vždycky první.
+21|„Hoshino“
+22|9 let, dívka. Nejmladší, ale zdvořilá a vyspělá. Má šikovné ruce.
+23|„Taiyo“
+24|9 let, chlapec. Kluk plný energie. Má šikovné ruce a rád něco vyrábí.
+25|Domluvte se, kterou z těchto 4 postav bude kdo hrát.
+26|Až se rozhodnete, pokračujte dál.
+27|Hare
+28|Yuki
+29|Hoshino
+30|Taiyo
+31|Pokračovat →
+32|Než začnete hrát detektivní hru
+33|□ Co je to detektivní hra?
+34|V takové hře někdo zemře, něco se ukradne nebo se stane něco úplně jiného. Zkrátka se nejspíš odehraje nějaký případ.
+35|Každý z vás bude hrát jednu z postav, které jsou do něj zapletené.
+36|Říkáme sice „hrát“, ale nečeká vás nic složitého, nemusíte se do postavy dokonale převtělit!
+37|Hrajte tak, jak je vám to příjemné. Co bych dělal nebo dělala já, být touto postavou?
+38|Budeme rádi, když si hru užijete takhle zlehka.
+39|Detektivní hru tohoto typu si navíc můžete zahrát jen jednou za život.
+40|Abyste si ji užili co nejvíc, máme pro vás pár upozornění.
+41|・Zaprvé: pokud možno se vyhýbejte „meta“ poznámkám.
+42|Co znamená meta? Jednoduše řečeno „vyvozovat závěry z něčeho jiného než z informací, které se objevují v příběhu“.
+43|Například: „Pořád se vyptáváš vypravěče, takže pachatel jsi ty!“ nebo „Čteš kartu postavy moc dlouho, takže pachatel jsi ty!“
+44|Tedy když někoho odsoudíte na základě podobných úvah.
+45|Že vás něco takového napadne, tomu se nedá zabránit. Když to ale ostatním předložíte jako dedukci, pokazíte zábavu, takže si to pokud možno nechte pro sebe.
+46|Nečtěte také nahlas doslova to, co máte napsané na kartě postavy.
+47|Co stojí na kartě postavy, to jsou vaše vzpomínky.
+48|Místo „Tady to mám napsané!“ se to snažte ostatním povědět co nejvíc vlastními slovy.
+49|・Zadruhé: nenechte se unést emocemi.
+50|V detektivní hře se občas musí lhát, takže nutně přijdou chvíle, kdy budete podezírat druhé nebo budou druzí podezírat vás.
+51|Mějte na paměti, že je to jen součást hry, a snažte se nekřičet, neobořovat se na ostatní, neodmítat je bez rozmyslu a nedělat nic, co by jim bylo nepříjemné.
+52|I když zvýšíte hlas jen v rámci role, ostatní nepoznají, jestli to hrajete.
+53|Bude ohleduplné je předem upozornit: „Teď budu křičet, ale jen to hraju!“
+54|・A nakonec: bavte se.
+55|Žádné meta poznámky! Žádné emoce! Seznam samých zákazů možná působí upjatě, ale jsou to všechno jen rady, jak si hru užít.
+56|Možná budete stát proti sobě, podezírat druhé nebo být sami v podezření. Možná se za sebou ohlédnete a řeknete si: „To jsem zpackal!“
+57|V detektivní hře ale nic jako neúspěch neexistuje.
+58|To všechno dohromady tvoří „jeden příběh“, který vytváříte společně, který se stane jen jednou a který není jako žádný jiný.
+59|Tvoříte spolu jeden příběh, tak si ho společně užijte!
+60|Úvod
+61|[Pravidla]
+62|Toto jsou pravidla detektivní hry „Malice iluzí“.
+63|V zásadě stačí řídit se pokyny na jednotlivých stránkách a hra půjde bez potíží.
+64|Všichni smíte libovolně lhát, ale zbytečným lžím se vyhněte.
+65|Doporučujeme také vcítit se do své postavy. Hru si pak užijete ještě víc.
+66|Možná máte další otázky, ale jak se hraje, pochopíte během hry. Užijte si tento neopakovatelný příběh.
+67|Nyní si prosím všichni ještě jednou ověřte, kterou postavu jste si vybrali, otevřete si kartu své postavy – hlavně si ji s žádnou nespleťte – a pečlivě si ji přečtěte.
+68|Karty postav se otevírají v malém samostatném okně. Můžete si je otevřít i na jiné kartě prohlížeče. Ke své kartě se můžete kdykoli a kolikrát chcete vrátit.
+69|Až kartu své postavy dočtete, vraťte se sem.
+70|Čtení zabere asi 5 minut.
+71|Až dočtou všichni, přejděte dál tlačítkem „Pokračovat“ dole.
+72|Karta postavy „Hare“
+73|Karta postavy „Taiyo“
+74|Karta postavy „Yuki“
+75|Karta postavy „Hoshino“
+76|Kapitola 1: Hare
+77|„Hare“
+78|Karta postavy
+79|Pokud jste si jistí, že jste Hare, posuňte se dolů.
+80|„Hare“
+81|Jsem Hare a je mi 11 let. V téhle nemocnici jsem prý nejstarší.
+82|Bývalo tu i hodně dětí v mém věku, ale všechny už propustili domů.
+83|Se třemi dětmi z mého pokoje, s Yuki, Hoshino a Taiyo, jsme spolu už celé roky.
+84|Yuki je holka o rok mladší než já. Učí se výborně, a i když je mladší, má lepší hodnocení než já.
+85|Hoshino i Taiyo je 9 let. Od dvou dětí o 2 roky mladších se v hodnocení přece jen porazit nenechám.
+86|Zato mají oba šikovné ruce a z papírků, které tu dostáváme, skládají neuvěřitelně jemné věci.
+87|...Mám jedno tajemství, o kterém nikdo neví. Na nádvoří se tajně scházím s Pegasem.
+88|Pegas je zvíře podobné koni, má bílá křídla a roh. Asi před 3 lety ležel na nádvoří bez sil a já mu pomohl.
+89|Když jsem pak býval na nádvoří sám, občas za mnou z nebe přiletěl.
+90|Čím dál častěji se i v noci vykrádám z pokoje a chodím za ním na nádvoří.
+91|Povídat si s Pegasem samozřejmě nemůžu. Mám ale takový pocit, že kdybych o něm někomu řekl, už by za mnou nepřiletěl, a tak to celou dobu tajím.
+92|Dospělí se na nás všichni dívají chladnýma očima, jako stroje.
+93|Jen jedna dospělá byla jiná. Paní učitelka Mari Sumizora (炭空マリ), která nás má na starosti.
+94|Na rozdíl od ostatních dospělých se hned zlobí, sotva něco provedeme: „Tohle se přece nedělá!“
+95|Náhodou jsem v anglickém slovníku narazil na slovo „malice“. Prý znamená zlou vůli.
+96|Všichni čtyři jsme se tomu zasmáli: „To je přece paní učitelka Sumizora, ta se zlobí pořád!“
+97|A pak jsme jí podle řady „Mari Sumizora → Mari-Su → Malice“ začali říkat paní učitelka Malice.
+98|Když jí tak řekneme do očí, pokaždé se rozzlobí.
+99|Asi tak před týdnem za mnou Pegas přestal létat.
+100|Nikdy předtím se to nestalo. Přihodilo se mu něco?
+101|Jestli má Pegas potíže, chci mu pomoct. I kdybych ho už nikdy neměl vidět.
+102|...Poradím se s ostatními. Yuki, Hoshino a Taiyo mi určitě pomůžou.
+103|(Cíl)
+104|Zjisti, proč Pegas zmizel.
+105|[Osobní informace]
+106|・Průvodce „O nemocnici“
+107|Nová kniha. Píše se v ní o této nemocnici.
+108|„Nemocnice založená pro děti, které v útlém věku přišly o rodiče. Léčbu zde dostanou i děti bez peněz.“
+109|・Obrázková kniha „Dívka a kouzla“
+110|Stará a zašlá obrázková kniha. Myslím, že jsme ji jako malí četli všichni čtyři spolu. Je o dívce, která toužila být mágem.
+111|Mág se může naučit jen jediné kouzlo. Příběh líčí, jak dívka váhá, které si vybrat.
+112|Kapitola 1: Taiyo
+113|„Taiyo“
+114|Pokud jste si jistí, že jste Taiyo, posuňte se dolů.
+115|Já jsem Taiyo a je mi 9! Hoshino je stejně stará, ale já jsem se narodil o 2 měsíce dřív, takže nejmladší je ona.
+116|Bývala tu i spousta dětí v našem věku, ale všechny už pustili domů.
+117|S těma třema z pokoje, s Hare, Yuki a Hoshino, jsme spolu už od narození.
+118|Hare je nejstarší, je mu 11. Je jako můj brácha. Je hodnej, chytrej, a když si nevím rady, vždycky mi pomůže.
+119|Yuki je 10. Je fakt strašně hezká a k tomu génius, v hodnocení je vždycky první. Hoshino by si z ní mohla vzít příklad.
+120|S Hoshino jsme stejně staří... teda já jsem starší, že jo? Ale na roky jsme na tom stejně, tak si spolu často hrajeme.
+121|Má šikovný ruce, a když spolu skládáme origami, vždycky přijde s něčím naprosto úžasným.
+122|Já taky hrozně rád něco vyrábím, takže mě to s Hoshino baví. ...Ne že by se mi líbila nebo tak něco, jasný?
+123|...Hare poslední dobou něco trápí. Občas kouká na nebe a vzdychá.
+124|Stalo se něco? Jestli ti můžu nějak pomoct, jsem tu pro tebe kdykoli!
+125|Dospělí se na nás všichni dívají chladnýma očima, jako stroje. Už jsem si teda zvyknul.
+126|Ale jedna dospělá je divná. Paní učitelka Mari Sumizora (隅空マリ), která nás má na starosti.
+127|Na rozdíl od ostatních dospělých na nás hned vyjede, sotva něco provedeme: „Tohle se přece nedělá!“
+128|Hare nám řekl: „Ve slovníku angličtiny jsem narazil na slovo ‚malice‘. Prý znamená zlou vůli.“
+129|Všichni čtyři jsme se tomu zasmáli: „To je přece paní učitelka Sumizora, ta se zlobí pořád!“ A pak jsme jí podle řady „Mari Sumizora → Mari-Su → Malice“ začali říkat paní učitelka Malice.
+130|Když jí tak řekneme do očí, schytáme to teda ještě víc.
+131|— Jednou za námi třemi přišel Hare, tvářil se smutně a chtěl se poradit.
+132|„Víte, něco jsem vám všem tajil.“
+133|Co to asi bude? Souvisí to s tím, co ho poslední dobou trápí?
+134|„Na nádvoří jsem se tajně scházel s Pegasem. Jenže poslední dobou přestal létat... Jestli má Pegas potíže, chci mu pomoct. Chci vědět, co se stalo. Pomůžete mi?“
+135|Moc tomu nerozumím, ale když má Hare trápení, tak mu přece pomůžu!
+136|Nech to na mně!
+137|(Cíl)
+138|Zjisti, proč Pegas zmizel.
+139|・Knihovna: Dějiny architektury
+140|„Každá budova je postavena podle dokonalých výpočtů. Je zajímavé přemýšlet, proč má právě takovou podobu.
+141|V místnosti, která je postavena obzvlášť bytelně, se nejspíš něco skrývá.“
+142|・Obrázková kniha „Chlapec a okřídlený kůň“
+143|Stará a zašlá obrázková kniha. Myslím, že jsme ji jako malí četli všichni čtyři spolu. Je o chlapci, který pomůže zraněnému Pegasovi a spřátelí se s ním.
+144|O té scéně, jak letí na Pegasovi širou oblohou, jsme snili všichni.
+145|Kapitola 1: Yuki
+146|„Yuki“
+147|Pokud jste si jistí, že jste Yuki, posuňte se dolů.
+148|Jsem Yuki a je mi 10. V téhle nemocnici patřím k těm, co jsou tu nejdéle.
+149|Bývalo tu i hodně dětí v mém věku, ale všechny už propustili domů.
+150|Se třemi dětmi z mého pokoje, s Hare, Hoshino a Taiyo, jsme spolu už celé roky.
+151|Hare je hodný kluk, o rok starší než já. Když mám potíže, vždycky mi pomůže.
+152|Hoshino i Taiyo je 9 let. Mají oba šikovné ruce a z papírků, které tu dostáváme, skládají neuvěřitelně jemné věci. Třeba budou jednou něco vyrábět?
+153|Mně jde jenom učení. V hodnocení jsem vždycky první, ale jinak nemám na nic talent.
+154|...Hare se poslední dobou chová divně. V noci se třeba sám vykrádá z pokoje.
+155|Jenže Hare mi nic neřekl a ptát se první mi připadá trapné, tak dělám, že jsem si ničeho nevšimla.
+156|Hare mi vždycky pomáhá. Jestli má potíže on, chci mu taky pomoct.
+157|Jenže se zdá, že ho to nějak těší, takže potíže asi nemá.
+158|Dospělí se na nás všichni dívají chladnýma očima, jako stroje.
+159|Jen jedna dospělá byla jiná. Paní učitelka Mari Sumizora (住空マリ), která nás má na starosti.
+160|Na rozdíl od ostatních dospělých se hned zlobí, sotva něco provedeme: „Tohle se přece nedělá!“
+161|Hare nám řekl: „Náhodou jsem ve slovníku angličtiny narazil na slovo ‚malice‘. Prý znamená zlou vůli.“
+162|Všichni čtyři jsme se tomu zasmáli: „To je přece paní učitelka Sumizora, ta se zlobí pořád!“ A pak jsme jí podle řady „Mari Sumizora → Mari-Su → Malice“ začali říkat paní učitelka Malice.
+163|Když jí tak řekneme do očí, pokaždé se rozzlobí. Rozzlobená paní učitelka Malice nahání strach, ale svýma krásnýma černýma očima se nám dívá přímo do tváře.
+164|— Jednou za námi třemi přišel Hare, tvářil se smutně a chtěl se poradit.
+165|Už jsem to věděla, ale poslouchala jsem ho, jako bych nevěděla nic.
+166|Hare se zase jako vždycky snažil někomu pomoct. Hare vždycky pomáhá mně, a tak chci pomoct já jemu.
+167|Jasně že ti pomůžu.
+168|・Lístek „Fénix“
+169|Starý a zašlý lístek. Když jsem v knihovně otevřela knihu, byl v ní založený.
+170|„Fénix najednou zmizel. Má to nějakou příčinu? Zkusím to zjistit.“
+171|Na lístku bylo napsáno „Yuu“. Tak se jmenovalo dítě, které propustili před 4 lety.
+172|・Lékařská kniha „Léčba bájných tvorů“
+173|Nová lékařská kniha. Popisuje, jak léčit nejrůznější zvířata. Když jsem nalistovala stránku o Pegasovi, něco tam o něm stálo.
+174|„Pegas netrpí nemocemi. Má také velkou schopnost hojení a většinu zranění si zahojí v mžiku, takže léčbu nepotřebuje.“
+175|Kapitola 1: Hoshino
+176|„Hoshino“
+177|Pokud jste si jistí, že jste Hoshino, posuňte se dolů.
+178|Jmenuji se Hoshino a je mi 9 let. Jsem v nemocnici nejmladší.
+179|Bývalo tu i hodně dětí v mém věku, ale všechny už propustili domů. Je mi po nich smutno.
+180|Se třemi dětmi z mého pokoje, s Hare, Yuki a Taiyo, jsme pořád spolu.
+181|Hare je nejstarší, je mu 11. Je hodný a dá se na něj spolehnout, jako na staršího bratra.
+182|Yuki je 10 a je jako starší sestra. Je nesmírně chytrá a v hodnocení je vždycky první.
+183|Ve srovnání s nimi je Taiyo ještě úplné dítě. Je mu taky 9 a dělí nás jen pár měsíců, a přesto se přede mnou vytahuje, že je starší.
+184|Má ale šikovné ruce a skládá se mnou origami. Samozřejmě má i spoustu dobrých stránek.
+185|...Hare se poslední dobou chová zvláštně. Pořád je zamyšlený a dívá se jen na oblohu.
+186|Možná se mu těžko spoléhá na mě, protože jsem mladší. Ale Hare, Yuki a Taiyo jsou se mnou od narození a jsou pro mě jako rodina.
+187|Jestli má potíže, chci mu pomoct.
+188|Dospělí se na nás všichni dívají chladnýma očima, jako stroje.
+189|Jen jedna dospělá je jiná. Paní učitelka Mari Sumizora (澄空マリ), která nás má na starosti.
+190|Na rozdíl od ostatních dospělých se hned zlobí, sotva něco provedeme: „Tohle se přece nedělá!“
+191|Hare nám řekl: „Ve slovníku angličtiny jsem narazil na slovo ‚malice‘. Prý znamená zlou vůli.“
+192|Všichni čtyři jsme se tomu zasmáli: „To je přece paní učitelka Sumizora, ta se zlobí pořád!“ A pak jsme jí podle řady „Mari Sumizora → Mari-Su → Malice“ začali říkat paní učitelka Malice.
+193|Když jí tak řekneme do očí, pokaždé se rozzlobí.
+194|Něco jsem už tušila, ale bylo mi těžké se zeptat, a tak jsem měla upřímnou radost, že se nám svěřil.
+195|Samozřejmě že chci pomoct, když má kdokoli z nás potíže. To se rozumí samo sebou.
+196|・Obrázková kniha „Přání a kámen mudrců“
+197|Stará a zašlá obrázková kniha. Myslím, že jsme ji jako malí četli všichni čtyři spolu.
+198|Je to příběh o kameni mudrců, který prý splní jakékoli přání.
+199|Příběh, který mistrně zachycuje nejrůznější přání i to, k čemu nakonec vedou, a krásné i ošklivé stránky lidí.
+200|・Atlas „Atlas bájných tvorů“
+201|Nový atlas. Jsou v něm nejrůznější zvířata. Když jsem nalistovala stránku o Pegasovi, něco tam o něm stálo.
+202|„Pegas je tvor s krátkým životem, dožívá se asi 3 let. Aby se o jeho smrti nedozvěděl ten, komu otevřel své srdce, mívá ve zvyku odletět na místo, kde ho nikdo neuvidí, a tam tiše usnout.“
+203|Kapitola 1 „Hare a Pegas“
+204|Kapitola 1 „Hare a Pegas“
+205|— 6. července 2035. Časné ráno.
+206|V nemocnici, do které svítilo ranní slunce, se probudily čtyři děti. Hare začal mluvit trochu vážněji než obvykle.
+207|{„Pegasovi se možná něco stalo. Co mám dělat?“}
+208|Když měl Hare potíže, samozřejmě mu chtěli pomoct.
+209|Jenže všichni čtyři vyrůstali v nemocnici od narození a o Pegasech nevěděli skoro nic.
+210|Naštěstí byla v nemocnici knihovna a v ní nejrůznější knihy.
+211|Pojďme se o Pegasovi něco dozvědět a najít příčinu.
+212|V kapitole 1 si můžete číst knihy v knihovně.
+213|Knihy, které si každý z vás v knihovně přečetl, najdete v oddílu označeném [Osobní informace].
+214|Kapitola 1 slouží jako nácvik. Pokuste se vyměnit si úplně všechny informace a procvičte se v mluvení.
+215|V kapitole 1 je možná jen společná porada (mluví spolu všichni). Proberte, co se Pegasovi stalo.
+216|Kapitola 1 právě začíná. Máte 7 minut.
+217|...Až 7 minut uplyne, pokračujte dál.
+218|{„No tak! Co tu děláte?! Do knihovny se bez dovolení nesmí!“}
+219|— To byl hlas paní učitelky Malice!
+220|Všichni čtyři se vyděšeně pokusili utéct, ale samozřejmě nebylo kam a hned je našla.
+221|{Hare: „Paní učitelko Ma... Mari! Omlouvám se, to já jsem je poprosil, ať mi pomůžou. Oni za nic nemůžou!“}
+222|Hare sklonil hlavu a omluvil se.
+223|{Yuki: „Paní učitelko Ma... Mari. Hare měl potíže a já mu chtěla pomoct. Do knihovny jsem bez dovolení vešla taky, jsem na tom stejně jako on.“}
+224|I Yuki se upřímně omluvila.
+225|{Hoshino: „Paní učitelko Ma... Mari. Vynadat nám můžete potom, ale prosím, vyslechněte Hare. Moc vás prosím.“}
+226|I Hoshino se narovnala a sklonila hlavu.
+227|{Taiyo: „Paní učitelko Malice... teda ne, Mari!! Já vás taky prosím!! Hare má potíže!“}
+228|Taiyo sepjal ruce a úpěnlivě prosil.
+229|Při pohledu na ně se paní učitelka Malice trochu pousmála, a jako by to chtěla zakrýt, promluvila.
+230|{„Jaká Malice?! Později mi napíšete omluvný dopis, ano? ...Ale nejdřív si poslechneme, co nám Hare poví.“}
+231|Že Pegas zmizel. Že se Pegasové nezraní ani neonemocní. Že od chvíle, kdy Hare Pegase poprvé potkal, uplynuly asi 3 roky... Že se Pegas dožívá asi 3 let a umírá v tichosti, aby se to nikdo nedozvěděl.
+232|Z toho, co všichni čtyři v knihovně zjistili, už odpověď znali.
+233|Jenže si ji nechtěli připustit. Věřili, že paní učitelka Malice jim dá nějakou hezčí, a tak se jí zeptali.
+234|Paní učitelka Malice tiše zavrtěla hlavou a řekla Hare: {„Uděláme Pegasovi hrob, ano?“}
+235|Hare je chytrý, takže samozřejmě pochopil, co tím paní učitelka Malice myslí. Nic ale neodpověděl a utekl.
+236|Kapitola 2 „Yuki a poslední kouzlo“
+237|Kapitola 2 „Yuki a poslední kouzlo“
+238|V kapitole 2 dostanete další karty postav.
+239|Otevřete si kartu své postavy a pečlivě si ji přečtěte.
+240|Karty postav se otevírají v malém samostatném okně. Můžete si je otevřít i na jiné kartě prohlížeče. Ke své kartě se můžete kdykoli a kolikrát chcete vrátit.
+241|Kapitola 2: Hare
+242|Přemohly mě city, vyběhl jsem z knihovny a vrátil se do pokoje. Trochu jsem si poplakal a pomalu se uklidnil.
+243|Všichni se vrátili do pokoje. „Promiňte mi to předtím,“ řekl jsem a snažil se usmívat jako obvykle.
+244|Za chvíli pro nás přišel dospělý v bílém plášti.
+245|„Je čas,“ řekl chladně a my se přesunuli do studovny. Jako vždycky jsme se učili v místnosti obklopené sklem, pod dohledem dospělých v bílých pláštích. Takhle žijeme odjakživa a pro nás je to „normální“.
+246|Není to tu zrovna příjemné, ale učení samo o sobě mi nevadí.
+247|Paní učitelka Malice je přísná a často se zlobí, ale na rozdíl od ostatních dospělých se na nás nedívá chladnýma očima zpoza skla.
+248|Jedná s námi jako s lidmi, jako se sobě rovnými.
+249|— Další obyčejný den se chýlil ke konci.
+250|Všichni čtyři z pokoje si rozumíme a jsme jako opravdová rodina.
+251|Noc ztichla. Nemohl jsem usnout, a tak jsem se potichu vykradl z pokoje.
+252|...Pegas se dožil konce svého života a umřel.
+253|To jsem chápal a nemohl jsem ostatním dělat další starosti. Chtěl jsem se ale naposledy podívat na noční oblohu a rozloučit se. Šel jsem na nádvoří a zamyšleně se zadíval na nebe.
+254|„Hare, jsi v pořádku?“
+255|Nečekaně se ozval hlas. Otočil jsem se a stála tam Yuki.
+256|„Jo, děkuju, Yuki. Už je mi dobře.“
+257|Tak přece jen jsem jí dělal starosti. Řekl jsem to s tím nejlepším úsměvem, jaký jsem svedl.
+258|— Yuki vstala, jako by se k něčemu odhodlala. Podívala se mi zpříma do očí a promluvila.
+259|„...Hare, celou dobu jsem to tajila, ale já ve skutečnosti umím kouzlit.“
+260|Kouzlit? Slyšel jsem o tom, ale opravdu? Chtěl jsem se zeptat, ale Yuki mě přerušila.
+261|„Je to kouzlo, díky kterému si můžeš jen jednou promluvit s mrtvým člověkem nebo zvířetem. Ve světě venku prý mágy pronásledují, a tak mi dospělí říkali, že to nesmím nikomu prozradit. Ale když jsem viděla, jak se trápíš, nevydržela jsem to...“
+262|Yuki se tvářila vážně a já jejím slovům chtěl věřit.
+263|Jestli si můžu s Pegasem ještě jednou promluvit, chci mu říct „děkuju“.
+264|Yuki pronesla něco jako zaklínadlo.
+265|...Opakovala ho pořád dokola, ale nic se nestalo.
+266|„...To už stačí, Yuki.“
+267|Yuki za nic nemůže, já vím. Chtěla mě utěšit. Jenže tu lež jsem jí nedokázal odpustit.
+268|Zlostně jsem se na ni podíval a odešel z nádvoří.
+269|Na chodbě z nějakého důvodu byli Hoshino a Taiyo, ale vůbec jsem neměl náladu s nimi mluvit, a tak jsem se vrátil rovnou do pokoje.
+270|Kapitola 2: Yuki
+271|Hare vyběhl z knihovny. Je přece nejstarší. Určitě nechtěl, aby ostatní viděli, jak pláče.
+272|Když jsme se po chvíli vrátili do pokoje, Hare se usmíval jako vždycky. „Promiňte mi to předtím.“
+273|Za chvíli pro nás přišel dospělý v bílém plášti.
+274|„Je čas,“ řekl chladně a my se přesunuli do studovny. Jako vždycky jsme se učili v místnosti obklopené sklem, pod dohledem dospělých v bílých pláštích. Takhle žijeme odjakživa a pro nás je to „normální“.
+275|Chladných pohledů dospělých mám ale samozřejmě dost a chtěla jsem vědět, proč jedině nás domů nepropustí.
+276|Ať se na to paní učitelky Malice zeptám kolikrát chci, jen se tváří provinile a nic mi neřekne.
+277|Učení mi jde, a tak ho mám ráda, ale tohle prostředí si oblíbit nedokážu.
+278|— Přišla noc a další obyčejný den se chýlil ke konci.
+279|Když si před spaním všichni čtyři povídáme, jsem opravdu šťastná.
+280|Pozdě v noci se Hare potichu vykradl z pokoje.
+281|...Že se s Hare něco děje, jsem tak nějak tušila.
+282|Když jsem přišla na nádvoří, Hare se díval na noční oblohu.
+283|Oslovila jsem ho, překvapeně se na mě podíval a hned se mu tvář zjemnila.
+284|Viděla jsem, jak smutně se usmívá, a rozhodla jsem se.
+285|— Použiju kouzlo.
+286|Když to Hare slyšel, chtěl se na něco zeptat, ale já ho přerušila a mluvila dál.
+287|„Je to kouzlo, díky kterému si můžeš jen jednou promluvit s mrtvým člověkem nebo zvířetem. Ve světě venku prý mágy pronásledují, a tak mi dospělí říkali, že to nesmím nikomu prozradit. Ale když jsem viděla, jak se trápíš, nevydržela jsem to...
+288|Kdysi jsem tohle kouzlo použila a jednou jsem si promluvila se svou mrtvou maminkou.“
+289|Pronesla jsem zaklínadlo.
+290|...Pegasova duše se neobjevila. Proč?!
+291|Opakovala jsem ho pořád dokola, ale nic se nestalo.
+292|Hare se na mě zlostně podíval a odešel z nádvoří.
+293|Proč se na mě tak díváš? Věř mi, Hare, opravdu jsem uměla kouzlit, nelhala jsem ti.
+294|Chtěla jsem se rychle rozběhnout za ním, ale na chodbě mě oslovili Hoshino a Taiyo.
+295|Co tu ti dva v takovou hodinu dělají?
+296|Silnější než tahle otázka byl ale strach, že mě teď Hare nemá rád, a tak jsem se rozhodla, že jim povím, co se na nádvoří stalo.
+297|Kapitola 2: Taiyo
+298|Hare vyběhl z knihovny. Protože Pegas umřel... Chlap nechce, aby ho holky viděly brečet, to chápu!
+299|Když jsme se po chvíli vrátili do pokoje, Hare se usmál, jako by se nic nestalo. „Promiňte mi to předtím.“
+300|Za chvíli pro nás přišel dospělý v bílém plášti.
+301|„Je čas,“ řekl bezvýrazně a my se přesunuli do studovny. Učili jsme se v místnosti obklopené sklem, pod dohledem dospělých v bílých pláštích. Takhle žijeme odjakživa a pro nás je to „normální“.
+302|Učení mi zas tak nejde, a když na mě někdo pořád kouká, unavuje mě to.
+303|Jenom paní učitelka Malice na nás takhle nekouká. Je přísná, ale... je to dobrá učitelka.
+304|Když si před spaním všichni čtyři v postelích povídáme, je to nejlepší. Pak jsem pomalu usnul.
+305|„...Taiyo, Taiyo!!“
+306|Zdál se mi takovej nepříjemnej sen. Uslyšel jsem hlas Hoshino. Pootevřel jsem oči a ona se mnou třásla.
+307|Nebe za oknem bylo úplně černý, takže mi došlo, že je pořád hluboká noc.
+308|„Co je... v tuhle hodinu?“ zeptal jsem se a Hoshino mi řekla, že Hare a Yuki nejsou v pokoji.
+309|Vzpomněl jsem si na ten sen. Zdálo se mi, že zmizel náš poklad, „kámen mudrců“, kterej s Hoshino tajně schováváme.
+310|„Nešli náhodou vzít náš schovanej ‚kámen mudrců‘?!“
+311|Byl jsem rozespalej a vyletělo to ze mě. Když se nad tím zamyslím v klidu, Hare a Yuki by přece nikdy nic neukradli.
+312|Hoshino moje slova asi taky znepokojila, a tak jsme se vydali na nádvoří.
+313|Šli jsme tmavou chodbou k nádvoří, když proti nám někdo přiběhl.
+314|Byl to Hare. Beze slova nás minul a vrátil se do pokoje.
+315|Vypadal nějak naštvaně, což u něj není zvykem. Zmateně jsem přemýšlel, co se stalo, a vtom z nádvoří vyšla i Yuki.
+316|„Hare mě teď možná nemá rád... Já nelžu, chci, abyste mi věřili.
+317|Chci, abyste mi to pomohli dokázat.“
+318|Yuki měla slzy v očích a řekla nám to hlasem, jako by se měla každou chvíli rozplakat.
+319|Že by Hare rozbrečel holku, to si vůbec neumím představit.
+320|Vždyť mně pořád vtlouká do hlavy, že na holky musím být hodnej.
+321|Co se stalo?
+322|S Hoshino jsme chvilku počkali, až se Yuki uklidní, a pak jsme si ji vyslechli.
+323|Protože nechci vidět, jak se Hare s Yuki hádají.
+324|Kapitola 2: Hoshino
+325|Hare vyběhl z knihovny. Dozvěděl se totiž, že jeho přítel Pegas zemřel.
+326|Když jsme se po chvíli vrátili do pokoje, Hare se usmál, jako by se nic nestalo. „Promiňte mi to předtím.“
+327|Za chvíli pro nás přišel dospělý v bílém plášti.
+328|„Je čas,“ řekl bezvýrazně a my jsme se přesunuli do studovny. Učili jsme se v místnosti obklopené sklem, pod dohledem dospělých v bílých pláštích. Takhle žijeme odjakživa a pro nás je to „normální“.
+329|I mě takové normální dny unavují. Jestli mě přesto těšily, bylo to proto, že jsou tu se mnou ostatní.
+330|A také proto, že i mezi dospělými byla paní učitelka Malice, která se s námi zlobí i směje jako rovná s rovnými.
+331|Moc ráda také něco vyrábím s Taiyo, a vlastně spolu máme i jedno tajemství.
+332|Když si před spaním všichni čtyři v postelích povídáme, jsem šťastná.
+333|Ten den jsem měla z nějakého důvodu neblahé tušení a pozdě v noci jsem se probudila.
+334|Podívala jsem se na postele a Hare s Yuki tam nebyli. Napadlo mě, že je půjdu hledat, ale jít sama jsem se trochu bála, a tak jsem vzbudila Taiyo.
+335|„Co je... v tuhle hodinu?“ Taiyo byl zprvu mrzutý, ale když jsem mu vysvětlila, co se děje, vstal.
+336|Řekl to Taiyo celý vyplašený.
+337|To přece ne. Hare a Yuki by nám náš poklad nikdy neukradli.
+338|Jenže když to řekl, nedalo mi to, a tak jsem s Taiyo vyšla z pokoje zkontrolovat kámen mudrců, který jsme zakopali na nádvoří.
+339|...Protože to je tajemství, které máme jen já a Taiyo.
+340|Šli jsme tmavou chodbou k nádvoří, když proti nám někdo přiběhl. Byl to Hare, proběhl kolem nás a vrátil se do pokoje.
+341|Hare vypadal rozzlobeně. Zmateně jsem přemýšlela, co se stalo, a vtom z nádvoří vyšla Yuki.
+342|„Hare mě teď možná nemá rád... Já nelžu, chci, abyste mi to pomohli dokázat.“
+343|Yuki nám to řekla hlasem, jako by se měla každou chvíli rozplakat.
+344|S Taiyo jsme chvilku počkali, až se Yuki uklidní, a pak jsme si ji vyslechli.

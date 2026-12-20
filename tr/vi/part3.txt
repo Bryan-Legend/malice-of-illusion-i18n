@@ -1,0 +1,364 @@
+# Vietnamese translation, part 3 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | Vietnamese text
+#
+#
+#
+#
+#
+#
+#
+625|Phòng tư liệu 1
+626|Cửa phòng tư liệu không khóa.
+627|Phòng tư liệu đã bị ai đó lục tung.
+628|Có một mảnh ghi chú rơi ở đó.
+629|“Mari Sumizora đã lấy trộm tài liệu rồi bỏ trốn.
+630|…Có thể còn những thiệt hại khác.”
+631|Phòng nhân viên 1
+632|Cửa phòng nhân viên không khóa.
+633|Bên trong không có ai nên bạn lén vào.
+634|Có một kệ để đồ.
+635|Trên đó có nhiều dụng cụ như xẻng, búa, xà beng.
+636|…Hình như cái xẻng hơi bẩn.
+637|Phía trong phòng nhân viên cũng có một cánh cửa, nhưng đã khóa.
+638|Thư viện
+639|Có một cuốn sách tra cứu đá quý mới.
+640|Bạn mở trang về Hòn đá Triết gia.
+641|Viên đá tỏa sáng rực rỡ được gọi là Hòn đá Triết gia.
+642|Chỉ có thể tạo ra khi một nghệ nhân bậc nhất làm nên kỳ tích.
+643|Chuyện nó biến mọi điều ước thành hiện thực chỉ là cổ tích, nhưng Hòn đá Triết gia có giá trị cao như một loại đá quý và được mua bán với giá rất lớn.
+644|Bán đi sẽ có đủ tiền để sống sung sướng cả đời.
+645|Phòng tư liệu 2
+646|Phòng tư liệu đã bị ai đó lục tung.
+647|Trên kệ có sơ đồ bệnh viện.
+648|Có vẻ bệnh viện có tầng hầm.
+649|Không rõ lối xuống từ đâu.
+650|Phòng nhân viên 2
+651|Có một cuốn sổ chấm công.
+652|Ngày 6 tháng 7, có vẻ chỉ có hai nhân viên đi làm là “Kazu Honda” và “Mari Sumizora”.
+653|Kazu Honda có lẽ là người lớn mặc áo blouse trắng có mặt hôm qua.
+654|Đúng là trên bảng tên trước ngực người đó có ghi “Kazu Honda”.
+655|Phòng nhân viên 3
+656|Trên bàn có một tờ giấy mới đề “Báo cáo điều tra”.
+657|“Về Mari Sumizora: Dạo này đồ đạc trong phòng nhân viên hay bị mất.
+658|Sau khi thuê thám tử điều tra về Mari Sumizora, được biết có vẻ cô ta đang gánh một khoản nợ lớn.”
+659|Phòng nhân viên 4
+660|Có rất nhiều màn hình, chỉ một cái đang bật.
+661|Màn hình đang chiếu hình ảnh từ camera giám sát.
+662|Nó quay phòng bệnh, và bạn xem được cả đoạn ghi hình ngày 6 tháng 7.
+663|Từ 12 giờ đến 17 giờ ngày 6 tháng 7, có vẻ Hoshino không hề ra khỏi phòng bệnh.
+664|Khi 4 đứa trẻ đang nói chuyện trong phòng bệnh, cánh cửa mở ra.
+665|Một người lớn mặc áo blouse trắng… là Kazu Honda.
+666|{“Mari Sumizora đã lấy trộm tài liệu của bệnh viện cùng nhiều thứ khác rồi bỏ trốn.”}
+667|{“Cô ta có nhiều hành động đáng ngờ nên tôi đã điều tra, nhưng cô ta ra tay trước khi tôi kịp đưa bằng chứng ra.”}
+668|{“Vụ Hòn đá Triết gia chắc chắn cũng do Mari Sumizora làm.”}
+669|Ông ta nói ra từng lời đều đều, không chút cảm xúc. 4 đứa trẻ nghe mà tâm trí để tận đâu.
+670|Nói xong, người đàn ông mặc áo blouse trắng rời khỏi phòng bệnh.
+671|Cô Malice đã lấy trộm Hòn đá Triết gia.
+672|Những chứng cứ tìm thấy trong bệnh viện, cùng việc cô Malice ngày nào cũng ở bên bỗng nhiên biến mất, là quá đủ để chúng tin vào những lời ấy.
+673|Pegasus của Hare biến mất, Yuki không dùng được phép thuật nữa, Hòn đá Triết gia của Taiyo và Hoshino bị lấy trộm, …và rồi đến cả cô Malice cũng biến mất.
+674|Hôm đó, 4 đứa trẻ chìm vào giấc ngủ mà không nói với nhau một lời.
+675|Lạch cạch lạch cạch.
+676|Trong phòng nhân viên, người đàn ông mặc áo blouse trắng đang gõ bàn phím dưới ánh sáng của màn hình.
+677|Trên vô số màn hình là hình ảnh mọi ngóc ngách trong bệnh viện từ camera giám sát.
+678|Đối tượng thí nghiệm số 028 “Hare”
+679|Ảo ảnh về Pegasus biến mất.
+680|Đã chuẩn bị nhiều tài liệu trong thư viện và thành công khiến đối tượng tin rằng Pegasus chết vì hết tuổi thọ.
+681|Ngày 6 tháng 7. Thoát khỏi ảo ảnh an toàn.
+682|Đối tượng thí nghiệm số 055 “Yuki”
+683|Mang ảo ảnh rằng mình dùng được phép thuật. Đã tìm cách để đối tượng không bao giờ dùng lại nhưng thất bại.
+684|Chuyển sang phương án B. Kế hoạch tiến triển suôn sẻ, thành công khiến đối tượng tin rằng pháp sư đến 10 tuổi sẽ không dùng được phép thuật nữa.
+685|Đối tượng thí nghiệm số 099 “Hoshino”, đối tượng thí nghiệm số 100 “Taiyo”
+686|Mang ảo ảnh chung. Tạo ra một vật hư cấu gọi là Hòn đá Triết gia.
+687|Ảo ảnh chung dễ nảy sinh mâu thuẫn trong lời kể; trước nay mọi đối tượng mang ảo ảnh chung đều thoát ảo ảnh thất bại.
+688|Thành công khiến các đối tượng tin rằng Hòn đá Triết gia đã bị Mari Sumizora lấy trộm.
+689|Ngày 7 tháng 7. Thoát khỏi ảo ảnh an toàn.
+690|Gõ xong, người đàn ông mặc áo blouse trắng thở ra một hơi dài rồi ngả người xuống ghế.
+691|—Ngay khoảnh khắc sau đó, một tiếng nổ vang lên.
+692|Đi đến chương cuối →
+693|Chương cuối “Những đứa trẻ và ảo ảnh”
+694|Chương cuối “Những đứa trẻ và ảo ảnh”
+695|Tiếng nổ và cơn rung chuyển bất ngờ khiến các bạn bật dậy.
+696|Không biết chuyện gì đã xảy ra, 4 đứa trẻ lao ra hành lang.
+697|Đèn đóm rơi xuống, hành lang tan hoang, nhưng bản thân tòa nhà có vẻ vẫn nguyên vẹn.
+698|Thoang thoảng có mùi khét.\nCó lẽ đâu đó đang cháy; không rõ mùi ấy từ đâu ra, nhưng cứ thế này thì có lẽ tất cả sẽ chết.
+699|Người lớn đang ở đâu?\nDù sao đi nữa, các bạn phải hợp sức thoát khỏi đây.
+700|Mấy ngày qua các bạn đã mất đi rất nhiều thứ, nhưng các bạn là… một gia đình mà.
+701|4 đứa trẻ quyết định lục soát bệnh viện và tìm đường thoát thân.
+702|Trong chương cuối, các bạn có thể ra vào mọi nơi.
+703|Hãy cùng nhau di chuyển đến cùng một nơi để lục soát và tìm cách thoát ra.
+704|Các bạn có thể bắt đầu từ phòng nào cũng được.
+705|Ngoài ra, các chứng cứ đã tìm được từ trước đến nay (từ Chương 1 đến Chương 3), gồm thông tin riêng và thông tin điều tra, cũng được ghi bên dưới và các bạn có thể sử dụng.
+706|Thời gian giới hạn là 10 phút. Trong thời gian đó, hãy cùng bàn bạc và quyết định cách thoát ra.
+707|Phòng bệnh
+708|Sân trong
+709|Phòng học
+710|Sơ đồ bệnh viện (có phòng ???)
+711|[Chương 1: Danh sách chứng cứ]
+712|Một cuốn truyện tranh cũ kỹ. Hình như hồi nhỏ cả bốn đứa từng cùng đọc. Truyện kể về Hòn đá Triết gia, thứ được cho là có thể biến mọi điều ước thành hiện thực.
+713|[Chương 2: Danh sách chứng cứ]
+714|・Thư viện 1 “Về pháp sư”
+715|“Mỗi pháp sư chỉ dùng được một loại phép thuật. Đó là năng lực bẩm sinh, không thể có được bằng cách tu luyện hay tương tự; cũng có khi một ngày nào đó, sức mạnh ấy đột nhiên thức tỉnh.”
+716|・Thư viện 2 “Về pháp sư 2”
+717|“Khi lên 10 tuổi, pháp sư sẽ không dùng được phép thuật nữa.”
+718|・Phòng bệnh 1 “Nhật ký của ai đó”
+719|Một trang nhật ký viết trên tờ giấy cũ kỹ. Nó rơi dưới gầm giường.
+720|“Tự dưng không dùng được phép thuật nữa. Tại sao nhỉ?”
+721|Trên giấy có viết tên “Miyabi”. Đó là tên của một đứa trẻ đã xuất viện từ rất lâu rồi.
+722|・Phòng bệnh 2 “Nhật ký của Yuki 1”
+723|“Lần đầu tiên mình dùng phép thuật. Mình đã được nói chuyện với mẹ, người mình chưa từng gặp mặt. Với cùng một linh hồn chỉ nói chuyện được một lần, nên mình không gặp lại mẹ được nữa, nhưng dù chỉ một lần mình cũng rất vui.”
+724|・Phòng bệnh 3 “Nhật ký của Yuki 2”
+725|“Một người đàn ông mặc áo blouse trắng bảo mình không được dùng phép thuật nữa, và tuyệt đối không được nói với ai rằng mình dùng được. Nghe nói nếu bị biết được thì sẽ có chuyện khủng khiếp. Trừ khi có chuyện gì thật nghiêm trọng, mình sẽ giữ im lặng về việc mình dùng được phép thuật…”
+726|・Phòng tư liệu 1 “Bệnh án: Về Yuki”
+727|Cửa phòng tư liệu không khóa nên bạn vào được. Một tập hồ sơ mới.
+728|“Bệnh nhân Yuki đã thức tỉnh thành pháp sư. Vì pháp sư đang bị ngược đãi, phải bảo em ấy giấu việc mình là pháp sư.”
+729|・Phòng tư liệu 2 “Bệnh án: Về Hare”
+730|“Bệnh nhân Hare dường như được động vật yêu mến. Pegasus vốn khó gần với con người, vậy mà lại quấn quýt với cậu bé.”
+731|・Phòng tư liệu 3 “Bệnh án: Về Hoshino và Taiyo”
+732|“Hai bệnh nhân Hoshino và Taiyo khéo tay, thứ gì cũng làm ra được. Thật đáng mong chờ tương lai của các em.”
+733|[Chương 3: Danh sách chứng cứ]
+734|・Phòng nhân viên: Cửa phòng nhân viên không khóa. Bên trong không có ai nên bạn lén vào.
+735|Có một kệ để đồ. Trên đó có nhiều dụng cụ như xẻng, búa, xà beng.
+736|Có một cuốn sổ chấm công. Ngày 6 tháng 7, có vẻ chỉ có hai nhân viên đến là “Kazu Honda” và “Mari Sumizora”.
+737|Kazu Honda có lẽ là người lớn mặc áo blouse trắng có mặt hôm qua.
+738|Đúng là trên bảng tên trước ngực người đó có ghi “Kazu Honda”.
+739|“Về Mari Sumizora: Dạo này đồ đạc trong phòng nhân viên hay bị mất. Sau khi thuê thám tử điều tra về Mari Sumizora, được biết cô ta đang gánh một khoản nợ lớn.”
+740|Có rất nhiều màn hình, chỉ một cái đang bật. Màn hình đang chiếu hình ảnh từ camera giám sát.
+741|Nó quay phòng bệnh, và bạn xem được cả đoạn ghi hình ngày 6 tháng 7.
+742|Từ 12 giờ đến 17 giờ ngày 6 tháng 7, có vẻ Hoshino không ra khỏi phòng bệnh.
+743|・Phòng tư liệu: Cửa phòng tư liệu không khóa.
+744|Phòng tư liệu đã bị lục tung. Có mảnh ghi chú của ai đó rơi ở đó.
+745|“Mari Sumizora đã lấy trộm tài liệu rồi bỏ trốn. Có thể còn những thiệt hại khác.”
+746|Phòng tư liệu đã bị lục tung. Trên kệ có sơ đồ bệnh viện. Có vẻ bệnh viện có tầng hầm. Không rõ lối xuống từ đâu.
+747|・Thư viện: Sách tra cứu đá quý: Một cuốn sách mới. Bạn mở trang về Hòn đá Triết gia. Viên đá tỏa sáng rực rỡ được gọi là Hòn đá Triết gia. Chỉ có thể tạo ra khi một nghệ nhân bậc nhất làm nên kỳ tích.
+748|Chuyện nó biến mọi điều ước thành hiện thực chỉ là cổ tích, nhưng Hòn đá Triết gia có giá trị cao như một loại đá quý và được mua bán với giá rất lớn. Bán đi sẽ có đủ tiền để sống sung sướng cả đời.
+749|…Khi hết 10 phút, hãy cùng chốt cách thoát ra rồi đi tiếp.
+750|Phòng bệnh
+751|Phòng bệnh của 4 đứa trẻ.
+752|Kệ đổ, đèn vỡ.
+753|May mắn là có vẻ không ai bị thương.
+754|Phòng bệnh có cửa sổ nhìn ra sân trong, nhưng hoàn toàn không có cửa sổ nào có vẻ ra ngoài được.
+755|[Thi thể của Kazu Honda]
+756|Người đàn ông mặc áo blouse trắng bị kệ đè lên và đã chết. Có lẽ do chấn động lúc nãy.
+757|[Màn hình]
+758|Vô số màn hình đã rơi xuống vì chấn động, tất cả đều hỏng.
+759|[Tài liệu]
+760|Kệ bị vỡ, làm rơi ra những tờ giấy đề “Hồ sơ đối tượng thí nghiệm”.
+761|Đối tượng thí nghiệm số 010 “Yuu”. Mang ảo ảnh về phượng hoàng, tử vong.
+762|Đối tượng thí nghiệm số 011 “Miyabi”. Mang ảo ảnh về phép thuật, tử vong.
+763|[Cánh cửa]
+764|Phía trong phòng nhân viên có một cánh cửa. Nhưng nó đã khóa, không thể mở được.
+765|Sân trong
+766|Có khoảng thông tầng nhìn thấy bầu trời.
+767|Nhưng mái quá cao nên không thể ra ngoài từ đây.
+768|Phòng học
+769|Căn phòng học từng được vây quanh bằng kính.
+770|Chấn động lúc nãy đã làm toàn bộ kính vỡ vụn.
+771|Phía trong có một cánh cửa.
+772|…Nó không khóa.
+773|???
+774|Từ sơ đồ bệnh viện trong phòng tư liệu, 4 đứa trẻ nhận ra có tầng hầm và đi tìm đường xuống.
+775|Cuốn Lịch sử kiến trúc trong thư viện.\n“Mọi tòa nhà đều được xây dựng dựa trên những tính toán hoàn hảo. Thử nghĩ xem vì sao nó lại có kết cấu như vậy là một điều thú vị.
+776|Trong căn phòng được xây kiên cố đặc biệt, hẳn có thứ gì đó được cất giấu.”
+777|Kính của phòng học đã vỡ, giờ có thể vào được căn phòng phía trong.
+778|Vào đến căn phòng phía trong, cả nhóm nhận thấy sàn nhà có gì đó bất thường.
+779|Nhớ ra trên kệ để đồ ở phòng nhân viên có nhiều dụng cụ như xẻng, búa, xà beng, cả nhóm mang chúng đến.
+780|Bên ngoài ồn ào lạ thường. …Có linh cảm chẳng lành.
+781|4 đứa trẻ hợp sức phá sàn nhà thì phát hiện một chiếc thang dẫn xuống lòng đất.\nNhìn vào bóng tối chẳng biết dẫn đến đâu, 4 đứa trẻ chưa từng ra khỏi bệnh viện chần chừ.
+782|{“Chạy đi!”}
+783|—Giọng của cô Malice vang lên.
+784|Tất nhiên đó chỉ là tưởng tượng, nhìn quanh cũng chẳng thấy cô Malice đâu.\nNhưng giọng nói ấy đã tiếp thêm dũng khí, và 4 đứa trẻ quyết tâm leo xuống thang.
+785|Chúng cẩn thận leo xuống chiếc thang dài, thật dài dẫn vào bóng tối.
+786|—Từ trên mặt đất vọng xuống một tiếng động lớn. Nghe tiếng ấy, chúng đoán rằng bệnh viện đã sụp đổ.
+787|Lạch cạch lạch cạch
+788|Trong phòng nhân viên, người đàn ông mặc áo blouse trắng đang gõ bàn phím dưới ánh sáng của màn hình.\nTrên vô số màn hình là hình ảnh mọi ngóc ngách trong bệnh viện từ camera giám sát.
+789|—Tôi đang tiếp tay cho nghiên cứu của quỷ dữ.
+790|Đất nước tôi sắp bước vào chiến tranh. Để làm điều đó, cần có vũ khí vượt trội hơn các nước khác.\nTạo ra những con người có trí tuệ ưu việt để phát triển vũ khí ưu việt, đó là nhiệm vụ được giao cho tôi.
+791|…Thúc đẩy sự phát triển bất thường của đại não, chủ yếu là thùy trán, để tạo ra “thiên tài” một cách nhân tạo.
+792|Phẫu thuật cho những đứa trẻ chẳng hay biết gì, rồi nuôi dạy chúng thành thiên tài trong bệnh viện này.
+793|Tất cả là vì đất nước. Trái tim tôi đã chết từ lâu rồi.
+794|Cuộc phẫu thuật tưởng như thành công, nhưng một ngày nọ, tác dụng phụ của việc phẫu thuật não đã được phát hiện.
+795|{“Thầy ơi, ở sân trong có tiên kìa!!!”}
+796|Khi sắp tròn 7 tuổi, đối tượng thí nghiệm số 001 “Akane” đột nhiên bắt đầu nói những điều như thế.\nTôi ra sân trong thì quả nhiên chẳng có thứ gì như vậy. Tiên chỉ tồn tại trong cổ tích nên đó là chuyện đương nhiên.\nKhi tôi nói sự thật ấy cho Akane, cô bé ôm đầu… rồi chết.
+797|Đối tượng thí nghiệm số 002 “Masami”, đối tượng thí nghiệm số 003 “Tamai”, đối tượng thí nghiệm số 004 “Airi”.\nTất cả đều nhìn thấy thứ không tồn tại, và ngay khi hiểu ra rằng nó không tồn tại, chúng ôm đầu mà tử vong.
+798|Tôi quyết định đặt tên cho hiện tượng này là [Hội chứng ảo ảnh].
+799|Những đứa trẻ từng phẫu thuật não, một ngày nọ đột nhiên mang ảo ảnh. Chúng tin chắc rằng thứ không hề có lại tồn tại.\nVà khi hiểu ra rằng ảo ảnh ấy không tồn tại, chúng sẽ chết.
+800|Tôi lập kế hoạch để giúp bọn trẻ thoát khỏi ảo ảnh.\nĐó là kế hoạch khiến chúng tin rằng ảo ảnh chúng thấy thật sự tồn tại, và nó biến mất là vì một lý do khác.\nTôi thất bại hết lần này đến lần khác, và rất nhiều đứa trẻ đã chết.
+801|…Không còn đường lui nữa. Tôi có lòng kiêu hãnh của một nhà nghiên cứu.
+802|Chỉ còn vỏn vẹn 4 đứa trẻ sống sót.\nĐã bán linh hồn cho quỷ dữ rồi, nếu không thành công được dù chỉ một đứa, thì tôi thật sự chỉ là kẻ giết người.
+803|Đối tượng thí nghiệm số 028 “Hare”\nẢo ảnh về Pegasus biến mất.\nĐã chuẩn bị nhiều tài liệu trong thư viện và thành công khiến đối tượng tin rằng Pegasus chết vì hết tuổi thọ.\nNgày 6 tháng 7. Thoát khỏi ảo ảnh an toàn.
+804|Đối tượng thí nghiệm số 055 “Yuki”\nMang ảo ảnh rằng mình dùng được phép thuật. Đã tìm cách để đối tượng không bao giờ dùng lại nhưng thất bại.\nChuyển sang phương án B. Kế hoạch tiến triển suôn sẻ, thành công khiến đối tượng tin rằng pháp sư đến 10 tuổi sẽ không dùng được phép thuật nữa.\nNgày 6 tháng 7. Thoát khỏi ảo ảnh an toàn.
+805|Đối tượng thí nghiệm số 099 “Hoshino”, đối tượng thí nghiệm số 100 “Taiyo”\nMang ảo ảnh chung. Tạo ra một vật hư cấu gọi là Hòn đá Triết gia.\nẢo ảnh chung dễ nảy sinh mâu thuẫn trong lời kể; trước nay mọi đối tượng mang ảo ảnh chung đều thoát ảo ảnh thất bại.\nThành công khiến các đối tượng tin rằng Hòn đá Triết gia đã bị Mari Sumizora lấy trộm.\nNgày 7 tháng 7. Thoát khỏi ảo ảnh an toàn.
+806|—Ảo ảnh mà bọn trẻ nhìn thấy sẽ đột nhiên biến mất vào một ngày nào đó, không hề báo trước.
+807|Để đối phó, tôi đã lắp camera giám sát khắp bệnh viện và theo dõi mọi lúc.
+808|Một ngày nọ Hare mang ảo ảnh về Pegasus, rồi đột nhiên không nhìn thấy nó nữa.\nTôi đã cho làm sẵn những cuốn sách tra cứu về thứ không hề có, như Cẩm nang huyễn thú.
+809|Khi sự việc xảy ra, chỉ cần đặt chúng trong thư viện là bọn trẻ đã tự suy luận rằng Pegasus chết vì hết tuổi thọ.
+810|Yuki khao khát phép thuật.
+811|Tôi đã nghĩ chỉ cần cấm cô bé dùng phép thuật là giải quyết xong, nhưng cô bé lại tự mình định dùng phép thuật.\nĐể cô bé không nhận ra phép thuật là ảo ảnh, tôi đã dẫn dắt để cô bé suy luận và tin rằng đến 10 tuổi thì không dùng được phép thuật nữa.
+812|Và rắc rối nhất là ảo ảnh chung. Taiyo nói thành lời ảo ảnh rằng {“viên đá đang phát sáng”}, và Hoshino cũng bắt đầu nhìn thấy điều tương tự. Với ảo ảnh chung, mỗi người tự dựng nên thứ mình thấy từ một hình dung mơ hồ, nên lời kể dễ mâu thuẫn, và nhiều trường hợp nhận ra đó là ảo ảnh.
+813|Taiyo và Hoshino cất Hòn đá Triết gia vào hộp rồi giấu ở sân trong, nên có vẻ không nhận ra điều gì bất thường.
+814|Tôi dẫn dắt chúng suy luận rằng Mari Sumizora đã lấy trộm Hòn đá Triết gia, và giúp chúng thoát khỏi ảo ảnh chung an toàn.
+815|Và rồi—.
+816|Mari Sumizora không còn nữa, vấn đề lớn nhất cũng được giải quyết.
+817|[Mari Sumizora], ảo ảnh chung mà cả 4 đứa trẻ cùng mang, đã biến mất.
+818|Trong mắt bọn trẻ, Mari Sumizora có dáng vẻ như thế nào?
+819|Cô ấy chỉ tồn tại trong ảo ảnh của bọn trẻ, đến cả tên cô ấy viết bằng những chữ gì tôi cũng không biết.
+820|Nhưng chỉ khi nói về cô ấy, bọn trẻ mới trông thật sự hạnh phúc.
+821|…Vậy là 4 thiên tài đã hoàn thành.
+822|Đất nước này, thế giới này rồi sẽ ra sao? Việc tôi làm có đúng không?
+823|Tôi cầu mong tương lai của bọn trẻ có hy vọng.
+824|Hồi kết “Malice của ảo ảnh”
+825|???
+826|Căn phòng bí ẩn nằm giữa phòng nhân viên và phòng học.
+827|Đèn đóm không hề hỏng, có thể đoán rằng nó được xây kiên cố đặc biệt.
+828|Có bàn và kệ, nhưng không có thứ gì có vẻ dùng được.
+829|Sàn của ???
+830|Hồi kết “Malice của ảo ảnh”
+831|Chậm rãi và cẩn thận, 4 đứa trẻ leo xuống lòng đất.
+832|Chiếc thang tưởng như dài vô tận cuối cùng cũng hết.
+833|Có vẻ dưới lòng đất vẫn có điện, đây đó có ánh đèn.
+834|{Hare: “Từ giờ chúng ta phải làm sao đây? Đến ra khỏi bệnh viện cũng là lần đầu…”}\nHare lo lắng thì thầm, giọng nói vang vọng trong đường hầm.
+835|{Yuki: “Không sao đâu, có anh Hare… có chúng ta bên nhau thì kiểu gì cũng ổn mà.”}\nYuki rụt rè tiến bước trong đường hầm.
+836|{Hoshino: “Đây là đâu vậy ạ? Bệnh viện, cô Malice có bình an không…”}\nHoshino nhìn Taiyo và nói.
+837|{Taiyo: “Quên người đó đi! Cô ta đã lấy trộm báu vật của bọn mình đấy!!”}\nTaiyo lớn tiếng như chợt nhớ ra.
+838|—Từ phía cuối đường hầm, có tiếng bước chân vọng lại.
+839|Mà không chỉ một hai tiếng, đó là tiếng chân của phải đến mười người.
+840|Bản năng cảnh báo phải chạy trốn. Chúng nhìn quanh tìm chỗ thoát, nhưng không có lối nào ngoài chiếc thang chúng vừa leo xuống.
+841|Có một chiếc hộp bị vứt bỏ, một đứa trẻ nhỏ có vẻ chui vừa.\nChẳng cần bàn bạc, Hare và Yuki cho rằng đó là việc đương nhiên mà người lớn tuổi hơn phải làm.
+842|Hai đứa đẩy Hoshino và Taiyo vào hộp, chỉ dặn một câu {“Tuyệt đối không được lên tiếng”} rồi đóng nắp lại.
+843|Vài giây sau, những kẻ ăn mặc như lính xuất hiện trước mặt Hare và Yuki.
+844|Taiyo và Hoshino không làm được gì, chỉ biết run rẩy trong bóng tối.
+845|Năm 2035: Cơ sở nghiên cứu của một quốc gia nọ bị ném bom.
+846|Một cơ sở ngầm rộng lớn được phát hiện, hai đối tượng thí nghiệm ở đó (Hare và Yuki) bị nước địch bắt đi.
+847|Năm 2036: Trong cơ sở ngầm rộng lớn, Taiyo và Hoshino phát hiện một cơ sở nghiên cứu.
+848|Năm 2038: Nắm quyền kiểm soát cơ sở nghiên cứu ngầm và tiếp tục mở rộng lòng đất.
+849|Năm 2039: Thế chiến thứ ba bùng nổ.
+850|Năm 2042: Dân số thế giới giảm còn một nửa.
+851|Năm 2044: Taiyo và Hoshino hoàn thành một quốc gia dưới lòng đất.
+852|Năm 2045: Nhà máy phát triển vũ khí sinh học bị ném bom, virus lây lan.
+853|Năm 2046: Dân số thế giới chỉ còn một phần mười.
+854|Năm 2047: Virus không suy yếu mà lan ra khắp thế giới.
+855|Năm 2048: Phần nhân loại còn lại chuyển xuống sống dưới lòng đất.
+856|Năm 2050: Mọi lối lên mặt đất bị đóng lại, chỉ chừa một lối; hầm trú ẩn ngầm được mở rộng.
+857|Năm 2070: “Hyperion”, tòa tháp dẫn lên mặt đất, hoàn thành.
+858|Năm 3000: Thời gian thái bình trôi qua.
+859|Năm 3048:
+860|Tiếp nối trong “Malice của bầu trời sao”.
+861|Hình ảnh chính của nhánh lòng đất kèm logo
+862|{“Từ giờ chúng ta phải làm sao đây? Đến ra khỏi bệnh viện cũng là lần đầu…”}\nHare lo lắng thì thầm, giọng nói vang vọng trong đường hầm.
+863|{“Không sao đâu, có anh Hare… có chúng ta bên nhau thì kiểu gì cũng ổn mà.”}\nYuki rụt rè tiến bước trong đường hầm.
+864|{“Đây là đâu vậy ạ? Bệnh viện, cô Malice có bình an không…”}\nHoshino nhìn Taiyo và nói.
+865|{“Quên người đó đi! Cô ta đã lấy trộm báu vật của bọn mình đấy!!”}\nTaiyo lớn tiếng như chợt nhớ ra.
+866|Ngôn ngữ bất đồng, nhưng có vẻ họ không có ý định làm hại.\nToán lính khống chế hai đứa rồi rời khỏi đường hầm.
+867|Năm 2035: Ném bom cơ sở nghiên cứu của một quốc gia nọ. Phát hiện một cơ sở ngầm rộng lớn và bắt giữ hai đối tượng thí nghiệm ở đó.
+868|Năm 2036: Hai đối tượng thí nghiệm (Hare và Yuki) gia nhập đội nghiên cứu phát triển vũ khí sinh học.
+869|Năm 2044: Hare và Yuki hoàn thành virus.
+870|Năm 2045: Nhà máy phát triển vũ khí sinh học bị ném bom, virus lây lan.
+871|Năm 2048: Kinh tế toàn thế giới ngừng trệ hoàn toàn.
+872|Năm 2049: Nhiều nơi ở Nhật Bản xuất hiện những người có kháng thể với virus.
+873|Năm 2050: Dân số Nhật Bản còn khoảng 100.000 người.
+874|Năm 2100: Virus lan khắp Nhật Bản được gọi là “Malice”, khiến bầu khí quyển ánh lên sắc tím.
+875|Năm 2101: Những người còn lại lập làng mạc khắp Nhật Bản và dần dần phát triển.
+876|Năm 2500: Dân số Nhật Bản đạt 1.000.000 người, vừa vận dụng khoa học của nền văn minh cũ vừa dần khôi phục văn minh.
+877|Năm 2800: Các quốc gia có chủ quyền lần lượt được thành lập tại “Fukuoka”, “Osaka”, “Hokkaido”, “Nagoya” và “Tokyo”.
+878|Năm 2850: Dân số của [Quốc gia Tokyo], lập nên trên đất “Tokyo” cũ, đạt 200.000 người.
+879|Năm 3000: Nhiều nghiên cứu được tiến hành tại [Quốc gia Tokyo] nhằm diệt tận gốc “Malice” và lấy lại tuổi thọ.
+880|Kết quả là nơi đây phát triển thành một quốc gia duy lý, chuyên sâu về sức mạnh khoa học.
+881|Năm 3048
+882|Tiếp nối trong “Malice của hoang tàn”.
+883|Hình ảnh chính của nhánh mặt đất kèm logo
+884|[Hỏi & Đáp]
+885|Gọi là giải thích thì hơi quá, nhưng đây là vài lời giải thích đơn giản về Malice của ảo ảnh.
+886|Đây là nội dung bổ sung, viết mà không để ý đến không khí của tác phẩm, nên bạn nào quan tâm thì xem nhé~.
+887|Hỏi & Đáp
+888|Kịch bản: Ibara Yugi
+889|Minh họa: Erisaki
+890|Hợp tác: Orange
+891|Đặc biệt cảm ơn: Tất cả những người đã tham gia chơi thử (xin lược bỏ kính ngữ, không theo thứ tự)
+892|Tamai, Zakuro, Cửa hàng trưởng Miyabi, Nyanko
+893|Asuka, ATS, Tsumiki, Yuki
+894|SHO, Karakuro, Sogabe, Demi
+895|Shiro, Ugetsu, Shion, Hiroha Kanzashi
+896|Lời cuối.
+897|Chân thành cảm ơn các bạn đã chơi kịch bản sát “Malice của ảo ảnh”.
+898|Trên cùng trang web còn có những kịch bản sát miễn phí khác, nếu thích thì hãy chơi thử nhé!
+899|Ngoài ra, vì kịch bản sát chỉ chơi được một lần, nên việc tiết lộ nội dung trên mạng xã hội và những nơi tương tự là bị cấm.
+900|Mời các bạn đọc [Sau khi chơi kịch bản sát] bên dưới.
+901|Từ đây là quảng cáo!
+902|Nếu có thời gian, mong các bạn xem qua.
+903|Thế giới 1000 năm sau Malice của ảo ảnh.
+904|Hai câu chuyện về lòng đất và mặt đất, “Malice của bầu trời sao” và “Malice của hoang tàn”, đang được tổ chức rầm rộ!
+905|Bạn có thể chơi tại các cửa hàng chuyên kịch bản sát trên toàn Nhật Bản, ai quan tâm thì hãy chơi thử nhé~.
+906|Ngoài ra, Malice của bầu trời sao còn được bán dưới dạng hộp, rất mong các bạn ủng hộ cả bản đó!
+907|Tin tức cập nhật cũng được đăng trên Twitter và các nơi khác, nếu thích thì hãy theo dõi nhé.
+908|Hôm nào nhận được cảm nhận hay lượt retweet, tác giả sẽ vui đến nhảy cẫng lên!
+909|Ibara Yugi
+910|[Sau khi chơi kịch bản sát]
+911|Sàn của ???
+912|Khi xem xét sàn nhà, bạn nhận ra bên dưới có khoảng rỗng.
+913|Nếu có dụng cụ thì có vẻ phá được sàn.
+914|—Một ngày nọ, tri thức từ trên trời rơi xuống.
+915|Số người chơi: 7 người chơi + 1 quản trò, tổng cộng 8 người
+916|Thời gian chơi: 4 đến 5 giờ
+917|Độ khó: dành cho người mới bắt đầu
+918|Đang được tổ chức tại các cửa hàng chuyên kịch bản sát trên toàn Nhật Bản.
+919|Về bản hộp, vui lòng xem trên BOOTH.
+920|Mua tại đây
+921|Hình 24
+922|—Không nhìn thấy bầu trời.
+923|Thời gian chơi: 4 giờ
+924|Độ khó: người chơi trung cấp đến nâng cao
+925|Về hợp đồng cấp phép tổ chức và các vấn đề khác, vui lòng liên hệ qua mục liên hệ.
+926|“Hỏi & Đáp về Malice của ảo ảnh”
+927|“Hỏi & Đáp về Malice của ảo ảnh”
+928|Góc Hỏi & Đáp mà thật lòng tôi không muốn viết.
+929|Đây là phần thêm.
+930|Hỏi: Làm sao để nhận ra Mari Sumizora là ảo ảnh?
+931|Đáp: Nhận ra là chết, nên không thể nhận ra được. Mari Sumizora là ảo ảnh đầu tiên mà Hare mang, cả cái tên cũng do cậu ấy nghĩ ra. Tất cả nghe lời cậu ấy rồi tin chắc rằng cô ấy tồn tại.
+932|Vì vậy, cái tên chỉ được chia sẻ qua lời nói, và mỗi người hình dung các chữ Hán (kanji) của tên “Sumizora Mari” một khác. (Xem phiếu nhân vật Chương 1.)
+933|Nếu có người chơi thiên tài nào nhận ra điều đó thì… sẽ chết!
+934|Hỏi: Mạch suy luận ở Chương 3 được dẫn dắt thế nào?
+935|Đáp: Trong phần đầu của Chương 3, các bạn tìm thủ phạm có khả năng lấy trộm Hòn đá Triết gia từ sân trong.
+936|Để lấy trộm Hòn đá Triết gia, phải lấy cái xẻng ở phòng bệnh rồi ra sân trong.
+937|Nghĩa là: ở một mình trong phòng bệnh → ở một mình ngoài sân trong.
+938|Chỉ người làm được như vậy mới có thể là thủ phạm.
+939|Nếu xem xét kỹ hành động của mọi người trong ngày 6 tháng 7, chỉ có Hoshino là có khả năng lấy trộm Hòn đá Triết gia.
+940|Hoshino có bị dồn vào chân tường không? Xin lỗi nhé?
+941|Hỏi: Trong phần sau của Chương 3, chuyện gì đã xảy ra?
+942|Đáp: Trong phần đầu của Chương 3, khi Kazu Honda xem camera giám sát ở phòng nhân viên, ông ta nhận ra ảo ảnh về Hòn đá Triết gia đã biến mất và bọn trẻ đang truy tìm thủ phạm. Vì Taiyo cho rằng có ai đó đã lấy trộm, nên nếu Hòn đá Triết gia không tồn tại trong bệnh viện thì chúng sẽ nhận ra đó là ảo ảnh.
+943|Vì thế, Kazu Honda lập kế hoạch đổ tội cho Mari Sumizora, và dựng chuyện Mari Sumizora đã mang nó đi. Ông ta vội vàng chuẩn bị báo cáo điều tra và các thứ khác, mở khóa phòng nhân viên, lục tung phòng tư liệu rồi ẩn mình.
+944|Hỏi: Những thứ được ghi là “mới” là do Kazu Honda chuẩn bị à?
+945|Đáp: Đúng vậy. Mọi tài liệu do Kazu Honda chuẩn bị đều được ghi là “mới”.
+946|Hỏi: Làm sao để nhận ra dưới sàn có thang?
+947|Đáp: Hãy cuộn xuống dưới ở trang [???]!
+948|Hỏi: Pegasus có thật không?
+949|Đáp: Không có.
+950|Hỏi: Phép thuật có thật không?
+951|Đáp: Không có.
+952|Hỏi: Hòn đá Triết gia có thật không?
+953|Đáp: Không có.
+954|Sau khi chơi kịch bản sát
+955|□ Sau khi chơi kịch bản sát
+956|Các bạn vất vả rồi! Cảm ơn vì quãng thời gian thật vui!
+957|Như các bạn đã biết, mỗi kịch bản sát chỉ chơi được một lần trong đời.
+958|Vì vậy, việc tiết lộ nội dung trên mạng xã hội và những nơi tương tự sẽ cướp mất niềm vui của người chơi khác.
+959|× Hướng dẫn về tiết lộ nội dung: những điều không được viết.
+960|Về cơ bản, không được viết về nội dung trò chơi.
+961|“Mình đóng vai thủ phạm” thì khỏi phải nói, mà cả thông tin như “Mình không tìm ra được thủ phạm” cũng là tiết lộ nội dung.
+962|Do đặc tính của mạng xã hội, bài đăng của người tham gia sẽ hiện lên theo thời gian thực.
+963|Người khác sẽ biết được nhân vật của người viết bài không phải là thủ phạm, nên hãy hết sức cẩn thận với cả những bài viết như vậy.
+964|Ngay cả việc “có thủ phạm” cũng có thể là tiết lộ nội dung, nên để yên tâm, xin các bạn tránh viết về thủ phạm!
+965|〇 Hướng dẫn về tiết lộ nội dung: những điều được viết.
+966|“Thế giới trong truyện tuyệt quá!” “Kịch bản sát là nhất!” “Giới thiệu cho mọi người nhé~”
+967|“Kịch bản sát là nhất♪” “Yêu Ibara Yugi lắm!”
+968|Cứ phải cẩn thận chuyện tiết lộ nội dung có thể làm bạn thấy gò bó, nhưng những nội dung như thế này thì cứ viết thoải mái!
+969|Do tính chất của trò chơi kịch bản sát, chúng tôi hoàn toàn không thể tiết lộ nội dung kịch bản.
+970|Vì vậy, lời truyền miệng của những người đã chơi chính là cách quảng bá tốt nhất.
+971|Nếu các bạn thấy vui, tác giả sẽ được khích lệ rất nhiều nếu các bạn đăng bài trên Twitter hay nơi khác kèm hashtag #イバラユーギ, hoặc hashtag tên kịch bản các bạn vừa chơi.
+972|Cảm ơn các bạn đã chơi kịch bản sát.
+973|Nếu tôi đã góp được dù chỉ một chút vào câu chuyện các bạn tạo nên, nếu tôi được là một người bạn đồng hành, thì với tư cách người viết kịch bản, tôi rất vui.
+974|Hẹn gặp lại trong một câu chuyện mới.
+975|[Ibara Yugi]
+976|[Chương 1: Danh sách chứng cứ]
+977|[Chương 2: Danh sách chứng cứ]
+978|[Chương 3: Danh sách chứng cứ]

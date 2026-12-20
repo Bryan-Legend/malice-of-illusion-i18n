@@ -1,0 +1,292 @@
+# English translation, part 2 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | English text
+#
+#
+#
+#
+#
+#
+#
+#
+#
+345|—July 6, 2035. Late at night.
+346|In the long, silent corridor, Hoshino and Taiyo were listening to Yuki's story.
+347|{"He seemed lonely with the Pegasus gone, and I wanted to help him, so I used magic to let him see the Pegasus just one last time."}
+348|{"But for some reason I can't use magic anymore, and Hare probably thinks I'm a liar. I want to prove that I really could use magic."}
+349|{"And I want to know why I can't use magic anymore."}
+350|Having heard how Yuki felt, the three of them went back to the ward.
+351|When they told Hare, he was of course half in doubt, but his wish to believe Yuki won out, and everyone decided to look into magic together.
+352|In Chapter 2, you can investigate the whole hospital.
+353|From the list of places you can investigate below, each person can investigate 2 places.
+354|You cannot choose a place that someone else has chosen.
+355|Please discuss it together and decide who will investigate where.
+356|In Chapter 2, too, only group discussion (everyone talking together) is allowed.
+357|Everyone's goals are:
+358|[Prove that Yuki used to be able to use magic]
+359|[Find out why she can no longer use magic]
+360|Those are your goals.
+361|Now then, Chapter 2 starts now. You have 10 minutes.
+362|[Places You Can Investigate]
+363|Ward 1
+364|Records Room 1
+365|Library 1
+366|Ward 2
+367|Ward 3
+368|Records Room 2
+369|Records Room 3
+370|Library 2
+371|Hospital Floor Plan
+372|...When 10 minutes have passed, please continue.
+373|Ward 1 "Someone's Diary"
+374|Ward 1 "Someone's Diary"
+375|A diary written on old, worn paper.
+376|It had fallen under the bed.
+377|"Suddenly I can't use magic anymore.
+378|I wonder why?"
+379|The name "Miyabi" was written on the paper.
+380|...It's the name of a child who was discharged a long time ago.
+381|Records Room 1 "Medical Chart"
+382|Records Room 1 "Medical Chart"
+383|The Records Room was unlocked, so you were able to get in.
+384|A new document, titled "Medical Chart: Yuki."
+385|"The patient Yuki has awakened as a mage.
+386|Mages are persecuted, so we must have her hide the fact that she is a mage."
+387|Library 1 "About Magic"
+388|Library 1 "About Magic"
+389|A new book. It is about mages.
+390|"Each mage can use only one kind of magic.
+391|It is an inborn ability that cannot be acquired through training or the like. One day, the power suddenly awakens."
+392|Ward 2 "Yuki's Diary"
+393|Ward 2 "Yuki's Diary"
+394|An old, worn diary. It is in Yuki's handwriting.
+395|"I used magic for the first time.
+396|I got to talk with my mother, who I had never once met.
+397|You can only talk with the same soul once, so I can't see her again, but even just once, I was happy."
+398|Ward 3 "Yuki's Diary"
+399|Ward 3 "Yuki's Diary"
+400|"A man in a white coat told me that I must not use magic anymore, and that I must never, ever tell anyone I can use it.
+401|Outside, mages are persecuted, and apparently something terrible will happen if people find out.
+402|Unless it's really serious, I'll keep quiet about being able to use magic..."
+403|Records Room 2 "Medical Chart"
+404|Records Room 2 "Medical Chart"
+405|A new document, titled "Medical Chart: Hare."
+406|"The patient Hare seems to be loved by animals.
+407|A Pegasus, which rarely takes to people, had taken to him."
+408|Records Room 3 "Medical Chart"
+409|Records Room 3 "Medical Chart"
+410|A new document, titled "Medical Chart: Hoshino and Taiyo."
+411|"The patients Hoshino and Taiyo are good with their hands and can make anything.
+412|We look forward to their future."
+413|Library 2 "About Magic"
+414|Library 2 "About Magic"
+415|"Only young girls can use magic.
+416|Upon turning 10, they become unable to use it."
+417|{"Hey! What are you doing?! You can't be out and about at this hour!"}
+418|{Hare: "Ms. Ma... Mari! I'm sorry, there was something I really had to look into. I'm the oldest, and I still let us wander around without permission... It's not their fault!"}
+419|{Yuki: "Ms. Ma... Mari. I'm the one who brought it up. I was desperate to prove that I wasn't lying."}
+420|{Hoshino: "Ms. Ma... Mari. I will take my scolding later, so I would like you to help us prove that Yuki isn't lying."}
+421|{Taiyo: "Ms. Malice... no, wait, Ms. Mari!! You'd hate it too if Hare and Yuki stopped being friends, right?! Come on, please help us!!"}
+422|Seeing the four of them like that, Ms. Malice smiled in exasperation.
+423|{"Who are you calling Malice?! You'll be writing me two pages of apology later, all right? ...For now, let's hear what Yuki has to say."}
+424|That Yuki had said she could use magic but couldn't. The medical chart about Yuki in the Records Room. The book about mages in the library.
+425|From the information the four of them had looked up in the hospital, they already knew the answer.
+426|That Yuki really was a mage, and that, having turned 10, she had become unable to use magic.
+427|Ms. Malice said teasingly, {"Is the misunderstanding cleared up now? As if Yuki would ever lie to Hare, right?"}
+428|Yuki blushed and went back to the ward. And this time, the four of them really did go to sleep.
+429|Chapter 3 "Hoshino, Taiyo and the Philosopher's Stone"
+430|Chapter 3 "Hoshino, Taiyo and the Philosopher's Stone"
+431|—July 7, 2035. Early morning.
+432|{"The Philosopher's Stone has been stolen!!"} Taiyo was shouting in the ward.
+433|Apparently the Philosopher's Stone was there two days ago, on the night of July 5. Taiyo and Hoshino checked on it together.
+434|In other words, if it was stolen, it can only have been during July 6.
+435|Who did it, and why?
+436|The four of them began to search for the culprit.
+437|In Chapter 3, new character sheets are handed out.
+438|Chapter 3: Hare
+439|"The Philosopher's Stone has been stolen!!" Taiyo was shouting in the ward. The box Taiyo had brought was empty.
+440|The box was covered in dirt. Had it been buried somewhere?
+441|Come to think of it, I have a feeling that three days ago Taiyo was digging for something in the courtyard.
+442|I don't really know what the Philosopher's Stone is, but Taiyo was worked up with anger, and Hoshino looked badly shaken too.
+443|If someone did steal it, as Taiyo says, I'm sure there's some reason.
+444|We've spent all this time together like a family, and I don't want it to end over something like this.
+445|For that, I have to listen properly to what Taiyo has to say and find the culprit who stole it.
+446|Yesterday, when I misunderstood and got angry at Yuki, everyone worked together and we were able to resolve it.
+447|We'll find whoever stole it and have them apologize properly... I'm sure it'll be all right.
+448|Find the culprit who stole the Philosopher's Stone.
+449|[What happened yesterday (July 6)]
+450|◆ From around 6:00
+451|The four of us looked into the Pegasus for my sake. The Pegasus... is gone now.
+452|◆ 8:00
+453|A man in a white coat called us and we studied in the Study Room. He was the only one watching us that day.
+454|◆ 12:00
+455|We finished studying, and the four of us went back to the ward and ate lunch.
+456|◆ From 13:00
+457|I wanted to settle my feelings a little, so I left the ward and headed for the courtyard.
+458|I remembered that the Pegasus was gone and felt like crying, but I looked at the sky and held back my tears.
+459|◆ From 15:00
+460|When I closed my eyes, memories of the Pegasus played over and over. It was no good. If I stayed there I'd be crying in no time.
+461|I left the courtyard, meaning to go to the Study Room and study a little.
+462|Hoshino was alone in the ward. She seemed to be looking for something.
+463|I went into the Study Room and studied. I'm already losing to Yuki on evaluation scores, and she's younger than me. I have to work hard.
+464|◆ From 16:00
+465|When I finished studying and went back to the ward, Hoshino, Taiyo and Yuki were there.
+466|◆ From 17:00
+467|An adult in a white coat called us and we all went to the Study Room, where we studied while being watched by the man in the white coat.
+468|◆ From 21:00
+469|We all went back to the ward and ate dinner.
+470|◆ 24:00 (midnight)
+471|Unable to sleep, I slipped out of the ward.
+472|I understood that the Pegasus was gone, and I couldn't make everyone worry any more. But I wanted to look up at the night sky one last time and say goodbye. I went to the courtyard and was gazing up at the sky when Yuki came.
+473|I mistakenly thought she was lying to me about being able to use magic to talk with the Pegasus, and I got angry at Yuki.
+474|Everyone proved to me that Yuki wasn't lying.
+475|◆ Around 25:00 (1 a.m.)
+476|We all went back to the ward and went to sleep.
+477|Chapter 3: Yuki
+478|"The Philosopher's Stone has been stolen!!" Taiyo was shouting in the ward.
+479|The box Taiyo had brought was empty.
+480|Come to think of it, I have a feeling that a week ago Hoshino was digging for something in the courtyard.
+481|Taiyo is angrier than I've ever seen him, and something seems off about Hoshino too.
+482|If someone really did steal it, there must be some reason.
+483|Last night, when Hare suspected me of lying, everyone worked together to help me.
+484|If we never find the culprit who stole the Philosopher's Stone, we'll go on suspecting each other forever.
+485|...I don't want that.
+486|Let's find the culprit and have them tell us the truth.
+487|I'm sure we can start over. After all, we've lived together all this time. We're like family.
+488|The four of us looked into the Pegasus for Hare's sake. It seems the Pegasus reached the end of his lifespan and died. When Hare is sad, I'm sad too.
+489|Hare left the ward. I left the ward too and headed for the library.
+490|On the way, from the corridor, I saw Hare in the courtyard. ...Best to leave him be for now.
+491|I went into the library and read an academic book.
+492|While I was absorbed in my reading, Taiyo came into the library.
+493|He seemed to be reading some book about buildings. I see, boys do seem to like that sort of thing.
+494|I went back to reading my own book.
+495|I finished my book and went back to the ward with Taiyo.
+496|Hoshino was alone in the ward. After a while, Hare came back from the Study Room.
+497|When Hare left the ward, I followed him to the courtyard.
+498|I had become unable to use magic, and Hare nearly took me for a liar, but thanks to everyone the misunderstanding was cleared up.
+499|...I'm really glad.
+500|Chapter 3: Taiyo
+501|In the morning, I woke up earlier than usual.
+502|I remembered the stupid dream I had yesterday, so I slipped out of the ward on my own and headed for the courtyard.
+503|Under the big tree in the courtyard, we've buried the Philosopher's Stone in a box.
+504|The Philosopher's Stone is a legendary stone that's said to grant any wish, but, well, ours is a fake of course.
+505|Hoshino and I got talking about how we wanted to make a Philosopher's Stone, so we polished a stone from the courtyard and made something that looked the part.
+506|To be exact, it happened by accident.
+507|Of course it doesn't grant any wish you want. ...It just glows beautifully in the dark. Maybe we're amazing for managing to make something like this.
+508|"Let's make it our own treasure, just the two of us!" we said, and we buried it in the courtyard.
+509|I dug under the big tree in the courtyard with the shovel I'd brought from the ward, and found the box.
+510|When I opened the box... the Philosopher's Stone was gone. Hoshino and I checked, and it was definitely there two nights ago.
+511|Who did this, and why?
+512|Hoshino and I should be the only ones who know where the Philosopher's Stone is hidden.
+513|...No, wait. Three days ago, when I was secretly digging a hole in the courtyard to look at the Philosopher's Stone, I have a feeling Hare saw me. I thought he hadn't noticed at the time, but...
+514|Either way, it's gone, that's for sure. Anyone who steals someone's treasure, I'll never forgive them!
+515|The four of us looked into the Pegasus for Hare's sake. Even if it was his time, when a friend dies... it must be sad.
+516|A man in a white coat called us and we studied in the Study Room. He was the only one watching us that day.
+517|We finished studying, and the four of us went back to the ward and ate. At this point my shovel was definitely in the ward.
+518|Hare and Yuki left the ward.
+519|I played origami with Hoshino. She always comes up with stuff that makes me go, "You can make that out of origami?!" I can't let her beat me!
+520|When I'm making things I lose track of time. Hoshino was making the "Milky Way" out of origami. Isn't this basically art by now?
+521|W-well, the "Eiffel Tower" I made is just as good, though.
+522|I needed the toilet, so I left the ward.
+523|On the way to the toilet, from the corridor, I saw Hare in the courtyard. Was he still thinking about the Pegasus?
+524|I got to the toilet. Hoshino's as amazing as ever. What should I make next? I figured I'd go to the library, look at a field guide or something, and find something I wanted to make.
+525|When I went into the library, Yuki was reading alone. It was a difficult-looking book. That's what you'd expect from someone who gets nearly full marks on every test.
+526|I opened an old guide to buildings and looked up buildings from all sorts of countries. Maybe I'll make the Tower of the Sun next.
+527|◆ 16:00
+528|I went back to the ward. Hoshino was alone in the ward.
+529|After that, Hare came back from the Study Room.
+530|An adult in a white coat called us, and we all went to the Study Room and studied.
+531|We all went back to the ward, ate dinner and slept.
+532|◆ Around 24:00 (midnight)
+533|Hoshino woke me up, and as we headed for the courtyard, Hare went back to the ward.
+534|For Yuki's sake, we all proved that she had been able to use magic.
+535|We all went back to the ward and slept.
+536|Chapter 3: Hoshino
+537|Under the big tree in the courtyard, we have buried the Philosopher's Stone in a box. It is a secret only Taiyo and I share.
+538|But about a week ago, I wanted to see the Philosopher's Stone, and Yuki may have seen me digging it up by myself.
+539|Yuki didn't seem to have noticed, but I'm worried that I was found out.
+540|The Philosopher's Stone is a legendary stone that is said to grant any wish.
+541|Taiyo and I got talking about how we wanted to make a Philosopher's Stone, and we made it by polishing a stone from the courtyard.
+542|To be exact, it happened by accident. I don't feel we could ever make the same thing again.
+543|Of course, it doesn't grant any wish you want... It just glows beautifully in the dark.
+544|Taiyo told me, "Hoshino, look at this! It's glowing, just like the Philosopher's Stone we saw in the picture book!"
+545|When I looked at the stone, it really was glowing beautifully. "Let's make it our own treasure, just the two of us!" we said, and so we buried it in the courtyard.
+546|So that it couldn't be dug up easily, we used the shovel Taiyo has and buried it a little deep.
+547|"The Philosopher's Stone has been stolen!!" Taiyo was shouting in the ward. The Philosopher's Stone really was gone from the box Taiyo had brought. It was definitely there two nights ago.
+548|Taiyo and I should be the only ones who know where the Philosopher's Stone is hidden... No, Yuki may know too.
+549|To steal the treasure that belongs to just Taiyo and me... I will never, ever forgive them!!!
+550|The four of us looked into the Pegasus for Hare's sake. Even if it was his time, when a friend dies... it is sad.
+551|A man in a white coat called us and we studied in the Study Room. He was the only one watching us that day.
+552|We finished studying, and the four of us went back to the ward for lunch.
+553|Hare and Yuki left the ward.
+554|I played origami with Taiyo. He always comes up with things that make me say, "You can make that out of origami?!" I can't let him beat me!
+555|When I'm making things I lose track of time. Taiyo was making the "Eiffel Tower" out of origami. That's amazing. Taiyo is so cool.
+556|The "Milky Way" I made turned out well too.
+557|When we finished playing origami, Taiyo left the ward. I had nothing in particular to do, so I tidied up by myself in the ward.
+558|While I was tidying up, I saw Hare walking down the corridor toward the Study Room.
+559|I wondered if he was going to study. He's as hardworking as ever.
+560|Yuki and Taiyo came back to the ward.
+561|After that, Hare came back from the Study Room.
+562|An adult in a white coat called us, and we all went to the Study Room and studied.
+563|We all went back to the ward, ate dinner and slept.
+564|I woke Taiyo, and as we headed for the courtyard, we passed Hare.
+565|For Yuki's sake, we all proved that she had been able to use magic.
+566|We all went back to the ward and slept.
+567|[Chapter 3 "Hoshino, Taiyo and the Philosopher's Stone"]
+568|In Chapter 3, you can investigate the whole hospital.
+569|In Chapter 3, besides group discussion, private talks of up to two people are also allowed.
+570|You can also talk one-on-one with a particular person.
+571|Chapter 3 lasts 20 minutes.
+572|When 20 minutes have passed, each of you will vote on who among [Hare, Yuki, Taiyo, Hoshino] is the culprit.
+573|Now then, Chapter 3 starts now.
+574|Courtyard 1
+575|Staff Room
+576|Courtyard 2
+577|Library
+578|Records Room
+579|Entrance
+580|...When 20 minutes have passed, please proceed to the Culprit Vote.
+581|[Culprit Vote]
+582|From the people who know that the Philosopher's Stone exists, "Hare, Yuki, Taiyo, Hoshino," choose the person you believe is "the culprit who stole the Philosopher's Stone." All 4 players should vote at the same time (for example, by typing your answer in a chat and sending it simultaneously).
+583|Once the player with the most votes has been decided, please continue.
+584|In the case of a tie, treat both as having received the most votes and continue.
+585|Courtyard 1
+586|A large shovel had been left in the courtyard.
+587|It is the one Taiyo used to dig the hole this morning.
+588|The shovel belongs to Taiyo and is normally kept in the ward.
+589|Ward 1
+590|There is a small box with dirt on it.
+591|It is the one Taiyo brought from the courtyard, and it is empty.
+592|The Philosopher's Stone was not found in any of the four children's pockets or in the ward.
+593|Staff Room
+594|The Staff Room was locked.
+595|Courtyard 2
+596|There is a hole where the box was buried.
+597|It would be impossible to dig this hole with bare hands.
+598|With a shovel, it looks like it could be dug in 30 minutes or so.
+599|Ward 2
+600|There is a shelf at the back of the ward.
+601|The shovel is normally kept here.
+602|It would be impossible to take the shovel out while someone else is in the ward.
+603|Library
+604|There were no books of particular interest in the library.
+605|Records Room
+606|The Records Room was locked.
+607|Entrance
+608|The hospital entrance. A sturdy door.
+609|The entrance was locked.
+610|[Chapter 3 "Hoshino, Taiyo and the Philosopher's Stone" – Part 2]
+611|As a result of their deductions, the four of them settled on who the culprit probably was.
+612|The one who received the most votes denied it: {"I never stole the Philosopher's Stone!"}
+613|...An unpleasant silence fell.
+614|Suddenly, they sensed someone's presence in the hospital.
+615|The four of them decided to continue investigating a little longer.
+616|In Chapter 3 – Part 2, you can once again investigate the whole hospital.
+617|In Chapter 3 – Part 2 as well, besides group discussion, private talks of up to two people are allowed.
+618|You can also talk one-on-one with a particular person.
+619|Now then, Chapter 3 – Part 2 starts now. You have 10 minutes.
+620|Staff Room 1
+621|Staff Room 2
+622|Staff Room 3
+623|Staff Room 4
+624|...When 10 minutes have passed, please continue.

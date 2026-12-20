@@ -1,0 +1,365 @@
+# German translation, part 3 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | German text
+#
+#
+#
+#
+#
+#
+#
+#
+625|Aktenraum 1
+626|Der Aktenraum war nicht abgeschlossen.
+627|Jemand hat den Aktenraum verwüstet.
+628|Auf dem Boden lag ein Notizzettel.
+629|„Mari Sumizora hat Unterlagen gestohlen und ist geflohen.
+630|… Möglicherweise gibt es noch weiteren Schaden.“
+631|Personalzimmer 1
+632|Das Personalzimmer war nicht abgeschlossen.
+633|Es war niemand da, also schleichst du dich hinein.
+634|Dort steht ein Lagerregal.
+635|Darin lagen allerlei Werkzeuge: Schaufeln, Hämmer, Brecheisen und so weiter.
+636|… Die Schaufel scheint ein wenig schmutzig zu sein.
+637|Auch hinten im Personalzimmer gibt es eine Tür, aber sie war abgeschlossen.
+638|Bibliothek
+639|Da war ein neues Edelsteinlexikon.
+640|Du schlägst die Seite über den Stein der Weisen auf.
+641|Ein strahlend leuchtender Stein, genannt Stein der Weisen.
+642|Nur ein erstklassiger Handwerker kann ihn erschaffen, und auch nur, wenn ihm ein Wunder gelingt.
+643|Dass er jeden Wunsch erfüllt, ist nichts weiter als ein Märchen. Doch der Stein der Weisen ist als Edelstein sehr wertvoll und wird zu hohen Preisen gehandelt.
+644|Wer ihn verkauft, bekommt genug Geld, um sein Leben lang sorgenfrei zu leben.
+645|Aktenraum 2
+646|Jemand hat den Aktenraum verwüstet.
+647|Im Regal lag ein Gebäudeplan des Krankenhauses.
+648|Offenbar hat das Krankenhaus ein Untergeschoss.
+649|Von wo aus man dorthin gelangt, ist unklar.
+650|Personalzimmer 2
+651|Dort liegt ein Anwesenheitsbuch.
+652|Am 6. Juli waren vom Personal anscheinend nur „Kazu Honda“ und „Mari Sumizora“ im Dienst.
+653|Kazu Honda ist wahrscheinlich der Erwachsene in weißem Kittel, der gestern da war.
+654|Tatsächlich stand auf dem Namensschild an seiner Brust „Kazu Honda“.
+655|Personalzimmer 3
+656|Auf dem Schreibtisch lag ein neues Blatt Papier mit der Aufschrift „Untersuchungsbericht“.
+657|‚Betrifft Mari Sumizora: In letzter Zeit verschwinden häufig Dinge aus dem Personalzimmer.
+658|Ich habe einen Detektiv auf Mari Sumizora angesetzt. Wie es aussieht, ist sie hoch verschuldet.‘
+659|Personalzimmer 4
+660|Hier stehen viele Monitore, und nur einer war eingeschaltet.
+661|Darauf laufen Bilder einer Überwachungskamera.
+662|Zu sehen ist das Krankenzimmer, und auch die Aufzeichnung vom 6. Juli ließ sich ansehen.
+663|Am 6. Juli hat Hoshino das Krankenzimmer von 12 bis 17 Uhr anscheinend kein einziges Mal verlassen.
+664|Während die 4 im Krankenzimmer redeten, ging die Tür auf.
+665|Ein Erwachsener in weißem Kittel … es ist Kazu Honda.
+666|{„Mari Sumizora hat Unterlagen und anderes aus dem Krankenhaus gestohlen und ist geflohen.“}
+667|{„Sie hat sich oft verdächtig verhalten, und ich habe gegen sie ermittelt. Aber sie hat gehandelt, bevor ich sie mit den Beweisen konfrontieren konnte.“}
+668|{„Auch der Stein der Weisen geht zweifellos auf das Konto von Mari Sumizora.“}
+669|Gleichgültig und ohne jedes Gefühl reiht er die Worte aneinander. Die 4 hörten ihm geistesabwesend zu.
+670|Nachdem er das gesagt hat, verlässt der Mann in weißem Kittel das Krankenzimmer.
+671|Frau Malice hat den Stein der Weisen gestohlen.
+672|Die Beweisstücke, die bei der Suche im Krankenhaus aufgetaucht waren, und die Tatsache, dass Frau Malice, die jeden Tag da gewesen war, plötzlich verschwunden war, reichten mehr als aus, um diesen Worten zu glauben.
+673|Hares Pegasus ist verschwunden, Yuki kann keine Magie mehr anwenden, der Stein der Weisen von Taiyo und Hoshino wurde gestohlen … und nun ist auch noch Frau Malice fort.
+674|An diesem Tag schliefen die 4 ein, ohne ein einziges Wort zu wechseln.
+675|Klack, klack, klack, klack.
+676|Im Personalzimmer sitzt, vom Licht der Monitore beschienen, der Mann in weißem Kittel und tippt auf einer Tastatur.
+677|Auf den vielen Bildschirmen zeigten Überwachungskameras jeden Winkel des Krankenhauses.
+678|Versuchsperson Nr. 028 „Hare“
+679|Illusion des Pegasus verschwindet.
+680|In der Bibliothek diverse Materialien bereitgelegt. Es ist gelungen, ihn glauben zu lassen, der Pegasus sei am Ende seiner Lebensspanne gestorben.
+681|6. Juli. Erfolgreich aus der Illusion gelöst.
+682|Versuchsperson Nr. 055 „Yuki“
+683|Hegt die Illusion, Magie anwenden zu können. Aufforderung, sie nie wieder anzuwenden, blieb erfolglos.
+684|Wechsel zu Plan B. Der Plan verlief reibungslos. Es ist gelungen, sie glauben zu lassen, dass Magierinnen mit 10 Jahren ihre Magie verlieren.
+685|Versuchsperson Nr. 099 „Hoshino“, Versuchsperson Nr. 100 „Taiyo“
+686|Hegen eine gemeinsame Illusion. Erschaffen einen erfundenen Gegenstand namens Stein der Weisen.
+687|Bei gemeinsamen Illusionen kommt es leicht zu Widersprüchen in den Aussagen. Bei Versuchspersonen mit gemeinsamer Illusion ist bisher jede Loslösung fehlgeschlagen.
+688|Es ist gelungen, sie glauben zu lassen, der Stein der Weisen sei von Mari Sumizora gestohlen worden.
+689|7. Juli. Erfolgreich aus der Illusion gelöst.
+690|Als er fertig getippt hatte, atmete der Mann in weißem Kittel tief aus und ließ sich in den Stuhl zurücksinken.
+691|– Im nächsten Augenblick ertönte eine Explosion.
+692|Weiter zum letzten Kapitel →
+693|Letztes Kapitel „Die Kinder und die Illusion“
+694|Letztes Kapitel „Die Kinder und die Illusion“
+695|Von der plötzlichen Explosion und der Erschütterung schrecktet ihr aus dem Schlaf hoch.
+696|Was ist passiert? Die 4 stürzen auf den Flur.
+697|Lampen und anderes waren heruntergefallen, der Flur war völlig verwüstet, doch das Gebäude selbst scheint standgehalten zu haben.
+698|Ein leichter Brandgeruch steigt euch in die Nase.\nOb es irgendwo brennt und woher der Geruch kommt, ist unklar, aber wenn es so weitergeht, werdet ihr wahrscheinlich alle sterben.
+699|Wo sind die Erwachsenen?\nWie dem auch sei, ihr müsst zusammenarbeiten und von hier entkommen.
+700|In den letzten Tagen habt ihr so vieles verloren, aber ihr seid … doch eine Familie.
+701|Die 4 beschlossen, das Krankenhaus zu erkunden und die Flucht zu versuchen.
+702|Im letzten Kapitel könnt ihr alle Orte betreten und verlassen.
+703|Geht bei der Erkundung immer alle gemeinsam an denselben Ort und sucht nach einem Fluchtweg.
+704|Mit welchem Raum ihr anfangt, ist euch überlassen.
+705|Die Beweisstücke, die ihr bisher (in Kapitel 1 bis 3) gefunden habt (eigene Informationen, Ermittlungsergebnisse usw.), sind unten ebenfalls aufgeführt, und ihr könnt sie nutzen.
+706|Das Zeitlimit beträgt 10 Minuten. Besprecht euch in dieser Zeit alle gemeinsam und legt fest, wie ihr entkommt.
+707|Krankenzimmer
+708|Innenhof
+709|Lernraum
+710|Gebäudeplan des Krankenhauses (mit Raum ???)
+711|[Kapitel 1: Beweisliste]
+712|Ein altes, abgegriffenes Bilderbuch. Ich glaube, wir haben es als kleine Kinder zu viert gelesen. Es handelt vom Stein der Weisen, der angeblich jeden Wunsch erfüllt.
+713|[Kapitel 2: Beweisliste]
+714|・Bibliothek 1 „Über Magier“
+715|‚Jeder Magier kann nur eine einzige Art von Magie anwenden. Die Fähigkeit ist angeboren und lässt sich nicht durch Übung oder Ähnliches erlernen. Es kommt vor, dass diese Kraft eines Tages ganz plötzlich erwacht.‘
+716|・Bibliothek 2 „Über Magier 2“
+717|‚Mit 10 Jahren verlieren Magier ihre Magie.‘
+718|・Krankenzimmer 1 „Jemandes Tagebuch“
+719|Ein Tagebucheintrag auf altem, abgegriffenem Papier. Er lag unter dem Bett.
+720|‚Plötzlich kann ich keine Magie mehr anwenden. Warum nur?‘
+721|Auf dem Papier stand der Name „Miyabi“. So hieß ein Kind, das schon vor langer Zeit entlassen wurde.
+722|・Krankenzimmer 2 „Yukis Tagebuch 1“
+723|‚Ich habe zum ersten Mal Magie angewendet. Ich konnte mit Mama sprechen, die ich noch nie getroffen hatte. Mit derselben Seele kann man nur einmal sprechen, also sehen wir uns nicht wieder. Aber auch das eine Mal hat mich glücklich gemacht.‘
+724|・Krankenzimmer 3 „Yukis Tagebuch 2“
+725|‚Ein Mann in weißem Kittel hat gesagt, ich darf keine Magie mehr anwenden und auf gar keinen Fall jemandem verraten, dass ich es kann. Wenn es herauskommt, passiert anscheinend etwas Schlimmes. Solange nichts wirklich Ernstes ist, behalte ich es für mich, dass ich Magie anwenden kann …‘
+726|・Aktenraum 1 „Krankenakte: Yuki“
+727|Der Aktenraum war nicht abgeschlossen, also konntest du hinein. Ein neues Dokument.
+728|‚Bei der Patientin Yuki sind magische Kräfte erwacht. Sie ist nun eine Magierin. Da Magier verfolgt werden, muss sie verbergen, dass sie eine Magierin ist.‘
+729|・Aktenraum 2 „Krankenakte: Hare“
+730|‚Der Patient Hare scheint von Tieren geliebt zu werden. Ein Pegasus, der sonst kaum Zutrauen zu Menschen fasst, war ihm zugetan.‘
+731|・Aktenraum 3 „Krankenakte: Hoshino und Taiyo“
+732|‚Die Patienten Hoshino und Taiyo haben geschickte Hände und können einfach alles herstellen. Auf ihre Zukunft darf man gespannt sein.‘
+733|[Kapitel 3: Beweisliste]
+734|・Personalzimmer: Das Personalzimmer war nicht abgeschlossen. Es war niemand da, also schleichst du dich hinein.
+735|Dort steht ein Lagerregal. Darin lagen allerlei Werkzeuge: Schaufeln, Hämmer, Brecheisen und so weiter.
+736|Dort liegt ein Anwesenheitsbuch. Am 6. Juli waren vom Personal anscheinend nur „Kazu Honda“ und „Mari Sumizora“ da.
+737|Kazu Honda ist wahrscheinlich der Erwachsene in weißem Kittel, der gestern da war.
+738|Tatsächlich stand auf dem Namensschild an seiner Brust „Kazu Honda“.
+739|‚Betrifft Mari Sumizora: In letzter Zeit verschwinden häufig Dinge aus dem Personalzimmer. Ich habe einen Detektiv auf Mari Sumizora angesetzt. Sie war hoch verschuldet.‘
+740|Hier stehen viele Monitore, und nur einer war eingeschaltet. Darauf sind Bilder einer Überwachungskamera zu sehen.
+741|Zu sehen ist das Krankenzimmer, und auch die Aufzeichnung vom 6. Juli ließ sich ansehen.
+742|Am 6. Juli hat Hoshino das Krankenzimmer von 12 bis 17 Uhr anscheinend nicht verlassen.
+743|・Aktenraum: Der Aktenraum war nicht abgeschlossen.
+744|Der Aktenraum ist verwüstet. Auf dem Boden lag ein Notizzettel von irgendjemandem.
+745|„Mari Sumizora hat Unterlagen gestohlen und ist geflohen. Möglicherweise gibt es noch weiteren Schaden.“
+746|Der Aktenraum ist verwüstet. Im Regal lag ein Gebäudeplan des Krankenhauses. Offenbar hat das Krankenhaus ein Untergeschoss. Von wo aus man dorthin gelangt, ist unklar.
+747|・Bibliothek: Edelsteinlexikon: Ein neues Buch. Du schlägst die Seite über den Stein der Weisen auf. Ein strahlend leuchtender Stein, genannt Stein der Weisen. Nur ein erstklassiger Handwerker kann ihn erschaffen, und auch nur, wenn ihm ein Wunder gelingt.
+748|Dass er jeden Wunsch erfüllt, ist nichts weiter als ein Märchen. Doch der Stein der Weisen ist als Edelstein sehr wertvoll und wird zu hohen Preisen gehandelt. Wer ihn verkauft, bekommt genug Geld, um sein Leben lang sorgenfrei zu leben.
+749|… Wenn die 10 Minuten um sind, einigt euch auf einen Fluchtweg und geht weiter.
+750|Krankenzimmer
+751|Das Krankenzimmer der 4.
+752|Das Regal ist umgestürzt, und die Lampen sind zerbrochen.
+753|Zum Glück scheint niemand verletzt zu sein.
+754|Das Krankenzimmer hat ein Fenster zum Innenhof, aber es gibt kein einziges Fenster, durch das man nach draußen gelangen könnte.
+755|[Die Leiche von Kazu Honda]
+756|Der Mann in weißem Kittel liegt tot unter einem Regal begraben. Wahrscheinlich war es die Erschütterung von vorhin.
+757|[Monitore]
+758|Die vielen Monitore sind durch die Erschütterung heruntergefallen und alle kaputt.
+759|[Unterlagen]
+760|Das Regal war zerbrochen, und Blätter mit der Aufschrift „Akten der Versuchspersonen“ lagen auf dem Boden.
+761|Versuchsperson Nr. 010 „Yuu“. Hegte die Illusion eines Phönix, verstorben.
+762|Versuchsperson Nr. 011 „Miyabi“. Hegte die Illusion von Magie, verstorben.
+763|[Tür]
+764|Hinten im Personalzimmer gibt es eine Tür. Sie ist jedoch abgeschlossen und lässt sich nicht öffnen.
+765|Innenhof
+766|Er ist nach oben offen, sodass man den Himmel sehen kann.
+767|Das Dach ist jedoch zu hoch, um von hier aus nach draußen zu gelangen.
+768|Lernraum
+769|Der Lernraum, der von Glas umgeben war.
+770|Durch die Erschütterung von vorhin ist das gesamte Glas zersprungen.
+771|Hinten gibt es eine Tür.
+772|… Sie war nicht abgeschlossen.
+773|???
+774|Durch den Gebäudeplan aus dem Aktenraum wussten die 4, dass es ein Untergeschoss gibt, und suchen nun nach einem Weg dorthin.
+775|Die Geschichte der Baukunst, die in der Bibliothek stand.\n‚Jedes Gebäude wird auf der Grundlage vollkommener Berechnungen errichtet. Es ist reizvoll, darüber nachzudenken, warum es gerade so gebaut wurde.
+776|In einem Raum, der besonders robust gebaut ist, dürfte etwas verborgen sein.‘
+777|Das Glas im Lernraum war zersprungen, und man konnte nun in den hinteren Raum gelangen.
+778|Als sie den hinteren Raum betreten, fällt ihnen am Boden etwas Seltsames auf.
+779|Sie erinnern sich, dass im Lagerregal des Personalzimmers allerlei Werkzeuge lagen, Schaufeln, Hämmer, Brecheisen und so weiter, und holen sie herbei.
+780|Draußen ist es seltsam laut. … Ein ungutes Gefühl beschleicht sie.
+781|Als die 4 mit vereinten Kräften den Boden aufbrachen, fanden sie eine Leiter, die in die Tiefe führte.\nSie blickten in die Dunkelheit, ohne zu wissen, wohin sie führte. Die 4, die das Krankenhaus noch nie verlassen hatten, zögerten.
+782|{„Lauft weg!“}
+783|– Sie hörten die Stimme von Frau Malice.
+784|Natürlich war es nur Einbildung. Sie sehen sich um, aber Frau Malice ist nicht da.\nDoch die Stimme machte den 4 Mut, und sie beschlossen, die Leiter hinabzusteigen.
+785|Vorsichtig klettern sie die lange, lange Leiter in die Dunkelheit hinab.
+786|– Von oben dröhnt ein gewaltiger Lärm. An dem Geräusch erkannten sie, dass das Krankenhaus wohl eingestürzt war.
+787|Klack, klack, klack, klack
+788|Im Personalzimmer sitzt, vom Licht der Monitore beschienen, der Mann in weißem Kittel und tippt auf einer Tastatur.\nAuf den vielen Bildschirmen zeigten Überwachungskameras jeden Winkel des Krankenhauses.
+789|– Ich wirke an teuflischen Forschungen mit.
+790|Mein Land wird bald einen Krieg beginnen. Dafür braucht es Waffen, die denen anderer Länder überlegen sind.\nUm überlegene Waffen zu entwickeln, Menschen mit überlegenem Verstand zu erschaffen: Das war der Auftrag, den man mir gab.
+791|… Man regt eine abnorme Entwicklung des Großhirns an, vor allem des Frontallappens, und erschafft so künstlich „Genies“.
+792|Ahnungslose Kinder werden operiert und in diesem Krankenhaus zu Genies herangezogen.
+793|Alles für mein Land. Mein Herz ist schon vor langer Zeit gestorben.
+794|Die Operationen schienen geglückt, doch eines Tages zeigte sich eine Nebenwirkung des Eingriffs am Gehirn.
+795|{„Herr Doktor, im Innenhof ist eine Fee!!!“}
+796|Kurz vor ihrem 7. Geburtstag fing Versuchsperson Nr. 001 „Akane“ plötzlich an, so etwas zu sagen.\nIch ging in den Innenhof, und natürlich war da nichts dergleichen. Selbstverständlich nicht, Feen gibt es ja nur im Märchen.\nAls ich Akane diese Tatsache mitteilte, fasste sie sich an den Kopf … und starb.
+797|Versuchsperson Nr. 002 „Masami“, Versuchsperson Nr. 003 „Tamai“, Versuchsperson Nr. 004 „Airi“.\nSie alle sahen etwas, das nicht existiert, und in dem Moment, in dem sie begriffen, dass es nicht existiert, fassten sie sich an den Kopf und starben.
+798|Ich beschloss, dieses Phänomen [Illusionskrankheit] zu nennen.
+799|Kinder, die am Gehirn operiert wurden, entwickeln eines Tages ganz plötzlich eine Illusion. Sie sind überzeugt, dass etwas existiert, das es gar nicht gibt.\nUnd wenn sie begreifen, dass diese Illusion nicht existiert, sterben sie.
+800|Ich entwarf einen Plan, um die Kinder aus ihren Illusionen zu lösen.\nEinen Plan, der sie glauben lässt, dass ihre Illusionen wirklich existierten und aus einem anderen Grund verschwunden sind.\nIch scheiterte wieder und wieder, und sehr viele Kinder starben.
+801|… Es gibt kein Zurück mehr. Ich habe meinen Stolz als Forscher.
+802|Nur 4 Kinder haben überlebt.\nIch habe meine Seele dem Teufel verkauft. Wenn ich nicht wenigstens bei einem Kind Erfolg habe, bin ich wirklich nichts als ein Mörder.
+803|Versuchsperson Nr. 028 „Hare“\nIllusion des Pegasus verschwindet.\nIn der Bibliothek diverse Materialien bereitgelegt. Es ist gelungen, ihn glauben zu lassen, der Pegasus sei am Ende seiner Lebensspanne gestorben.\n6. Juli. Erfolgreich aus der Illusion gelöst.
+804|Versuchsperson Nr. 055 „Yuki“\nHegt die Illusion, Magie anwenden zu können. Aufforderung, sie nie wieder anzuwenden, blieb erfolglos.\nWechsel zu Plan B. Der Plan verlief reibungslos. Es ist gelungen, sie glauben zu lassen, dass Magierinnen mit 10 Jahren ihre Magie verlieren.\n6. Juli. Erfolgreich aus der Illusion gelöst.
+805|Versuchsperson Nr. 099 „Hoshino“, Versuchsperson Nr. 100 „Taiyo“\nHegen eine gemeinsame Illusion. Erschaffen einen erfundenen Gegenstand namens Stein der Weisen.\nBei gemeinsamen Illusionen kommt es leicht zu Widersprüchen in den Aussagen. Bei Versuchspersonen mit gemeinsamer Illusion ist bisher jede Loslösung fehlgeschlagen.\nEs ist gelungen, sie glauben zu lassen, der Stein der Weisen sei von Mari Sumizora gestohlen worden.\n7. Juli. Erfolgreich aus der Illusion gelöst.
+806|– Die Illusionen der Kinder verschwinden eines Tages ganz plötzlich, ohne jedes Vorzeichen.
+807|Um darauf reagieren zu können, ließ ich im ganzen Krankenhaus Überwachungskameras anbringen und beobachtete sie rund um die Uhr.
+808|Hare entwickelte eines Tages die Illusion eines Pegasus, und dann konnte er ihn plötzlich nicht mehr sehen.\nIch hatte vorsorglich Nachschlagewerke anfertigen lassen, die es gar nicht gibt, etwa das Lexikon der Fabelwesen.
+809|Als es so weit war, brauchte ich sie nur in die Bibliothek zu legen, und die Kinder schlossen von selbst, dass der Pegasus am Ende seiner Lebensspanne gestorben war.
+810|Yuki sehnte sich nach Magie.
+811|Ich dachte, es genüge, ihr die Anwendung von Magie zu verbieten, doch sie versuchte es von sich aus.\nDamit sie nicht bemerkt, dass die Magie eine Illusion war, brachte ich die Kinder zu dem Schluss und in den Glauben, dass man mit 10 Jahren keine Magie mehr anwenden kann.
+812|Und dann die lästigste Variante, die gemeinsame Illusion. Taiyo sprach die Illusion aus, dass {„der Stein leuchtet“}, und so sah Hoshino bald dasselbe. Bei einer gemeinsamen Illusion setzt jeder das Gesehene aus einer vagen Vorstellung zusammen. Deshalb kommt es leicht zu Widersprüchen in den Aussagen, und oft bemerken sie die Illusion.
+813|Da Taiyo und Hoshino den Stein der Weisen in eine Kiste gelegt und im Innenhof versteckt hatten, fiel ihnen offenbar nichts Ungewöhnliches auf.
+814|Ich brachte sie zu dem Schluss, dass Mari Sumizora den Stein der Weisen gestohlen hatte, und löste sie erfolgreich aus der gemeinsamen Illusion.
+815|Und dann –.
+816|Mit dem Verschwinden von Mari Sumizora ist auch das größte Problem gelöst.
+817|Die gemeinsame Illusion, die alle 4 hegten, [Mari Sumizora], ist verschwunden.
+818|Welche Gestalt hatte Mari Sumizora wohl in den Augen der Kinder?
+819|Sie existiert nur in der Illusion der Kinder, und ich weiß nicht einmal, mit welchen Schriftzeichen ihr Name geschrieben wird.
+820|Aber immer wenn die Kinder von ihr sprachen, und nur dann, wirkten sie wirklich glücklich.
+821|… Damit sind 4 Genies vollendet.
+822|Was wird aus diesem Land, aus dieser Welt werden? War es richtig, was ich getan habe?
+823|Ich bete, dass es in der Zukunft der Kinder Hoffnung gibt.
+824|Finale „Malice der Illusion“
+825|???
+826|Ein rätselhafter Raum zwischen dem Personalzimmer und dem Lernraum.
+827|Auch die Lampen sind nicht zerbrochen, und es ist anzunehmen, dass er besonders robust gebaut ist.
+828|Tische und Regale stehen darin, aber nichts, was besonders nützlich aussieht.
+829|Der Boden von ???
+830|Finale „Malice der Illusion“
+831|Langsam und vorsichtig steigen die 4 in die Tiefe hinab.
+832|Auch die Leiter, die scheinbar kein Ende nahm, war schließlich zu Ende.
+833|Hier unten scheint es Strom zu geben, denn hier und da brennt Licht.
+834|{Hare: „Was sollen wir denn jetzt machen? Ich war ja noch nie außerhalb des Krankenhauses …“}\nHare murmelte es beklommen, und seine Stimme hallte durch den unterirdischen Gang.
+835|{Yuki: „Keine Sorge. Mit Hare … wir zusammen schaffen das schon irgendwie.“}\nZaghaft geht Yuki den unterirdischen Gang entlang.
+836|{Hoshino: „Wo sind wir hier wohl? Ob das Krankenhaus … ob Frau Malice in Ordnung ist …?“}\nHoshino sah Taiyo an, als sie das sagte.
+837|{Taiyo: „Vergiss die bloß! Die hat unseren Schatz geklaut!!“}\nTaiyo wurde laut, als wäre es ihm eben wieder eingefallen.
+838|– Aus der Tiefe des unterirdischen Gangs sind Schritte zu hören.
+839|Und nicht nur ein oder zwei. Es sind die Schritte von bestimmt zehn Menschen.
+840|Der Instinkt warnt sie: Flieht! Sie sehen sich nach einem Versteck um, aber es gibt keinen Weg außer der Leiter, über die sie gekommen sind.
+841|Da liegt eine weggeworfene Kiste, in die kleine Kinder gerade so hineinpassen.\nHare und Yuki mussten sich nicht einmal absprechen. Für sie als die Älteren war es selbstverständlich, was zu tun war.
+842|Sie schieben Hoshino und Taiyo in die Kiste, sagen nur: {„Gebt auf keinen Fall einen Mucks von euch“}, und schließen den Deckel.
+843|Wenige Sekunden später tauchten vor Hare und Yuki Leute auf, die wie Soldaten gekleidet waren.
+844|Taiyo und Hoshino konnten nichts tun. Sie saßen nur zitternd in der Dunkelheit.
+845|2035: Die Forschungseinrichtung eines gewissen Landes wird bombardiert.
+846|Eine riesige unterirdische Anlage wird entdeckt, und die zwei dort befindlichen Versuchspersonen (Hare und Yuki) werden vom feindlichen Land verschleppt.
+847|2036: In der riesigen unterirdischen Anlage entdecken Taiyo und Hoshino eine Forschungseinrichtung.
+848|2038: Sie bringen die unterirdische Forschungseinrichtung unter ihre Kontrolle und bauen den Untergrund immer weiter aus.
+849|2039: Der Dritte Weltkrieg bricht aus.
+850|2042: Die Weltbevölkerung halbiert sich.
+851|2044: Taiyo und Hoshino vollenden unter der Erde einen eigenen Staat.
+852|2045: Ein Werk zur Entwicklung biologischer Waffen wird bombardiert, und ein Virus breitet sich aus.
+853|2046: Die Weltbevölkerung schrumpft auf ein Zehntel.
+854|2047: Das Virus schwächt sich nicht ab und erfasst die ganze Welt.
+855|2048: Was von der Menschheit übrig ist, zieht unter die Erde.
+856|2050: Alle Zugänge zur Oberfläche bis auf einen werden verschlossen, und der unterirdische Schutzraum wird erweitert.
+857|2070: „Hyperion“, der Turm, der zur Oberfläche führt, wird vollendet.
+858|3000: Friedliche Zeiten vergehen.
+859|3048:
+860|Fortsetzung in „Malice des Sternenhimmels“.
+861|Titelbild der Untergrund-Route mit Logo
+862|{„Was sollen wir denn jetzt machen? Ich war ja noch nie außerhalb des Krankenhauses …“}\nHare murmelte es beklommen, und seine Stimme hallte durch den unterirdischen Gang.
+863|{„Keine Sorge. Mit Hare … wir zusammen schaffen das schon irgendwie.“}\nZaghaft geht Yuki den unterirdischen Gang entlang.
+864|{„Wo sind wir hier wohl? Ob das Krankenhaus … ob Frau Malice in Ordnung ist …?“}\nHoshino sah Taiyo an, als sie das sagte.
+865|{„Vergiss die bloß! Die hat unseren Schatz geklaut!!“}\nTaiyo wurde laut, als wäre es ihm eben wieder eingefallen.
+866|Ihre Sprache ist nicht zu verstehen, aber sie scheinen nichts Böses im Sinn zu haben.\nDie Soldaten nahmen die beiden fest und verließen den unterirdischen Gang.
+867|2035: Die Forschungseinrichtung eines gewissen Landes wird bombardiert. Eine riesige unterirdische Anlage wird entdeckt, und die zwei dort befindlichen Versuchspersonen werden in Gewahrsam genommen.
+868|2036: Die zwei Versuchspersonen (Hare und Yuki) stoßen zu einem Forschungsteam für die Entwicklung biologischer Waffen.
+869|2044: Hare und Yuki vollenden ein Virus.
+870|2045: Ein Werk zur Entwicklung biologischer Waffen wird bombardiert, und das Virus breitet sich aus.
+871|2048: Die Wirtschaft kommt weltweit vollständig zum Erliegen.
+872|2049: In verschiedenen Teilen Japans tauchen Menschen auf, die Antikörper gegen das Virus besitzen.
+873|2050: Japans Bevölkerung sinkt auf etwa 100.000.
+874|2100: Das Virus, das sich über ganz Japan ausgebreitet hat, wird „Malice“ genannt und ließ die Luft violett leuchten.
+875|2101: Die verbliebenen Menschen gründen in ganz Japan Siedlungen und entwickeln sich nach und nach weiter.
+876|2500: Japans Bevölkerung erreicht 1 Million. Mithilfe der Wissenschaft und anderer Errungenschaften der alten Zivilisation wird die Zivilisation nach und nach zurückgewonnen.
+877|2800: In „Fukuoka“, „Osaka“, „Hokkaido“, „Nagoya“ und „Tokio“ werden jeweils eigene Staaten gegründet.
+878|2850: Die Bevölkerung des [Staates Tokio], gegründet im ehemaligen „Tokio“, erreicht 200.000.
+879|3000: Im [Staat Tokio] wird auf vielfältige Weise geforscht, um „Malice“ auszurotten und die natürliche Lebensspanne zurückzugewinnen.
+880|Infolgedessen entwickelt er sich zu einem rationalen Staat, der ganz auf die Wissenschaft setzt.
+881|3048
+882|Fortsetzung in „Malice der Verwüstung“.
+883|Titelbild der Oberflächen-Route mit Logo
+884|[Q&A]
+885|Eine richtige Erläuterung ist es kaum, aber hier findet ihr ein paar einfache Erklärungen zu Malice der Illusion.
+886|Es sind ergänzende Inhalte, die ohne Rücksicht auf die Atmosphäre der Spielwelt geschrieben sind. Schaut also gern rein, wenn es euch interessiert!
+887|Q&A
+888|Szenario: Ibara Yugi
+889|Illustration: Erisaki
+890|Mitwirkung: Orange
+891|Besonderer Dank an alle, die an den Testspielen teilgenommen haben (ohne Anrede, in beliebiger Reihenfolge)
+892|Tamai, Zakuro, Filialleiter Miyabi, Nyanko
+893|Asuka, ATS, Tsumiki, Yuki
+894|SHO, Karakuro, Sogabe, Demi
+895|Shiro, Ugetsu, Shion, Hiroha Kanzashi
+896|Zum Schluss.
+897|Vielen herzlichen Dank, dass ihr das Krimispiel „Malice der Illusion“ gespielt habt.
+898|Auf derselben Website gibt es noch weitere kostenlose Krimispiele. Spielt sie gern, wenn ihr mögt!
+899|Da man ein Krimispiel nur einmal spielen kann, sind Spoiler in sozialen Netzwerken und anderswo untersagt.
+900|Bitte lest unten [Nach dem Krimispiel].
+901|Ab hier kommt Werbung!
+902|Wenn ihr etwas Zeit habt, würden wir uns freuen, wenn ihr einen Blick darauf werft.
+903|Die Welt 1000 Jahre nach Malice der Illusion.
+904|Die Geschichten vom Untergrund und von der Oberfläche, „Malice des Sternenhimmels“ und „Malice der Verwüstung“, laufen gerade!
+905|Man kann sie in Krimispiel-Fachgeschäften in ganz Japan spielen. Schaut vorbei, wenn ihr Lust habt!
+906|Malice des Sternenhimmels ist außerdem als Box-Ausgabe erhältlich. Wir freuen uns, wenn ihr auch sie unterstützt!
+907|Auf Twitter und anderswo gibt es aktuelle Informationen. Folgt uns gern.
+908|Wenn ihr eure Eindrücke teilt oder etwas retweetet, macht der Autor Luftsprünge!
+909|Ibara Yugi
+910|[Nach dem Krimispiel]
+911|Der Boden von ???
+912|Beim Untersuchen des Bodens hast du bemerkt, dass sich darunter ein Hohlraum befindet.
+913|Mit Werkzeug ließe sich der Boden wohl aufbrechen.
+914|– Eines Tages fiel Wissen vom Himmel.
+915|Personenzahl: 7 Spielende + 1 Spielleitung, insgesamt 8
+916|Spieldauer: 4 bis 5 Stunden
+917|Schwierigkeit: für Einsteiger
+918|Läuft derzeit in Krimispiel-Fachgeschäften in ganz Japan.
+919|Informationen zur Box-Ausgabe findet ihr auf BOOTH.
+920|Hier kaufen
+921|Bild 24
+922|– Der Himmel ist nicht zu sehen.
+923|Spieldauer: 4 Stunden
+924|Schwierigkeit: für Fortgeschrittene bis Profis
+925|Wegen Aufführungslizenzen und Ähnlichem meldet euch bitte über das Kontaktformular.
+926|„Malice der Illusion – Q&A“
+927|„Malice der Illusion – Q&A“
+928|Die Q&A-Ecke, die ich eigentlich gar nicht schreiben wollte.
+929|Ein kleines Extra.
+930|F: Wie kann man darauf kommen, dass Mari Sumizora eine Illusion ist?
+931|A: Wer es bemerkt, stirbt, also kann man es nicht bemerken. Mari Sumizora ist die erste Illusion, die Hare je hatte, und auch den Namen hat er sich ausgedacht. Alle hörten seine Worte und waren überzeugt, dass es sie gibt.
+932|Deshalb ist ihr Name nur mündlich weitergegeben worden, und alle stellen sich für „Sumizora Mari“ andere Kanji (Schriftzeichen) vor. (Siehe die Handouts zu Kapitel 1.)
+933|Sollte irgendein genialer Kopf beim Spielen darauf kommen … stirbt er!
+934|F: Wie ist die Beweisführung in Kapitel 3 gedacht?
+935|A: In der ersten Hälfte von Kapitel 3 sucht ihr den Täter, der den Stein der Weisen aus dem Innenhof hätte stehlen können.
+936|Um den Stein der Weisen zu stehlen, muss man die Schaufel aus dem Krankenzimmer holen und in den Innenhof gehen.
+937|Das heißt: allein im Krankenzimmer sein → allein im Innenhof sein.
+938|Infrage kommt nur, wer das konnte.
+939|Wenn man genau prüft, was alle am 6. Juli getan haben, hätte einzig Hoshino den Stein der Weisen stehlen können.
+940|Wurde Hoshino in die Enge getrieben? Tut mir leid, ja?
+941|F: Was ist in der zweiten Hälfte von Kapitel 3 passiert?
+942|A: In der ersten Hälfte von Kapitel 3 beobachtet Kazu Honda im Personalzimmer die Überwachungskameras und bemerkt, dass die Illusion des Steins der Weisen verschwunden ist und die Kinder nach dem Täter suchen. Da Taiyo glaubt, dass ihn jemand gestohlen hat, würden sie die Illusion bemerken, wenn der Stein der Weisen nirgends im Krankenhaus zu finden ist.
+943|Also fasste Kazu Honda den Plan, Mari Sumizora die Tat anzuhängen und es so aussehen zu lassen, als hätte sie ihn mitgenommen. Eilig bereitete er den Untersuchungsbericht und anderes vor, schloss das Personalzimmer auf, verwüstete den Aktenraum und versteckte sich.
+944|F: Heißt es „neu“, weil Kazu Honda die Sachen vorbereitet hat?
+945|A: Genau. Alle Materialien, die Kazu Honda vorbereitet hat, sind als „neu“ beschrieben.
+946|F: Wie kann man darauf kommen, dass im Boden eine Leiter ist?
+947|A: Scrollt bei [???] nach unten!
+948|F: Gibt es Pegasusse?
+949|A: Nein.
+950|F: Gibt es Magie?
+951|A: Nein.
+952|F: Gibt es den Stein der Weisen?
+953|A: Nein.
+954|Nach dem Krimispiel
+955|□ Nach dem Krimispiel
+956|Gut gemacht, alle miteinander! Danke für die schöne Zeit!
+957|Wie ihr wisst, kann man ein Krimispiel nur ein einziges Mal im Leben spielen.
+958|Spoiler in sozialen Netzwerken und anderswo nehmen anderen daher den Spaß.
+959|× Spoiler-Leitfaden: Was ihr nicht schreiben dürft.
+960|Über den Inhalt des Spiels darf man grundsätzlich nichts schreiben.
+961|„Ich war der Täter“ sowieso nicht, aber auch „Ich bin nicht auf den Täter gekommen“ ist ein Spoiler.
+962|In sozialen Netzwerken erscheinen die Beiträge der Teilnehmenden nun einmal in Echtzeit.
+963|Ein solcher Beitrag verrät, dass die Figur der Person, die ihn geschrieben hat, nicht der Täter ist. Seid also auch damit bitte sehr vorsichtig.
+964|Schon dass es „einen Täter gab“, kann ein Spoiler sein. Am sichersten ist es, gar nichts über einen Täter zu schreiben!
+965|〇 Spoiler-Leitfaden: Was ihr schreiben dürft.
+966|„Die Welt der Geschichte war toll!“ „Krimispiele sind das Größte!“ „Kann ich allen nur empfehlen!“
+967|„Krimispiele sind das Größte♪“ „Ich liebe Ibara Yugi!“
+968|So viel Vorsicht mag etwas steif wirken, aber solche Sachen dürft ihr schreiben, so viel ihr wollt!
+969|Es liegt in der Natur von Krimispielen, dass wir über den Inhalt des Szenarios rein gar nichts verraten können.
+970|Deshalb ist die Mundpropaganda aller, die gespielt haben, die beste Werbung.
+971|Wenn es euch gefallen hat, wäre es eine große Ermutigung, wenn ihr auf Twitter oder anderswo etwas mit dem Hashtag #イバラユーギ oder dem Namen des gespielten Szenarios als Hashtag schreibt.
+972|Vielen Dank, dass ihr ein Krimispiel gespielt habt.
+973|Wenn ich euch bei der Geschichte, die ihr erschaffen habt, auch nur ein wenig helfen und einer eurer Gefährten sein konnte, freue ich mich als Autor des Szenarios sehr.
+974|Wir sehen uns in einer anderen Geschichte wieder.
+975|[Ibara Yugi]
+976|[Kapitel 1: Beweisliste]
+977|[Kapitel 2: Beweisliste]
+978|[Kapitel 3: Beweisliste]

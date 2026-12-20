@@ -1,0 +1,357 @@
+# English translation, part 1 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | English text
+#
+#
+#
+#
+#
+#
+#
+#
+#
+0|Murder Mystery "Malice of Illusion"
+1|Malice of Illusion key visual with logo
+2|Murder Mystery "Malice of Illusion"
+3|Players: exactly 4. No GM (game master) needed.
+4|Play time: about 2 hours 30 minutes
+5|A murder mystery suited to first-timers and beginners.
+6|With a voice-call app (LINE, Discord, etc.), you can play using only a smartphone.
+7|When playing without a GM, please have one person act as the facilitator.
+8|Once every player has this page open, we recommend reading "Before You Start a Murder Mystery" below. It will help the game run smoothly.
+9|[Before You Start a Murder Mystery]
+10|White walls and ceilings, a long corridor.
+11|Transparent glass, adults in white coats, cold stares.
+12|A sterile room, four beds.
+13|...Ms. Malice.
+14|—For the children, that was the whole world.
+15|[Malice of Illusion]
+16|(Characters)
+17|"Hare"
+18|11, boy. The oldest in the hospital. Known for his curly black hair.
+19|"Yuki"
+20|10, girl. Clever, and always first on tests.
+21|"Hoshino"
+22|9, girl. The youngest, but polite and grown-up. Good with her hands.
+23|"Taiyo"
+24|9, boy. An energetic boy who is good with his hands and loves making things.
+25|Please talk among yourselves and decide which of these 4 characters each of you will play.
+26|Once you have decided, please continue.
+27|Hare
+28|Yuki
+29|Hoshino
+30|Taiyo
+31|Continue →
+32|Before You Start a Murder Mystery
+33|□ What is a murder mystery?
+34|In a murder mystery game, someone dies, or something is stolen, or something else entirely happens. Whatever it is, there will probably be an incident of some kind.
+35|Each of you will play one of the characters involved in that incident.
+36|We say "play," but it's nothing as difficult as having to become that character completely!
+37|Do it in whatever way is comfortable for you. "If I were this character, what would I do?"
+38|We hope you'll play in that kind of relaxed spirit.
+39|Also, a murder mystery is a game you can only play once in your life.
+40|So, to help you enjoy it to the fullest, there are a few things to keep in mind.
+41|・First, avoid "meta" remarks as much as you can.
+42|What does meta mean? Put simply, it is "making deductions from anything other than the information that appears in the story."
+43|For example: "You keep asking the GM questions, so you're the culprit!" or "You took a long time reading your character sheet, so you're the culprit!"
+44|That is, jumping to conclusions with that sort of reasoning.
+45|You can't help it if such thoughts cross your mind, but presenting them to the other players as deductions spoils the fun of the game, so please keep them to yourself as much as possible.
+46|Please also avoid reading the information on your character sheet aloud word for word.
+47|What is written on your character sheet is your memory.
+48|Rather than saying "It says so right here!", try to put it into your own words as much as possible when telling the others.
+49|・Second, don't get emotional.
+50|Because lying is a necessary part of a murder mystery, there will inevitably be times when you suspect others or are suspected yourself.
+51|Understand that it is all just part of the game, and try to avoid shouting, yelling, flatly dismissing others, or doing anything that makes people feel bad.
+52|Even if you raise your voice as part of your acting, the others can't tell whether it is acting or not.
+53|It's considerate to give a warning first: "I'm about to shout, but it's just acting!"
+54|・Lastly, have fun.
+55|No meta remarks! Don't get emotional! A list of nothing but rules may feel stiff, but these are all tips to help you have fun.
+56|You may end up opposing each other, suspecting and being suspected, and you may look back on what you did and think, "I messed up!"
+57|But there is no such thing as failure in a murder mystery.
+58|All of it together makes up "a single story," one that you create together, that happens only once, and that is unlike any other.
+59|As companions creating the same story, let's enjoy it!
+60|Introduction
+61|[Rules]
+62|These are the rules of the murder mystery "Malice of Illusion."
+63|Basically, you can play without any trouble just by following the instructions on each page.
+64|Everyone is free to lie, but please refrain from unnecessary lies.
+65|We also recommend playing close to your character's feelings. You'll enjoy the game all the more.
+66|You may have other questions, but you will come to understand how to play as the game goes on, so please enjoy this once-only story.
+67|Now then, everyone, please check once more which character you chose, and, making absolutely sure not to get it wrong, open your own character's sheet and read it carefully.
+68|Character sheets open in a small separate window. You can also open them in another tab. You may reread yours at any time, as often as you like.
+69|When you have finished reading your character sheet, please come back here.
+70|Reading time is about 5 minutes.
+71|When everyone has finished reading, please move on using "Continue" at the bottom.
+72|Character Sheet "Hare"
+73|Character Sheet "Taiyo"
+74|Character Sheet "Yuki"
+75|Character Sheet "Hoshino"
+76|Chapter 1: Hare
+77|"Hare"
+78|Character Sheet
+79|If you are certain that you are Hare, please scroll down.
+80|"Hare"
+81|I'm Hare, 11 years old. Apparently I'm the oldest in this hospital.
+82|There used to be lots of other children around my age, but they've all been discharged.
+83|The three who share my room, Yuki, Hoshino and Taiyo, have been with me for years now.
+84|Yuki is a girl one year younger than me. Her grades are excellent, and even though she's younger, her evaluation scores are higher than mine.
+85|Hoshino and Taiyo are both 9. I'm not about to lose on evaluation scores to two kids who are two years younger than me.
+86|But they're both good with their hands, and they fold the scraps of paper we're given into amazingly detailed things.
+87|...There's something I'm keeping secret from everyone. I've been secretly meeting a Pegasus in the courtyard.
+88|A Pegasus is an animal like a horse, with white wings and a horn. About 3 years ago, I found him collapsed in the courtyard and helped him.
+89|After that, when I was alone in the courtyard, he would sometimes come down from the sky to see me.
+90|More and more often, I've been sneaking out of the ward at night to go to the courtyard and see the Pegasus.
+91|Of course, I can't have a conversation with a Pegasus, but somehow I feel that if I told anyone he would stop coming to see me, so I've kept it secret all this time.
+92|The adults all look at us with cold eyes, like machines.
+93|But there was one adult who was different. Ms. Mari Sumizora (炭空マリ), the instructor in charge of us.
+94|Unlike the other adults, whenever we do something she gets angry right away: "You mustn't do things like that!"
+95|I happened to come across the word "malice" in an English dictionary. Apparently it means ill will.
+96|The four of us laughed together: "That's Ms. Sumizora, who's always angry!"
+97|After that, by an association like "Mari Sumizora → Mari-Su → Malice," we started calling her Ms. Malice.
+98|Whenever we call her that to her face, she gets angry without fail, though.
+99|Since about a week ago, the Pegasus has stopped coming to see me.
+100|This has never happened before. I wonder if something has happened?
+101|If the Pegasus is in trouble, I want to help him. Even if it means I can never see him again.
+102|...I'll talk to everyone about it. Yuki, Hoshino and Taiyo will definitely help me.
+103|(Goal)
+104|Find out why the Pegasus disappeared.
+105|[Unique Information]
+106|・Guidebook "About the Hospital"
+107|A new book. It describes this hospital.
+108|"A hospital built for children who lost their parents when they were very young. Here, even children without money can receive treatment."
+109|・Picture book "The Girl and Magic"
+110|An old, worn picture book. I think the four of us read it when we were little. It's the story of a girl who longed to be a mage.
+111|A mage can only ever learn one kind of magic. The story is about the girl's struggle over which magic to learn.
+112|Chapter 1: Taiyo
+113|"Taiyo"
+114|If you are certain that you are Taiyo, please scroll down.
+115|I'm Taiyo, 9 years old! Hoshino's the same age, but I was born 2 months earlier, so Hoshino's the youngest.
+116|There used to be lots of other kids around our age, but they've all been discharged.
+117|The three who share my room, Hare, Yuki and Hoshino, have been with me ever since we were born.
+118|Hare's the oldest, 11. He's like a big brother. He's kind, he's smart, and he always helps me out when I'm stuck.
+119|Yuki's 10. She's super pretty, and she's a genius who always gets the top evaluation score. Hoshino could learn a thing or two from her.
+120|Hoshino and me are the same age... well, I'm older, you know? But age-wise we're the same, so we play together a lot.
+121|She's good with her hands, and when we do origami together she comes up with the most incredible things.
+122|I love making stuff too, so playing with Hoshino is fun. ...It's not like I like her or anything, okay?
+123|...Hare seems to have something on his mind lately. Sometimes he looks up at the sky and sighs.
+124|Did something happen? If there's anything I can do, I'm there anytime!
+125|The adults all look at us with cold eyes, like machines. I'm used to it by now, though.
+126|But there's one weird adult, too. Ms. Mari Sumizora (隅空マリ), the instructor in charge of us.
+127|Unlike the other adults, whenever we do something she gets angry right away: "You mustn't do things like that!"
+128|Hare told us, "I came across the word 'malice' in an English dictionary. Apparently it means ill will."
+129|The four of us laughed together: "That's Ms. Sumizora, who's always angry!" After that, by an association like "Mari Sumizora → Mari-Su → Malice," we started calling her Ms. Malice.
+130|When we call her that to her face, we get yelled at even more, though.
+131|—One day, Hare came to the three of us with a gloomy face, wanting to talk.
+132|"The thing is, there's something I've been keeping secret from you all."
+133|What could it be? Does it have to do with whatever's been on his mind lately?
+134|"I've been secretly meeting a Pegasus in the courtyard. But lately he's stopped coming... If the Pegasus is in trouble, I want to help him. I want to know what happened. Will you help me?"
+135|I don't really get it, but if Hare's in trouble, of course I'm gonna help!
+136|Leave it to me!
+137|(Goal)
+138|Find out why the Pegasus disappeared.
+139|・Library: The History of Architecture
+140|"Every building is constructed on the basis of perfect calculations. It is interesting to consider why a building is structured the way it is.
+141|In a room that is built to be especially sturdy, something is probably hidden."
+142|・Picture book "The Boy and the Winged Horse"
+143|An old, worn picture book. I think the four of us read it when we were little. It's the story of a boy who helps an injured Pegasus and becomes friends with him.
+144|We all dreamed about the scene where he rides the Pegasus through the open sky.
+145|Chapter 1: Yuki
+146|"Yuki"
+147|If you are certain that you are Yuki, please scroll down.
+148|I'm Yuki, 10 years old. I'm one of the old-timers in this hospital.
+149|There used to be lots of other children around my age, but they've all been discharged.
+150|The three who share my room, Hare, Hoshino and Taiyo, have been with me for years now.
+151|Hare is a kind boy, one year older than me. Whenever I'm in trouble, he always helps me.
+152|Hoshino and Taiyo are both 9. They're good with their hands, and they fold the scraps of paper we're given into amazingly detailed things. Maybe they'll make things for a living someday?
+153|Studying is the only thing I'm good at. My evaluation scores are always the highest, but I have no other talents.
+154|...Hare has been acting strange lately. He sneaks out of the ward alone at night, and things like that.
+155|But Hare hasn't said anything to me, and it would be uncool to ask, so I'm pretending not to notice.
+156|Hare always helps me. If he's in trouble, I want to help him.
+157|But he seems to be enjoying himself somehow, so I don't think he's in trouble.
+158|The adults all look at us with cold eyes, like machines.
+159|But there was one adult who was different. Ms. Mari Sumizora (住空マリ), the instructor in charge of us.
+160|Unlike the other adults, whenever we do something she gets angry right away: "You mustn't do things like that!"
+161|Hare told us, "I happened to come across the word 'malice' in an English dictionary. Apparently it means ill will."
+162|The four of us laughed together: "That's Ms. Sumizora, who's always angry!" After that, by an association like "Mari Sumizora → Mari-Su → Malice," we started calling her Ms. Malice.
+163|Whenever we call her that to her face, she gets angry without fail, though. Ms. Malice is scary when she's angry, but she looks straight at us with her beautiful black eyes.
+164|—One day, Hare came to the three of us with a gloomy face, wanting to talk.
+165|I already knew, but I listened as if I didn't.
+166|It looked like Hare was trying to help someone, as always. Hare always helps me, so I want to help him.
+167|Of course I'll help.
+168|・Note "Phoenix"
+169|An old, worn note. When I opened a book in the library, a single note was tucked inside.
+170|"The phoenix suddenly disappeared. I wonder if there's some reason? I'll look into it."
+171|The name "Yuu" was written on the note. It's the name of a child who was discharged 4 years ago.
+172|・Medical text "Treating Mythical Beasts"
+173|A new medical text. It covers how to treat all kinds of animals. When I opened it to the Pegasus page, there was an entry about them.
+174|"The Pegasus does not fall ill. Its healing ability is also high, and it heals most injuries in an instant, so no treatment is necessary."
+175|Chapter 1: Hoshino
+176|"Hoshino"
+177|If you are certain that you are Hoshino, please scroll down.
+178|I am Hoshino, 9 years old. I'm the youngest in the hospital.
+179|There used to be lots of other children around my age, but they have all been discharged. I miss them.
+180|The three who share my room, Hare, Yuki and Taiyo, have always been with me.
+181|Hare is the oldest, at 11. He is a kind person I can rely on, like a big brother.
+182|Yuki is 10 and is like a big sister. She is terribly clever and always has the highest evaluation score.
+183|Compared to those two, Taiyo is still such a child. We're both 9 and only a few months apart, and yet he acts all high and mighty because he's older than me.
+184|He is good with his hands and does origami with me, and of course he has lots of good points too, though.
+185|...Hare has been acting strange lately. He is always daydreaming, and does nothing but look up at the sky.
+186|Maybe it's hard for him to rely on me because I'm younger, but Hare, Yuki and Taiyo have been with me ever since I was born, and to me they are like family.
+187|If he's in trouble, I want to help him.
+188|The adults all look at us with cold eyes, like machines.
+189|But there is one adult who is different. Ms. Mari Sumizora (澄空マリ), the instructor in charge of us.
+190|Unlike the other adults, whenever we do something she gets angry right away: "You mustn't do things like that!"
+191|Hare told us, "I came across the word 'malice' in an English dictionary. Apparently it means ill will."
+192|The four of us laughed together: "That's Ms. Sumizora, who's always angry!" After that, by an association like "Mari Sumizora → Mari-Su → Malice," we started calling her Ms. Malice.
+193|Whenever we call her that to her face, she gets angry without fail, though.
+194|I had sort of noticed, but it was hard for me to ask, so I was honestly happy that he talked to us about it.
+195|Of course, if any of us is in trouble, I want to help. That goes without saying.
+196|・Picture book "Wishes and the Philosopher's Stone"
+197|An old, worn picture book. I think the four of us read it when we were little.
+198|It is a story about the Philosopher's Stone, which is said to grant any wish.
+199|A tale that skillfully portrays all sorts of wishes and what comes of them in the end, and both the beautiful and the ugly sides of people.
+200|・Field guide "Field Guide to Mythical Beasts"
+201|A new field guide. It covers all kinds of animals. When I opened it to the Pegasus page, there was an entry about them.
+202|"The Pegasus is a short-lived creature whose natural lifespan is about 3 years. So that those it has opened its heart to will not learn of its death, it has the habit of flying away to a place where no one can see it and quietly going to sleep."
+203|Chapter 1 "Hare and the Pegasus"
+204|Chapter 1 "Hare and the Pegasus"
+205|—July 6, 2035. Early morning.
+206|In the hospital, with the morning sun shining in, the four children woke up. Hare began to speak, in a somewhat more serious mood than usual.
+207|{"Something might have happened to the Pegasus. What should I do?"}
+208|If Hare was in trouble, of course they wanted to help him.
+209|But the four of them had been raised in the hospital ever since they were born, and they knew next to nothing about Pegasuses.
+210|Fortunately, this hospital had a library, with all sorts of books in it.
+211|Let's look into the Pegasus and find the cause.
+212|In Chapter 1, you can read books in the library.
+213|The books each of you read in the library are listed in the section marked [Unique Information].
+214|Chapter 1 is a tutorial. Exchange all of your information as far as you can, and practice speaking up.
+215|In Chapter 1, only group discussion (everyone talking together) is allowed. Please discuss what happened to the Pegasus.
+216|Now then, Chapter 1 starts now. You have 7 minutes.
+217|...When 7 minutes have passed, please continue.
+218|{"Hey! What are you doing?! You can't just go into the library without permission!"}
+219|—It's Ms. Malice's voice!
+220|The four of them scrambled to run away, but of course there was nowhere to run, and they were found all too easily.
+221|{Hare: "Ms. Ma... Mari! I'm sorry, I'm the one who asked them to help me. It's not their fault!"}
+222|Hare bowed his head and apologized.
+223|{Yuki: "Ms. Ma... Mari. Hare was in trouble, so I wanted to help him. I went into the library without permission too, so I'm just as much to blame."}
+224|Yuki, too, apologized honestly.
+225|{Hoshino: "Ms. Ma... Mari. You can scold us later, so I would like you to listen to what Hare has to say. Please."}
+226|Hoshino, too, stood up straight and bowed her head.
+227|{Taiyo: "Ms. Malice... no, wait, Ms. Mari!! I'm begging you too!! Hare's in trouble!"}
+228|Taiyo put his hands together and pleaded.
+229|Seeing the four of them like that, Ms. Malice smiled a little, then spoke as if to hide it.
+230|{"Who are you calling Malice?! You'll be writing me a letter of apology later, all right? ...For now, let's hear what Hare has to say."}
+231|That the Pegasus had disappeared. That a Pegasus suffers neither injury nor illness. That about 3 years had passed since Hare first met the Pegasus... That a Pegasus's lifespan is about 3 years, and that it meets its death in secret so that no one will find out.
+232|From the information the four of them had looked up in the library, they already knew the answer.
+233|But they didn't want to accept it, and so, believing that Ms. Malice would give them a nicer answer, they asked her.
+234|Ms. Malice quietly shook her head and said to Hare, {"Let's make a grave for the Pegasus, all right?"}
+235|Hare was clever, so of course he understood what Ms. Malice's words meant, but he ran off without answering.
+236|Chapter 2 "Yuki and the Last Magic"
+237|Chapter 2 "Yuki and the Last Magic"
+238|In Chapter 2, new character sheets are handed out.
+239|Please open your own character's sheet and read it carefully.
+240|Character sheets open in a small separate window. You can also open them in another tab. You may reread yours at any time, as often as you like.
+241|Chapter 2: Hare
+242|Carried away by my feelings, I ran out of the library and came back to the ward. I cried a little, and began to calm down.
+243|Everyone came back to the ward. "Sorry about before," I said, smiling as much like usual as I could.
+244|After a while, an adult in a white coat came to get us.
+245|"It's time," we were told in a cold tone, and we moved to the Study Room. As always, we studied in a room surrounded by glass, watched by adults in white coats. This is the everyday life that has gone on for as long as we can remember, and to us it is "normal."
+246|These surroundings aren't pleasant, but I don't dislike learning itself.
+247|Ms. Malice is strict and gets angry a lot, but unlike the other adults, she doesn't look at us with cold eyes from the other side of the glass.
+248|She treats us as fellow human beings.
+249|—A day like any other was coming to an end.
+250|The four of us who share the room get along well, and we're like a real family.
+251|The night grew quiet. Unable to sleep, I slipped out of the room.
+252|...The Pegasus reached the end of his lifespan and died.
+253|I understood that, and I couldn't make everyone worry any more. But I wanted to look up at the night sky one last time and say goodbye. I went to the courtyard and gazed up at the sky.
+254|"Hare, are you all right?"
+255|At the sudden voice I turned around, and there was Yuki.
+256|"Yeah, thanks, Yuki. I'm all right now."
+257|So I had made her worry after all. I said it with the best smile I could manage.
+258|—Yuki stood up as if she had made up her mind. She looked at me with unwavering eyes and spoke.
+259|"...Hare, I've kept it secret all this time, but the truth is, I can use magic."
+260|Magic? I'd heard of it, but really? Yuki cut me off as I was about to ask.
+261|"It's magic that lets you talk, just once, with a person or animal that has died. In the world outside the hospital, mages are apparently persecuted, so the adults told me I must never tell anyone. But seeing you in so much pain, I couldn't bear it..."
+262|Yuki's face was serious, and I wanted to believe her words.
+263|If I can talk to the Pegasus just one more time, I want to tell him "thank you."
+264|Yuki chanted something that sounded like a spell.
+265|...She repeated it again and again, but nothing happened.
+266|"...That's enough, Yuki."
+267|It's not Yuki's fault, I know that. She was trying to comfort me. But I couldn't forgive that lie.
+268|I glared at her and left the courtyard.
+269|For some reason Hoshino and Taiyo were in the corridor, but I was in no mood to talk to them, and I went straight back to the ward.
+270|Chapter 2: Yuki
+271|Hare ran out of the library. Hare is the oldest, after all. I'm sure he doesn't want everyone to see him cry.
+272|When we went back to the ward a little later, Hare was smiling, no different from usual. "Sorry about before."
+273|After a while, an adult in a white coat came to get us.
+274|"It's time," we were told in a cold tone, and we moved to the Study Room. As always, we studied in a room surrounded by glass, watched by adults in white coats. This is the everyday life that has gone on for as long as we can remember, and to us it is "normal."
+275|But of course I'm sick of the adults' cold stares, and I want to know why we are the only ones who can't be discharged.
+276|No matter how many times I ask Ms. Malice, she only looks apologetic and tells me nothing.
+277|I like studying because I'm good at it, but these surroundings are the one thing I can't bring myself to like.
+278|—Night fell, and a day like any other was coming to an end.
+279|When the four of us are talking before bed, I'm truly happy.
+280|Late at night, Hare slipped out of the room.
+281|...I'd sort of noticed that Hare was acting strange.
+282|When I went to the courtyard, Hare was looking up at the night sky.
+283|When I called out to him, he looked at me in surprise, and then his face turned gentle right away.
+284|Seeing Hare's lonely smile, I made up my mind.
+285|—I'll use magic.
+286|Hearing what I said, Hare was about to ask me something, but I cut him off and went on.
+287|"It's magic that lets you talk, just once, with a person or animal that has died. In the world outside the hospital, mages are apparently persecuted, so the adults told me I must never tell anyone. But seeing you in so much pain, I couldn't bear it...
+288|A long time ago, I used this magic and talked with my dead mother, just once."
+289|I chanted the spell.
+290|...The Pegasus's soul didn't appear. Why?!
+291|I repeated it again and again, but nothing happened.
+292|Hare glared at me and left the courtyard.
+293|Why did he look at me like that? Believe me, Hare. I really could use magic. I wasn't lying.
+294|I hurried to follow him, but in the corridor Hoshino and Taiyo called out to me.
+295|What were those two doing in a place like this at this hour?
+296|But the fear that Hare might hate me now was stronger than that question, and I decided to tell the two of them what had happened in the courtyard.
+297|Chapter 2: Taiyo
+298|Hare ran out of the library. It's because the Pegasus died... A man doesn't want girls to see him cry. I get it!
+299|When we went back to the ward a little later, Hare smiled like nothing had happened. "Sorry about before."
+300|After a while, an adult in a white coat came to get us.
+301|"It's time," we were told in a flat tone, and we moved to the Study Room. We studied in a room surrounded by glass, watched by adults in white coats. This is the everyday life that's gone on for as long as we can remember, and to us it's "normal."
+302|I'm not that good at studying, and being watched the whole time wears me out.
+303|Ms. Malice is the only one who doesn't look at us with those eyes. She's strict, but... she's a good teacher.
+304|When the four of us are talking in bed before we go to sleep, it's the best. I slowly drifted off just like that.
+305|"...Taiyo, Taiyo!!"
+306|I was having a kind of bad dream. I heard Hoshino's voice. I opened my eyes a crack, and Hoshino was shaking me.
+307|The sky outside the window was pitch black, so I figured it was still the middle of the night.
+308|"What is it... at this hour?" I asked Hoshino, and she told me Hare and Yuki were gone from the ward.
+309|I remembered the dream I'd just had. A dream where the treasure Hoshino and I keep hidden, the "Philosopher's Stone," was gone.
+310|"Maybe they went to take the 'Philosopher's Stone' we've been hiding?!"
+311|I was half asleep, and it just came out. If I'd thought about it calmly, there's no way Hare and Yuki would ever steal.
+312|Maybe my words made Hoshino uneasy too, because we ended up going to the courtyard.
+313|On our way down the dim corridor to the courtyard, someone came running.
+314|It was Hare. He passed us without a word and went back to the ward.
+315|He looked kind of angry, which is rare for him. While I was standing there shaken, wondering what had happened, Yuki came out of the courtyard too.
+316|"Hare might hate me now... I'm not lying. I want you to believe me.
+317|I want you to help me prove it."
+318|That's what Yuki told us, her eyes wet, sounding like she was about to cry.
+319|I can't imagine Hare making a girl cry.
+320|He's always nagging me that I have to be nice to girls.
+321|What happened?
+322|Hoshino and I waited a bit for Yuki to calm down, then decided to hear her out.
+323|Because I don't want to see Hare and Yuki fight.
+324|Chapter 2: Hoshino
+325|Hare ran out of the library. It was because he had learned that his friend, the Pegasus, had died.
+326|When we went back to the ward a little later, Hare smiled as if nothing had happened. "Sorry about before."
+327|After a while, an adult in a white coat came to get us.
+328|"It's time," we were told in a flat tone, and we moved to the Study Room. We studied in a room surrounded by glass, watched by adults in white coats. This is the everyday life that has gone on for as long as we can remember, and to us it is "normal."
+329|Those normal days wear me out too. If I still enjoyed them, it was because everyone was there.
+330|And because, among the adults, there was Ms. Malice, who gets angry and laughs with us on our own level.
+331|I also love making things with Taiyo, and, actually, the two of us have a secret.
+332|When the four of us are talking in bed before we go to sleep, I am happy.
+333|That day I had an uneasy feeling for some reason, and I woke up late at night.
+334|When I looked at the beds, Hare and Yuki were not there. I thought about going to look for them, but going alone was a little scary, so I woke Taiyo.
+335|"What is it... at this hour?" Taiyo was grumpy at first, but when I explained the situation he got up for me.
+336|Taiyo said this in a panic.
+337|Surely not. Hare and Yuki would never steal our treasure.
+338|But once he had said it, I couldn't help worrying, and I left the ward with Taiyo to check on the Philosopher's Stone we had buried in the courtyard.
+339|...Because that is a secret only Taiyo and I share.
+340|On our way down the dim corridor to the courtyard, someone came running. It was Hare, who ran past us and went back to the ward.
+341|Hare looked angry. While I was standing there shaken, wondering what had happened, Yuki came out of the courtyard.
+342|"Hare might hate me now... I'm not lying. I want you to help me prove it."
+343|Yuki said this to us, sounding as if she was about to cry.
+344|Taiyo and I waited a little for Yuki to calm down, and decided to listen to her story.

@@ -1,0 +1,292 @@
+# Indonesian translation, part 2 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | Indonesian text
+#
+#
+#
+#
+#
+#
+#
+#
+#
+345|—6 Juli 2035. Larut malam.
+346|Di lorong panjang yang sunyi senyap, Hoshino dan Taiyo mendengarkan cerita Yuki.
+347|{“Dia kelihatan kesepian sejak Pegasus tidak ada, dan aku ingin membantunya. Jadi kugunakan sihir supaya dia bisa bertemu Pegasus sekali lagi untuk terakhir kalinya.”}
+348|{“Tapi entah kenapa aku tidak bisa menggunakan sihir lagi, dan mungkin Hare menganggapku pembohong. Aku ingin membuktikan bahwa aku benar-benar pernah bisa menggunakan sihir.”}
+349|{“Dan aku ingin tahu kenapa aku tidak bisa menggunakan sihir lagi.”}
+350|Setelah mendengar isi hati Yuki, mereka bertiga kembali ke kamar.
+351|Waktu hal itu disampaikan kepada Hare, tentu saja dia setengah ragu, tetapi keinginannya untuk memercayai kata-kata Yuki lebih kuat. Mereka pun memutuskan untuk menyelidiki sihir bersama-sama.
+352|Dalam Bab 2, kalian bisa menyelidiki seluruh rumah sakit.
+353|Dari daftar tempat di bawah, setiap orang bisa menyelidiki 2 tempat.
+354|Tempat yang sudah dipilih orang lain tidak bisa dipilih lagi.
+355|Berundinglah bersama dan tentukan siapa menyelidiki tempat mana.
+356|Sama seperti sebelumnya, dalam Bab 2 kalian hanya bisa melakukan diskusi bersama (semua orang ikut bicara).
+357|Tujuan semua orang adalah:
+358|[Membuktikan bahwa Yuki dulu bisa menggunakan sihir]
+359|[Mencari tahu kenapa dia tidak bisa menggunakan sihir lagi]
+360|Itulah tujuan kalian.
+361|Baiklah, Bab 2 dimulai sekarang. Waktunya 10 menit.
+362|[Daftar Tempat yang Bisa Diselidiki]
+363|Kamar Rawat 1
+364|Ruang Arsip 1
+365|Perpustakaan 1
+366|Kamar Rawat 2
+367|Kamar Rawat 3
+368|Ruang Arsip 2
+369|Ruang Arsip 3
+370|Perpustakaan 2
+371|Denah Rumah Sakit
+372|...Setelah 10 menit berlalu, silakan lanjut.
+373|Kamar Rawat 1 “Buku Harian Seseorang”
+374|Kamar Rawat 1 “Buku Harian Seseorang”
+375|Catatan harian yang ditulis di kertas yang tua dan usang.
+376|Tergeletak di bawah ranjang.
+377|“Tiba-tiba aku tidak bisa menggunakan sihir lagi.
+378|Kenapa, ya?”
+379|Di kertas itu tertulis “Miyabi”.
+380|...Itu nama anak yang sudah lama sekali keluar dari rumah sakit.
+381|Ruang Arsip 1 “Rekam Medis”
+382|Ruang Arsip 1 “Rekam Medis”
+383|Ruang arsip tidak terkunci, jadi kamu bisa masuk.
+384|Dokumen baru bertuliskan “Rekam Medis: Yuki”.
+385|“Pasien Yuki telah bangkit sebagai penyihir.
+386|Karena penyihir dianiaya, kita harus memintanya menyembunyikan bahwa dirinya penyihir.”
+387|Perpustakaan 1 “Tentang Sihir”
+388|Perpustakaan 1 “Tentang Sihir”
+389|Buku baru. Isinya tentang penyihir.
+390|“Seorang penyihir hanya bisa menggunakan satu jenis sihir.
+391|Sihir adalah kemampuan bawaan yang tidak bisa dikuasai lewat latihan dan semacamnya. Suatu hari, kekuatan itu bangkit secara tiba-tiba.”
+392|Kamar Rawat 2 “Buku Harian Yuki”
+393|Kamar Rawat 2 “Buku Harian Yuki”
+394|Buku harian yang tua dan usang. Ditulis dengan tulisan tangan Yuki.
+395|“Untuk pertama kalinya aku menggunakan sihir.
+396|Aku bisa bicara dengan Ibu yang belum pernah kutemui sekali pun.
+397|Dengan jiwa yang sama aku cuma bisa bicara sekali, jadi aku tidak bisa bertemu Ibu lagi. Tapi sekali saja pun aku senang.”
+398|Kamar Rawat 3 “Buku Harian Yuki”
+399|Kamar Rawat 3 “Buku Harian Yuki”
+400|“Seorang pria berjas putih bilang aku tidak boleh menggunakan sihir lagi, dan jangan pernah memberi tahu siapa pun bahwa aku bisa menggunakannya.
+401|Di luar sana penyihir dianiaya, dan katanya akan gawat kalau sampai ketahuan.
+402|Kecuali benar-benar terpaksa, aku akan diam saja soal bisa menggunakan sihir...”
+403|Ruang Arsip 2 “Rekam Medis”
+404|Ruang Arsip 2 “Rekam Medis”
+405|Dokumen baru bertuliskan “Rekam Medis: Hare”.
+406|“Pasien Hare tampaknya disayangi hewan.
+407|Pegasus, yang biasanya sulit jinak pada manusia, akrab dengannya.”
+408|Ruang Arsip 3 “Rekam Medis”
+409|Ruang Arsip 3 “Rekam Medis”
+410|Dokumen baru bertuliskan “Rekam Medis: Hoshino dan Taiyo”.
+411|“Pasien Hoshino dan Taiyo punya tangan yang terampil dan bisa membuat apa saja.
+412|Masa depan mereka patut dinantikan.”
+413|Perpustakaan 2 “Tentang Sihir”
+414|Perpustakaan 2 “Tentang Sihir”
+415|“Sihir hanya bisa digunakan oleh anak perempuan.
+416|Begitu genap berusia 10 tahun, ia tidak bisa menggunakan sihir lagi.”
+417|{“Hei! Kalian sedang apa?! Tidak boleh berkeliaran jam segini!”}
+418|{Hare: “Bu Ma... Mari! Maaf, ada hal yang benar-benar ingin kami selidiki. Padahal aku yang paling tua, tapi malah berkeliaran tanpa izin... Mereka tidak salah!”}
+419|{Yuki: “Bu Ma... Mari. Aku yang mengusulkannya. Aku mati-matian ingin membuktikan bahwa aku tidak berbohong.”}
+420|{Hoshino: “Bu Ma... Mari. Nanti saya siap dimarahi, jadi tolong bantu kami membuktikan bahwa Yuki tidak berbohong.”}
+421|{Taiyo: “Bu Malice... eh, salah, Bu Mari!! Ibu juga nggak mau kan kalau Hare sama Yuki jadi musuhan!? Tolong bantuin kami, dong!!”}
+422|Melihat mereka berempat, Bu Malice tersenyum seolah sudah menyerah.
+423|{“Siapa yang kamu panggil Malice?! Nanti kalian harus menulis 2 lembar surat penyesalan, ya? ...Untuk sekarang, mari kita dengarkan cerita Yuki.”}
+424|Bahwa Yuki mengaku bisa menggunakan sihir tetapi ternyata tidak bisa. Rekam medis Yuki yang ada di ruang arsip. Buku tentang penyihir yang ada di perpustakaan.
+425|Dari informasi yang mereka kumpulkan di dalam rumah sakit, jawabannya sebenarnya sudah mereka ketahui.
+426|Bahwa Yuki memang penyihir, dan setelah genap 10 tahun dia tidak bisa menggunakan sihir lagi.
+427|Bu Malice menggoda mereka, {“Sekarang salah pahamnya sudah beres? Mana mungkin Yuki berbohong pada Hare, kan?”}
+428|Yuki kembali ke kamar dengan pipi memerah. Kali ini mereka berempat benar-benar tidur.
+429|Bab 3 “Hoshino, Taiyo, dan Batu Bertuah”
+430|Bab 3 “Hoshino, Taiyo, dan Batu Bertuah”
+431|—7 Juli 2035. Pagi buta.
+432|{“Batu Bertuah dicuri!!”} teriak Taiyo di kamar.
+433|Dua hari lalu, pada malam 5 Juli, Batu Bertuah katanya masih ada. Taiyo dan Hoshino memastikannya berdua.
+434|Artinya, kalau memang dicuri, itu hanya mungkin terjadi pada 6 Juli.
+435|Siapa, dan untuk apa?
+436|Mereka berempat mulai mencari pelakunya.
+437|Dalam Bab 3, kalian mendapat lembar karakter berikutnya.
+438|Bab 3: Hare
+439|“Batu Bertuah dicuri!!” teriak Taiyo di kamar. Kotak yang dibawa Taiyo kosong melompong.
+440|Kotaknya berlumuran tanah. Apa tadinya dikubur di suatu tempat?
+441|Kalau dipikir-pikir, tiga hari lalu rasanya Taiyo menggali sesuatu di halaman tengah.
+442|Aku tidak begitu tahu apa itu Batu Bertuah, tapi Taiyo meluap-luap karena marah, dan Hoshino juga kelihatan sangat terguncang.
+443|Kalau seperti kata Taiyo memang ada yang mencurinya, pasti ada alasannya.
+444|Kita sudah hidup bersama seperti keluarga. Aku tidak mau semuanya berakhir gara-gara hal seperti ini.
+445|Untuk itu, aku harus mendengarkan cerita Taiyo baik-baik dan menemukan pelaku yang mencurinya.
+446|Kemarin, waktu aku salah paham dan marah pada Yuki, kita semua bekerja sama dan bisa menyelesaikannya.
+447|Kita temukan pencurinya dan minta dia meminta maaf dengan benar... Pasti tidak apa-apa.
+448|Temukan pelaku yang mencuri Batu Bertuah.
+449|[Kejadian kemarin (6 Juli)]
+450|◆ Mulai sekitar pukul 06.00
+451|Demi aku, kami berempat mencari tahu tentang Pegasus. Pegasus... sudah tiada.
+452|◆ Pukul 08.00
+453|Dipanggil pria berjas putih, kami belajar di ruang belajar. Yang mengawasi hari ini hanya pria itu.
+454|◆ Pukul 12.00
+455|Selesai belajar, kami berempat kembali ke kamar dan makan siang.
+456|◆ Mulai pukul 13.00
+457|Aku ingin menenangkan diri sebentar, jadi aku keluar kamar dan pergi ke halaman tengah.
+458|Teringat Pegasus yang sudah tiada, aku hampir menangis, tapi aku menatap langit dan menahan air mata.
+459|◆ Mulai pukul 15.00
+460|Begitu memejamkan mata, kenangan bersama Pegasus terus berputar berulang-ulang. Tidak bisa begini, kalau di sini terus aku pasti langsung menangis.
+461|Aku meninggalkan halaman tengah, berniat belajar sebentar di ruang belajar.
+462|Di kamar ada Hoshino sendirian. Dia kelihatan sedang mencari sesuatu.
+463|Aku masuk ke ruang belajar dan belajar. Nilai evaluasiku saja sudah kalah dari Yuki yang lebih muda, jadi aku harus berusaha.
+464|◆ Mulai pukul 16.00
+465|Waktu aku selesai belajar sendiri dan kembali ke kamar, ada Hoshino, Taiyo, dan Yuki.
+466|◆ Mulai pukul 17.00
+467|Dipanggil orang dewasa berjas putih, kami semua pergi ke ruang belajar dan belajar sambil diawasi pria berjas putih.
+468|◆ Mulai pukul 21.00
+469|Kami semua kembali ke kamar dan makan malam.
+470|◆ Pukul 24.00 (tengah malam)
+471|Aku tidak bisa tidur, lalu diam-diam menyelinap keluar kamar.
+472|Aku bisa memahaminya, dan aku tidak boleh membuat yang lain lebih khawatir lagi. Tapi aku ingin menatap langit malam dan mengucapkan selamat tinggal untuk terakhir kalinya. Waktu aku pergi ke halaman tengah dan menatap langit dengan pikiran kosong, Yuki datang.
+473|Aku salah paham, mengira Yuki berbohong soal bisa menggunakan sihir untuk bicara dengan Pegasus, dan aku marah padanya.
+474|Semuanya membuktikan padaku bahwa Yuki tidak berbohong.
+475|◆ Sekitar pukul 25.00 (pukul 1 dini hari)
+476|Kami semua kembali ke kamar dan tidur.
+477|Bab 3: Yuki
+478|“Batu Bertuah dicuri!!” teriak Taiyo di kamar.
+479|Kotak yang dibawa Taiyo kosong melompong.
+480|Kalau dipikir-pikir, seminggu lalu rasanya Hoshino menggali sesuatu di halaman tengah.
+481|Taiyo marah besar sampai aku belum pernah melihatnya begitu, dan Hoshino juga kelihatan agak aneh.
+482|Kalau memang benar ada yang mencurinya, pasti ada alasannya.
+483|Semalam, waktu Hare curiga aku berbohong, semuanya bekerja sama menolongku.
+484|Kalau pelaku yang mencuri Batu Bertuah tidak ditemukan, kita akan terus saling curiga.
+485|...Aku tidak mau begitu.
+486|Kita temukan pelakunya dan minta dia bicara jujur.
+487|Kita pasti bisa memulai lagi dari awal. Soalnya kita sudah selalu hidup bersama, seperti keluarga.
+488|Demi Hare, kami berempat mencari tahu tentang Pegasus. Ternyata Pegasus mati karena sudah habis masa hidupnya. Kalau Hare sedih, aku juga sedih.
+489|Hare keluar dari kamar. Aku juga keluar kamar dan pergi ke perpustakaan.
+490|Di perjalanan, dari lorong aku melihat Hare di halaman tengah. ...Untuk sekarang, biarkan dia sendiri dulu.
+491|Aku masuk ke perpustakaan dan membaca buku ilmiah.
+492|Waktu aku asyik membaca, Taiyo masuk ke perpustakaan.
+493|Sepertinya dia membaca buku tentang bangunan. Oh, begitu, memang kelihatannya disukai anak laki-laki.
+494|Aku kembali membaca bukuku.
+495|Selesai membaca, aku kembali ke kamar bersama Taiyo.
+496|Di kamar ada Hoshino sendirian. Tak lama kemudian, Hare kembali dari ruang belajar.
+497|Aku mengikuti Hare yang keluar dari kamar dan pergi ke halaman tengah.
+498|Aku jadi tidak bisa menggunakan sihir dan hampir disangka pembohong oleh Hare, tapi berkat semuanya, salah paham itu beres.
+499|...Aku lega sekali.
+500|Bab 3: Taiyo
+501|Pagi ini aku bangun lebih awal dari biasanya.
+502|Aku ingat mimpi konyol yang kulihat kemarin, jadi aku menyelinap keluar kamar sendirian dan pergi ke halaman tengah.
+503|Di bawah pohon besar di halaman tengah, kami mengubur Batu Bertuah di dalam kotak.
+504|Batu Bertuah itu batu legendaris yang katanya bisa ngabulin permohonan apa pun. Tapi ya, punya kami jelas palsu.
+505|Aku dan Hoshino ngobrol, pengin bikin Batu Bertuah! Terus kami menggosok batu yang ada di halaman tengah dan bikin yang mirip-mirip.
+506|Lebih tepatnya, jadinya kebetulan, sih.
+507|Tentu aja nggak bisa ngabulin permohonan apa pun. ...Cuma, batunya bersinar indah di tempat gelap. Bisa bikin yang kayak gini, mungkin kami hebat juga, ya.
+508|“Ayo kita jadikan harta karun kita berdua!” Begitu, lalu kami menguburnya di halaman tengah.
+509|Kugali bagian bawah pohon besar di halaman tengah pakai sekop yang kubawa dari kamar, dan kotaknya ketemu.
+510|Waktu kotaknya kubuka... Batu Bertuahnya hilang. Padahal dua malam lalu masih ada, aku udah memastikannya bareng Hoshino.
+511|Siapa yang tega begini, dan kenapa?
+512|Yang tahu tempat persembunyian Batu Bertuah harusnya cuma aku dan Hoshino.
+513|...Eh, kalau dipikir-pikir, tiga hari lalu, waktu aku diam-diam menggali lubang di halaman tengah buat lihat Batu Bertuah, rasanya Hare melihatku. Waktu itu kukira nggak ketahuan, tapi...
+514|Yang mana pun, yang jelas batunya hilang. Orang yang mencuri harta karun orang lain nggak akan pernah kumaafkan!
+515|Demi Hare, kami berempat mencari tahu tentang Pegasus. Biarpun memang sudah habis umurnya, kalau teman mati... pasti sedih, ya.
+516|Dipanggil pria berjas putih, kami belajar di ruang belajar. Yang mengawasi hari ini cuma pria itu.
+517|Selesai belajar, kami berempat balik ke kamar dan makan. Saat itu sekopku pasti ada di kamar.
+518|Hare dan Yuki keluar dari kamar.
+519|Aku main origami sama Hoshino. Hoshino selalu bikin yang bikin aku kaget, “Yang kayak gitu bisa dibikin pakai origami!?” Aku nggak boleh kalah!
+520|Kalau lagi bikin sesuatu, aku jadi lupa waktu. Hoshino bikin “Bima Sakti” dari origami. Ini sih udah level karya seni, kan?
+521|Y-yah, “Menara Eiffel” bikinanku juga nggak kalah, sih.
+522|Aku kebelet ke toilet, jadi aku keluar dari kamar.
+523|Di perjalanan ke toilet, dari lorong aku melihat Hare di halaman tengah. Apa dia masih kepikiran Pegasus, ya?
+524|Sampai di toilet. Hoshino emang selalu hebat. Habis ini bikin apa, ya? Apa ke perpustakaan aja, lihat ensiklopedia buat nyari yang pengin dibikin?
+525|Waktu aku masuk perpustakaan, Yuki lagi membaca sendirian. Bukunya kelihatan susah. Pantas aja nilai ujiannya selalu hampir sempurna.
+526|Aku membuka ensiklopedia bangunan yang tua dan melihat bangunan dari berbagai negara. Habis ini bikin Menara Matahari aja, ya?
+527|◆ Pukul 16.00
+528|Balik ke kamar. Hoshino ada di kamar sendirian.
+529|Setelah itu, Hare kembali dari ruang belajar.
+530|Dipanggil orang dewasa berjas putih, kami semua pergi ke ruang belajar dan belajar.
+531|Kami semua kembali ke kamar, makan malam, lalu tidur.
+532|◆ Sekitar pukul 24.00 (tengah malam)
+533|Dibangunin Hoshino, kami pergi ke arah halaman tengah, dan Hare lagi balik ke kamar.
+534|Demi Yuki, kami semua membuktikan bahwa dia dulu bisa menggunakan sihir.
+535|Kami semua kembali ke kamar dan tidur.
+536|Bab 3: Hoshino
+537|Di bawah pohon besar di halaman tengah, kami mengubur Batu Bertuah di dalam kotak. Itu rahasia Taiyo dan saya saja.
+538|Tetapi, sekitar seminggu lalu saya ingin melihat Batu Bertuah, dan waktu saya menggalinya sendirian, mungkin Yuki melihat saya.
+539|Yuki kelihatannya tidak sadar, tetapi saya khawatir jangan-jangan ketahuan.
+540|Batu Bertuah adalah batu legendaris yang konon bisa mengabulkan permohonan apa pun.
+541|Saya dan Taiyo mengobrol, ingin membuat Batu Bertuah! Lalu kami menggosok batu yang ada di halaman tengah dan membuatnya.
+542|Lebih tepatnya, jadinya kebetulan. Rasanya kami tidak akan bisa membuat yang sama lagi.
+543|Tentu saja batu itu tidak bisa mengabulkan permohonan apa pun... Hanya saja, batu itu bersinar indah di tempat gelap.
+544|Taiyo memberi tahu saya, “Hoshino, lihat! Batunya bersinar, kayak Batu Bertuah yang kita lihat di buku bergambar!”
+545|Waktu saya lihat, batunya memang bersinar indah. “Ayo kita jadikan harta karun kita berdua!” Begitulah akhirnya kami menguburnya di halaman tengah.
+546|Supaya tidak mudah digali, kami menguburnya agak dalam dengan sekop milik Taiyo.
+547|“Batu Bertuah dicuri!!” teriak Taiyo di kamar. Dari dalam kotak yang dibawa Taiyo, Batu Bertuah memang sudah hilang. Padahal dua malam lalu jelas masih ada.
+548|Yang tahu tempat persembunyian Batu Bertuah seharusnya hanya saya dan Taiyo... Tidak, mungkin Yuki juga tahu.
+549|Berani-beraninya mencuri harta karun milik Taiyo dan saya berdua... Tidak akan pernah saya maafkan!!!
+550|Demi Hare, kami berempat mencari tahu tentang Pegasus. Meskipun memang sudah habis masa hidupnya, kalau teman mati... rasanya sedih.
+551|Dipanggil pria berjas putih, kami belajar di ruang belajar. Yang mengawasi hari ini hanya pria itu.
+552|Selesai belajar, kami berempat kembali ke kamar untuk makan siang.
+553|Hare dan Yuki keluar dari kamar.
+554|Saya bermain origami dengan Taiyo. Taiyo selalu membuat sesuatu yang membuat saya kaget, “Yang seperti itu bisa dibuat dengan origami!?” Saya tidak boleh kalah!
+555|Kalau sedang membuat sesuatu, saya jadi lupa waktu. Taiyo membuat “Menara Eiffel” dari origami. Hebat, ya. Taiyo keren.
+556|“Bima Sakti” buatan saya juga hasilnya bagus.
+557|Selesai bermain origami, Taiyo keluar dari kamar. Saya tidak punya kegiatan khusus, jadi saya beres-beres sendirian di kamar.
+558|Waktu sedang beres-beres, saya melihat Hare berjalan di lorong menuju ruang belajar.
+559|Mau belajar, ya? Dia memang selalu rajin.
+560|Yuki dan Taiyo kembali ke kamar.
+561|Setelah itu, Hare kembali dari ruang belajar.
+562|Dipanggil orang dewasa berjas putih, kami semua pergi ke ruang belajar dan belajar.
+563|Kami semua kembali ke kamar, makan malam, lalu tidur.
+564|Saya membangunkan Taiyo, dan waktu kami pergi ke halaman tengah, kami berpapasan dengan Hare.
+565|Demi Yuki, kami semua membuktikan bahwa dia dulu bisa menggunakan sihir.
+566|Kami semua kembali ke kamar dan tidur.
+567|[Bab 3 “Hoshino, Taiyo, dan Batu Bertuah”]
+568|Dalam Bab 3, kalian bisa menyelidiki seluruh rumah sakit.
+569|Dalam Bab 3, selain diskusi bersama, kalian juga bisa melakukan pembicaraan rahasia yang diikuti paling banyak dua orang.
+570|Kalian juga bisa bicara berdua saja dengan orang tertentu.
+571|Bab 3 berlangsung selama 20 menit.
+572|Setelah 20 menit berlalu, masing-masing akan memberikan suara: siapa pelakunya di antara [Hare, Yuki, Taiyo, Hoshino]?
+573|Baiklah, Bab 3 dimulai sekarang.
+574|Halaman Tengah 1
+575|Ruang Staf
+576|Halaman Tengah 2
+577|Perpustakaan
+578|Ruang Arsip
+579|Pintu Masuk
+580|...Setelah 20 menit berlalu, silakan lanjut ke Pemungutan Suara.
+581|[Pemungutan Suara: Siapa Pelakunya]
+582|Dari orang-orang yang mengetahui keberadaan Batu Bertuah, yaitu “Hare, Yuki, Taiyo, Hoshino”, pilihlah orang yang menurut kalian adalah “pelaku yang mencuri Batu Bertuah”. Keempat pemain memberikan suara secara serentak (misalnya dengan mengetiknya di chat lalu mengirim bersamaan).
+583|Setelah pemain dengan suara terbanyak ditentukan, silakan lanjut.
+584|Kalau hasilnya seri, anggap keduanya mendapat suara terbanyak dan lanjutkan.
+585|Halaman Tengah 1
+586|Ada sekop besar diletakkan di halaman tengah.
+587|Sekop itu dipakai Taiyo untuk menggali lubang tadi pagi.
+588|Sekop itu milik Taiyo dan biasanya disimpan di kamar rawat.
+589|Kamar Rawat 1
+590|Ada kotak kecil yang berlumuran tanah.
+591|Kotak itu dibawa Taiyo dari halaman tengah, dan isinya kosong melompong.
+592|Batu Bertuah tidak ditemukan di saku keempat anak itu maupun di kamar rawat.
+593|Ruang Staf
+594|Ruang staf terkunci.
+595|Halaman Tengah 2
+596|Ada lubang bekas tempat kotak dikubur.
+597|Mustahil menggali lubang ini dengan tangan kosong.
+598|Kalau ada sekop, sepertinya bisa digali dalam 30 menit.
+599|Kamar Rawat 2
+600|Di bagian dalam kamar rawat ada rak.
+601|Biasanya sekop disimpan di sini.
+602|Mustahil membawa keluar sekop saat ada orang lain di kamar rawat.
+603|Perpustakaan
+604|Tidak ada buku yang menarik perhatian di perpustakaan.
+605|Ruang Arsip
+606|Ruang arsip terkunci.
+607|Pintu Masuk
+608|Pintu masuk rumah sakit. Pintunya kokoh.
+609|Pintu masuk terkunci.
+610|[Bab 3 “Hoshino, Taiyo, dan Batu Bertuah” – Bagian 2]
+611|Dari hasil deduksi, mereka berempat sudah menduga siapa kira-kira pelakunya.
+612|Orang yang mendapat suara terbanyak membantah, {“Aku tidak mencuri Batu Bertuah!”}
+613|...Suasana hening yang tidak enak.
+614|Tiba-tiba, terasa ada orang di dalam rumah sakit.
+615|Mereka berempat memutuskan melanjutkan penyelidikan sebentar lagi.
+616|Dalam Bab 3 – Bagian 2, kalian bisa kembali menyelidiki seluruh rumah sakit.
+617|Dalam Bab 3 – Bagian 2 pun, selain diskusi bersama, kalian tetap bisa melakukan pembicaraan rahasia yang diikuti paling banyak dua orang.
+618|Kalian juga bisa bicara berdua saja dengan orang tertentu.
+619|Baiklah, Bab 3 – Bagian 2 dimulai sekarang. Waktunya 10 menit.
+620|Ruang Staf 1
+621|Ruang Staf 2
+622|Ruang Staf 3
+623|Ruang Staf 4
+624|...Setelah 10 menit berlalu, silakan lanjut.

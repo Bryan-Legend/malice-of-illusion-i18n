@@ -1,0 +1,290 @@
+# Czech translation, part 2 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | text
+#
+#
+#
+#
+#
+#
+#
+345|— 6. července 2035. Pozdě v noci.
+346|V dlouhé ztichlé chodbě poslouchali Hoshino a Taiyo, co jim Yuki vypráví.
+347|{„Vypadal smutně, když mu zmizel Pegas, a já mu chtěla pomoct. Tak jsem použila kouzlo, díky kterému by se s Pegasem mohl ještě jednou naposledy setkat.“}
+348|{„Jenže z nějakého důvodu už kouzlit nemůžu a Hare si teď asi myslí, že jsem lhářka. Chci dokázat, že jsem opravdu uměla kouzlit.“}
+349|{„A chci vědět, proč už kouzlit nemůžu.“}
+350|Hoshino a Taiyo si vyslechli, co má Yuki na srdci, a všichni tři se vrátili do pokoje.
+351|Řekli to Hare. Ten byl samozřejmě na pochybách, ale převážilo v něm přání Yuki věřit, a tak se rozhodli, že o kouzlech společně něco zjistí.
+352|V kapitole 2 můžete prozkoumat celou nemocnici.
+353|Ze seznamu míst k prozkoumání níže může každý hráč prozkoumat 2 místa.
+354|Místo, které si už vybral někdo jiný, si vybrat nemůžete.
+355|Domluvte se všichni společně, kdo prozkoumá co.
+356|I v kapitole 2 je možná jen společná porada (mluví spolu všichni).
+357|Společné cíle všech:
+358|[Dokázat, že Yuki dříve uměla kouzlit]
+359|[Zjistit, proč už kouzlit nemůže]
+360|To jsou vaše cíle.
+361|Kapitola 2 právě začíná. Máte 10 minut.
+362|[Místa k prozkoumání]
+363|Pokoj 1
+364|Archiv 1
+365|Knihovna 1
+366|Pokoj 2
+367|Pokoj 3
+368|Archiv 2
+369|Archiv 3
+370|Knihovna 2
+371|Plán nemocnice
+372|...Až 10 minut uplyne, pokračujte dál.
+373|Pokoj 1 „Něčí deník“
+374|Pokoj 1 „Něčí deník“
+375|Deník psaný na starém a zašlém papíře.
+376|Ležel pod postelí.
+377|„Najednou nemůžu kouzlit.
+378|Proč asi?“
+379|Na papíře bylo napsáno „Miyabi“.
+380|...Tak se jmenovalo dítě, které už dávno propustili.
+381|Archiv 1 „Zdravotní karta“
+382|Archiv 1 „Zdravotní karta“
+383|Archiv byl odemčený, takže se dalo vejít dovnitř.
+384|Nový dokument s nadpisem „Zdravotní karta: Yuki“.
+385|„U pacientky Yuki se probudily schopnosti mága.
+386|Mágové jsou pronásledováni, proto je nutné, aby tajila, že je mág.“
+387|Knihovna 1 „O kouzlech“
+388|Knihovna 1 „O kouzlech“
+389|Nová kniha. Píše se v ní o mázích.
+390|„Každý mág dokáže používat jen jeden druh kouzla.
+391|Je to vrozená schopnost, kterou nelze získat cvičením ani podobně. Jednoho dne se ta síla náhle probudí.“
+392|Pokoj 2 „Deník Yuki“
+393|Pokoj 2 „Deník Yuki“
+394|Starý a zašlý deník. Je psaný rukou Yuki.
+395|„Poprvé jsem kouzlila.
+396|Mohla jsem si promluvit s maminkou, kterou jsem nikdy předtím nepotkala.
+397|Se stejnou duší se dá mluvit jen jednou, takže už se s ní nesetkám, ale i za to jedno setkání jsem byla šťastná.“
+398|Pokoj 3 „Deník Yuki“
+399|Pokoj 3 „Deník Yuki“
+400|„Pán v bílém plášti mi řekl, že už kouzlit nesmím a že nesmím nikdy nikomu prozradit, že to umím.
+401|Venku prý mágy pronásledují, a kdyby se to někdo dozvěděl, bylo by zle.
+402|Dokud nepůjde o něco opravdu vážného, nechám si to, že umím kouzlit, pro sebe...“
+403|Archiv 2 „Zdravotní karta“
+404|Archiv 2 „Zdravotní karta“
+405|Nový dokument s nadpisem „Zdravotní karta: Hare“.
+406|„Pacienta Hare mají zřejmě zvířata ráda.
+407|Přilnul k němu i Pegas, který si na lidi zvyká jen těžko.“
+408|Archiv 3 „Zdravotní karta“
+409|Archiv 3 „Zdravotní karta“
+410|Nový dokument s nadpisem „Zdravotní karta: Hoshino a Taiyo“.
+411|„Pacienti Hoshino a Taiyo mají šikovné ruce a dokážou vyrobit cokoli.
+412|Jejich budoucnost je slibná.“
+413|Knihovna 2 „O kouzlech“
+414|Knihovna 2 „O kouzlech“
+415|„Kouzlit dokážou jen malé dívky.
+416|Jakmile dosáhnou 10 let, kouzlit už nemohou.“
+417|{„No tak! Co tu děláte?! V tuhle hodinu se přece nechodí po chodbách!“}
+418|{Hare: „Paní učitelko Ma... Mari! Omlouvám se, něco jsem si nutně potřeboval zjistit. Jsem nejstarší, a stejně jsme se tu bez dovolení potulovali... Oni za nic nemůžou!“}
+419|{Yuki: „Paní učitelko Ma... Mari. Byl to můj nápad. Strašně jsem chtěla dokázat, že nelžu.“}
+420|{Hoshino: „Paní učitelko Ma... Mari. Vyhubovat si necháme potom, ale chtěla bych, abyste s námi dokázala, že Yuki nelhala.“}
+421|{Taiyo: „Paní učitelko Malice... teda ne, Mari!! Vy byste taky nechtěla, aby se Hare s Yuki rozkmotřili, ne?! Tak nám prosím pomozte!!“}
+422|Při pohledu na ně se paní učitelka Malice shovívavě zasmála.
+423|{„Jaká Malice?! Později mi napíšete omluvný dopis na 2 stránky, ano? ...Ale nejdřív si poslechneme, co nám Yuki poví.“}
+424|Že Yuki řekla, že umí kouzlit, ale nepodařilo se jí to. Zdravotní karta Yuki z archivu. Kniha o mázích z knihovny.
+425|Z toho, co všichni čtyři v nemocnici zjistili, už odpověď znali.
+426|Yuki byla opravdu mág, a když dosáhla 10 let, kouzlit už nemohla.
+427|Paní učitelka Malice škádlivě řekla: {„Tak co, nedorozumění je vyřešené? Yuki by přece Hare nikdy nelhala, že?“}
+428|Yuki zrudly tváře a vrátila se do pokoje. A tentokrát už všichni čtyři opravdu usnuli.
+429|Kapitola 3 „Hoshino, Taiyo a kámen mudrců“
+430|Kapitola 3 „Hoshino, Taiyo a kámen mudrců“
+431|— 7. července 2035. Časné ráno.
+432|{„Někdo ukradl kámen mudrců!!“} křičel Taiyo v pokoji.
+433|Před dvěma dny, v noci 5. července, tam kámen mudrců prý ještě byl. Taiyo a Hoshino to spolu zkontrolovali.
+434|Takže pokud ho někdo ukradl, mohlo se to stát jedině během 6. července.
+435|Kdo to byl a proč?
+436|Všichni čtyři začali hledat pachatele.
+437|V kapitole 3 dostanete další karty postav.
+438|Kapitola 3: Hare
+439|„Někdo ukradl kámen mudrců!!“ křičel Taiyo v pokoji. Krabička, kterou přinesl, byla prázdná.
+440|Krabička byla od hlíny. Byla snad někde zakopaná?
+441|Když o tom přemýšlím, mám dojem, že před třemi dny Taiyo na nádvoří něco vykopával.
+442|Co je to kámen mudrců, moc nevím, ale Taiyo byl vzteky bez sebe a i Hoshino vypadala hodně otřeseně.
+443|Jestli ho opravdu někdo ukradl, jak říká Taiyo, určitě k tomu měl nějaký důvod.
+444|Celou tu dobu žijeme spolu jako rodina a nechci, aby to skončilo kvůli něčemu takovému.
+445|Proto musím Taiyo pořádně vyslechnout a najít pachatele, který kámen ukradl.
+446|I to, že jsem se včera spletl a rozzlobil se na Yuki, jsme společnými silami dokázali vyřešit.
+447|Najdeme toho, kdo kámen ukradl, ať se pořádně omluví... Určitě to dobře dopadne.
+448|Najdi pachatele, který ukradl kámen mudrců.
+449|[Co se stalo včera (6. července)]
+450|◆ Asi od 6 hodin
+451|Kvůli mně jsme všichni čtyři zjišťovali, co se stalo Pegasovi. Pegas... už není.
+452|◆ 8 hodin
+453|Zavolal nás muž v bílém plášti a učili jsme se ve studovně. Ten den na nás dohlížel jen on.
+454|◆ 12 hodin
+455|Doučili jsme se, všichni čtyři jsme se vrátili do pokoje a naobědvali se.
+456|◆ Od 13 hodin
+457|Chtěl jsem se trochu uklidnit, a tak jsem odešel z pokoje na nádvoří.
+458|Vzpomněl jsem si, že Pegas už není, a bylo mi do pláče, ale díval jsem se na nebe a slzy zadržel.
+459|◆ Od 15 hodin
+460|Když jsem zavřel oči, pořád dokola se mi vracely vzpomínky na Pegase. Nešlo to. Kdybych tam zůstal, hned bych se rozplakal.
+461|Řekl jsem si, že se půjdu do studovny trochu učit, a z nádvoří jsem odešel.
+462|V pokoji byla sama Hoshino. Vypadalo to, že něco hledá.
+463|Šel jsem do studovny a učil se. Už tak mě v hodnocení poráží Yuki, která je mladší. Musím se snažit.
+464|◆ Od 16 hodin
+465|Skončil jsem s učením, a když jsem se vrátil do pokoje, byli tam Hoshino, Taiyo a Yuki.
+466|◆ Od 17 hodin
+467|Zavolal nás dospělý v bílém plášti, všichni jsme šli do studovny a učili se pod dohledem muže v bílém plášti.
+468|◆ Od 21 hodin
+469|Všichni jsme se vrátili do pokoje a navečeřeli se.
+470|◆ 24 hodin (půlnoc)
+471|Nemohl jsem usnout, a tak jsem se potichu vykradl z pokoje.
+472|Že je Pegas mrtvý, jsem chápal a nemohl jsem ostatním dělat další starosti. Chtěl jsem se ale naposledy podívat na noční oblohu a rozloučit se. Šel jsem na nádvoří, zamyšleně se díval na nebe, a vtom přišla Yuki.
+473|Mylně jsem si myslel, že mi lže, když říká, že umí kouzlo, díky kterému se dá s Pegasem mluvit, a rozzlobil jsem se na ni.
+474|Ostatní mi dokázali, že Yuki nelhala.
+475|◆ Kolem 25 hodin (1 hodina v noci)
+476|Všichni jsme se vrátili do pokoje a usnuli.
+477|Kapitola 3: Yuki
+478|„Někdo ukradl kámen mudrců!!“ křičel Taiyo v pokoji.
+479|Krabička, kterou Taiyo přinesl, byla prázdná.
+480|Když o tom přemýšlím, mám dojem, že před týdnem Hoshino na nádvoří něco vykopávala.
+481|Taiyo se zlobí, jak jsem ho ještě nikdy neviděla, a i s Hoshino něco není v pořádku.
+482|Jestli ho opravdu někdo ukradl, musel k tomu mít nějaký důvod.
+483|Když mě včera v noci Hare podezíral, že lžu, všichni se spojili a pomohli mi.
+484|Jestli pachatele, který kámen mudrců ukradl, nenajdeme, zůstane mezi námi podezírání napořád.
+485|...To nechci.
+486|Najdeme pachatele a přimějeme ho, aby nám řekl pravdu.
+487|My určitě dokážeme začít znovu. Vždyť spolu celou dobu žijeme a jsme jako rodina.
+488|Kvůli Hare jsme všichni čtyři zjišťovali, co se stalo Pegasovi. Pegas zřejmě umřel, protože se dožil konce svého života. Když je smutný Hare, jsem smutná i já.
+489|Hare odešel z pokoje. I já jsem odešla z pokoje a šla do knihovny.
+490|Cestou jsem z chodby viděla Hare na nádvoří. ...Teď ho radši nechám být.
+491|Vešla jsem do knihovny a četla si odbornou knihu.
+492|Byla jsem do čtení zabraná, když do knihovny přišel Taiyo.
+493|Zřejmě si četl nějakou knihu o stavbách. No jo, kluky něco takového asi baví.
+494|Zase jsem se vrátila ke své knize.
+495|Dočetla jsem a s Taiyo jsme se vrátili do pokoje.
+496|V pokoji byla sama Hoshino. Po chvíli se ze studovny vrátil Hare.
+497|Hare odešel z pokoje a já šla za ním na nádvoří.
+498|Už jsem nemohla kouzlit a Hare mě málem měl za lhářku, ale díky ostatním se nedorozumění vyjasnilo.
+499|...Jsem opravdu ráda.
+500|Kapitola 3: Taiyo
+501|Ráno jsem se probudil dřív než obvykle.
+502|Vzpomněl jsem si na ten hloupej sen, co se mi včera zdál, a tak jsem se sám vytratil z pokoje a šel na nádvoří.
+503|Pod velkým stromem na nádvoří máme zakopanej kámen mudrců v krabičce.
+504|Kámen mudrců je legendární kámen, kterej prý splní jakýkoli přání. No a ten náš je samozřejmě falešnej.
+505|S Hoshino jsme si povídali, že bychom chtěli kámen mudrců vyrobit, a tak jsme vyleštili kámen z nádvoří a vyrobili něco, co tak vypadalo.
+506|Přesně řečeno se nám to povedlo náhodou.
+507|Jasně že nesplní každý přání. ...Jenom ve tmě krásně září. Že jsme něco takovýho dokázali, to jsme možná fakt dobrý.
+508|„Ať je to náš poklad, jen nás dvou!“ řekli jsme si a zakopali ho na nádvoří.
+509|Lopatou, kterou jsem si přinesl z pokoje, jsem kopal pod velkým stromem na nádvoří a našel krabičku.
+510|Otevřel jsem ji... a kámen mudrců byl pryč. Přitom jsme s Hoshino zkontrolovali, že předevčírem v noci tam určitě byl.
+511|Kdo to udělal a proč?
+512|Kde je kámen mudrců schovanej, víme přece jen já a Hoshino.
+513|...Ne, počkat. Před třemi dny, když jsem na nádvoří tajně kopal, abych se na kámen mudrců podíval, mě asi viděl Hare. Tehdy jsem si myslel, že si mě nevšiml, ale...
+514|Ať tak nebo tak, je pryč, to je jistý. Kdo krade cizí poklady, tomu to nikdy neodpustím!
+515|Kvůli Hare jsme všichni čtyři zjišťovali, co se stalo Pegasovi. I když už měl svůj věk, když ti umře kamarád... musí to být smutný.
+516|Zavolal nás chlap v bílém plášti a učili jsme se ve studovně. Ten den na nás dohlížel jen on.
+517|Doučili jsme se, všichni čtyři jsme se vrátili do pokoje a najedli se. V tu chvíli byla moje lopata určitě v pokoji.
+518|Hare a Yuki odešli z pokoje.
+519|Skládal jsem s Hoshino origami. Ta vždycky vyrobí něco, že zírám: „To jde taky složit z papíru?!“ Nemůžu se nechat zahanbit!
+520|Když něco vyrábím, úplně zapomenu na čas. Hoshino skládala z papíru „Mléčnou dráhu“. To už je skoro umění, ne?
+521|T-tak jo, ale ta moje „Eiffelovka“ taky nebyla k zahození.
+522|Potřeboval jsem na záchod, tak jsem odešel z pokoje.
+523|Cestou na záchod jsem z chodby viděl Hare na nádvoří. Že by pořád myslel na Pegase?
+524|Došel jsem na záchod. Hoshino je prostě skvělá. Co mám vyrobit příště? Řekl jsem si, že půjdu do knihovny, kouknu do nějakýho atlasu a najdu něco, co bych chtěl vyrobit.
+525|Vešel jsem do knihovny a Yuki si tam sama četla. Nějakou knihu, co vypadala složitě. Není divu, že má v testech vždycky skoro plnej počet bodů.
+526|Otevřel jsem starej atlas staveb a koukal na stavby z různých zemí. Příště třeba vyrobím Věž Slunce.
+527|◆ 16 hodin
+528|Vrátil jsem se do pokoje. Byla tam sama Hoshino.
+529|Potom se ze studovny vrátil Hare.
+530|Zavolal nás dospělý v bílém plášti, všichni jsme šli do studovny a učili se.
+531|Všichni jsme se vrátili do pokoje, navečeřeli se a šli spát.
+532|◆ Kolem 24 hodin (půlnoc)
+533|Vzbudila mě Hoshino, a když jsme šli na nádvoří, Hare se zrovna vracel do pokoje.
+534|Kvůli Yuki jsme všichni společně dokázali, že uměla kouzlit.
+535|Všichni jsme se vrátili do pokoje a usnuli.
+536|Kapitola 3: Hoshino
+537|Pod velkým stromem na nádvoří máme zakopaný kámen mudrců v krabičce. Je to tajemství jen mezi Taiyo a mnou.
+538|Jenže asi před týdnem jsem se chtěla na kámen mudrců podívat, a když jsem ho sama vykopávala, možná mě viděla Yuki.
+539|Nevypadala, že by si něčeho všimla, ale mám strach, jestli mě neodhalila.
+540|Kámen mudrců je legendární kámen, který prý splní jakékoli přání.
+541|S Taiyo jsme si povídali, že bychom chtěli kámen mudrců vyrobit, a tak jsme vyleštili kámen z nádvoří.
+542|Přesně řečeno se nám povedl náhodou. Nemyslím, že bychom ještě někdy dokázali vyrobit stejný.
+543|Samozřejmě že nesplní každé přání... Jenom ve tmě krásně září.
+544|Řekl mi to Taiyo: „Hoshino, koukej! Září, jako ten kámen mudrců z obrázkový knížky!“
+545|Podívala jsem se na kámen a opravdu krásně zářil. „Ať je to náš poklad, jen nás dvou!“ řekli jsme si a zakopali ho na nádvoří.
+546|Aby se nedal snadno vykopat, zakopali jsme ho lopatou, kterou má Taiyo, trochu hlouběji.
+547|„Někdo ukradl kámen mudrců!!“ křičel Taiyo v pokoji. Z krabičky, kterou přinesl, kámen mudrců opravdu zmizel. Přitom předevčírem v noci tam určitě byl.
+548|Kde je kámen mudrců schovaný, víme přece jen já a Taiyo... Ne, možná to ví i Yuki.
+549|Ukrást poklad, který patří jen Taiyo a mně... To nikdy neodpustím!!!
+550|Kvůli Hare jsme všichni čtyři zjišťovali, co se stalo Pegasovi. I když už měl svůj věk, když člověku zemře přítel... je to smutné.
+551|Zavolal nás muž v bílém plášti a učili jsme se ve studovně. Ten den na nás dohlížel jen on.
+552|Doučili jsme se a všichni čtyři jsme se vrátili do pokoje na oběd.
+553|Hare a Yuki odešli z pokoje.
+554|Skládala jsem s Taiyo origami. Vždycky vyrobí něco, že žasnu: „To jde také složit z papíru?!“ Nesmím se nechat zahanbit!
+555|Když něco vyrábím, úplně zapomenu na čas. Taiyo skládal z papíru „Eiffelovku“. To je úžasné, Taiyo je skvělý.
+556|I „Mléčná dráha“, kterou jsem složila já, se povedla.
+557|Když jsme doskládali, Taiyo odešel z pokoje. Neměla jsem nic zvláštního na práci, a tak jsem v pokoji sama uklízela.
+558|Při úklidu jsem viděla, jak jde Hare chodbou ke studovně.
+559|Asi se jde učit. Je pořád tak pilný.
+560|Yuki a Taiyo se vrátili do pokoje.
+561|Potom se ze studovny vrátil Hare.
+562|Zavolal nás dospělý v bílém plášti, všichni jsme šli do studovny a učili se.
+563|Všichni jsme se vrátili do pokoje, navečeřeli se a usnuli.
+564|Vzbudila jsem Taiyo, a když jsme šli na nádvoří, minuli jsme se s Hare.
+565|Kvůli Yuki jsme všichni společně dokázali, že uměla kouzlit.
+566|Všichni jsme se vrátili do pokoje a usnuli.
+567|[Kapitola 3 „Hoshino, Taiyo a kámen mudrců“]
+568|V kapitole 3 můžete prozkoumat celou nemocnici.
+569|V kapitole 3 jsou vedle společné porady možné i soukromé rozhovory nejvýše dvou lidí.
+570|Můžete tedy mluvit s někým konkrétním mezi čtyřma očima.
+571|Kapitola 3 trvá 20 minut.
+572|Až 20 minut uplyne, každý z vás bude hlasovat, kdo z [Hare, Yuki, Taiyo, Hoshino] je pachatel.
+573|Kapitola 3 právě začíná.
+574|Nádvoří 1
+575|Kancelář personálu
+576|Nádvoří 2
+577|Knihovna
+578|Archiv
+579|Vchod
+580|...Až 20 minut uplyne, přejděte k hlasování o pachateli.
+581|[Hlasování o pachateli]
+582|Z těch, kdo o kameni mudrců vědí, tedy „Hare, Yuki, Taiyo, Hoshino“, vyberte toho, koho považujete za „pachatele, který ukradl kámen mudrců“. Všichni 4 hráči hlasují najednou (například napíšou odpověď do chatu a odešlou ji ve stejnou chvíli).
+583|Až bude jasné, který hráč má nejvíc hlasů, pokračujte dál.
+584|Při rovnosti hlasů považujte oba za hráče s nejvíce hlasy a pokračujte.
+585|Nádvoří 1
+586|Na nádvoří ležela velká lopata.
+587|Dnes ráno s ní Taiyo vykopal jámu.
+588|Lopata patří Taiyo a obvykle bývá v pokoji.
+589|Pokoj 1
+590|Je tu malá krabička od hlíny.
+591|Přinesl ji Taiyo z nádvoří a je prázdná.
+592|V kapsách všech čtyř dětí ani v pokoji se kámen mudrců nenašel.
+593|Kancelář personálu
+594|Kancelář personálu byla zamčená.
+595|Nádvoří 2
+596|Je tu jáma, ve které byla zakopaná krabička.
+597|Vykopat takovou jámu holýma rukama by bylo nemožné.
+598|S lopatou by se dala vykopat tak za 30 minut.
+599|Pokoj 2
+600|Vzadu v pokoji je police.
+601|Tady obvykle bývá lopata.
+602|Odnést lopatu, když je v pokoji někdo další, by bylo nemožné.
+603|Knihovna
+604|V knihovně nebyly žádné knihy, které by stály za pozornost.
+605|Archiv
+606|Archiv byl zamčený.
+607|Vchod
+608|Vchod do nemocnice. Bytelné dveře.
+609|Vchod byl zamčený.
+610|[Kapitola 3 „Hoshino, Taiyo a kámen mudrců“ – druhá část]
+611|Na základě svých úvah všichni čtyři odhadli, kdo je nejspíš pachatel.
+612|Ten, kdo dostal nejvíc hlasů, to popřel: {„Já a krást kámen mudrců? Ani nápad!“}
+613|...Rozhostilo se nepříjemné ticho.
+614|Vtom ucítili, že je v nemocnici ještě někdo.
+615|Všichni čtyři se rozhodli, že budou ještě chvíli pátrat.
+616|Ve druhé části kapitoly 3 můžete opět prozkoumat celou nemocnici.
+617|I ve druhé části kapitoly 3 jsou vedle společné porady možné soukromé rozhovory nejvýše dvou lidí.
+618|Můžete také mluvit s někým konkrétním mezi čtyřma očima.
+619|Druhá část kapitoly 3 právě začíná. Máte 10 minut.
+620|Kancelář personálu 1
+621|Kancelář personálu 2
+622|Kancelář personálu 3
+623|Kancelář personálu 4
+624|...Až 10 minut uplyne, pokračujte dál.

@@ -1,0 +1,357 @@
+# Indonesian translation, part 1 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | Indonesian text
+#
+#
+#
+#
+#
+#
+#
+#
+#
+0|Murder Mystery “Malice dalam Ilusi”
+1|Gambar utama Malice dalam Ilusi dengan logo
+2|Murder Mystery “Malice dalam Ilusi”
+3|Jumlah pemain: khusus 4 orang, tanpa GM (pemandu permainan).
+4|Durasi: sekitar 2 jam 30 menit
+5|Murder mystery yang cocok untuk pemain pertama kali dan pemula.
+6|Dengan aplikasi panggilan suara (LINE, Discord, dll.), permainan ini bisa dimainkan hanya dengan ponsel.
+7|Kalau bermain tanpa GM, tunjuklah satu orang sebagai pemandu.
+8|Setelah semua pemain membuka halaman ini, kami sarankan membaca “Sebelum Memulai Murder Mystery” di bawah agar permainan berjalan lancar.
+9|[Sebelum Memulai Murder Mystery]
+10|Dinding dan langit-langit putih, lorong yang panjang.
+11|Kaca yang bening, orang-orang dewasa berjas putih, tatapan yang dingin.
+12|Kamar yang hampa, empat ranjang.
+13|...Bu Malice.
+14|—Bagi anak-anak itu, itulah seluruh dunia mereka.
+15|[Malice dalam Ilusi]
+16|(Perkenalan Karakter)
+17|“Hare”
+18|11 tahun, laki-laki. Anak tertua di rumah sakit. Ciri khasnya rambut hitam ikal.
+19|“Yuki”
+20|10 tahun, perempuan. Cerdas, selalu peringkat satu dalam ujian.
+21|“Hoshino”
+22|9 tahun, perempuan. Paling muda, tapi sopan dan dewasa. Tangannya terampil.
+23|“Taiyo”
+24|9 tahun, laki-laki. Anak yang ceria, tangannya terampil, dan hobinya membuat barang.
+25|Berundinglah dan tentukan karakter mana dari keempat anak di atas yang akan kalian perankan masing-masing.
+26|Setelah sepakat, silakan lanjut.
+27|Hare
+28|Yuki
+29|Hoshino
+30|Taiyo
+31|Lanjut →
+32|Sebelum Memulai Murder Mystery
+33|□ Apa itu murder mystery?
+34|Dalam permainan murder mystery, ada orang yang meninggal, ada barang yang dicuri, atau mungkin sesuatu yang sama sekali lain. Yang jelas, kemungkinan besar akan terjadi suatu peristiwa.
+35|Kalian masing-masing akan memerankan karakter yang terlibat dalam peristiwa itu.
+36|Meskipun disebut “memerankan”, ini bukan hal sulit seperti harus menjelma total menjadi karakter itu!
+37|Lakukan saja dengan cara yang nyaman bagimu. Kalau aku jadi karakter ini, apa yang akan kulakukan, ya?
+38|Kami berharap kalian bermain dengan perasaan sesantai itu.
+39|Selain itu, murder mystery adalah permainan yang hanya bisa dimainkan sekali seumur hidup.
+40|Karena itu, ada beberapa hal yang perlu diperhatikan agar kalian bisa menikmatinya semaksimal mungkin.
+41|・Pertama, sebisa mungkin hindari ucapan yang bersifat meta.
+42|Meta itu apa? Singkatnya, “menarik kesimpulan dari hal-hal di luar informasi yang muncul dalam cerita”.
+43|Contohnya, “Kamu banyak bertanya ke GM, jadi kamu pelakunya!” atau “Kamu lama sekali membaca lembar karakter, jadi kamu pelakunya!”
+44|Yaitu menuduh orang berdasarkan kesimpulan semacam itu.
+45|Wajar kalau pikiran seperti itu terlintas di kepala, tetapi menyampaikannya kepada pemain lain sebagai deduksi akan merusak keseruan permainan. Jadi, sebisa mungkin simpan saja di dalam hati.
+46|Hindari juga membacakan informasi di lembar karakter apa adanya.
+47|Isi lembar karakter adalah ingatan kalian.
+48|Jangan berkata “Di sini tertulis begitu!” Sebisa mungkin sampaikan kepada yang lain dengan kata-kata kalian sendiri.
+49|・Kedua, jangan terbawa emosi.
+50|Karena dalam murder mystery kita perlu berbohong, mau tidak mau akan ada saatnya kita mencurigai atau dicurigai.
+51|Pahamilah bersama bahwa semua itu hanya bagian dari permainan. Usahakan tidak berteriak, membentak, menyangkal mentah-mentah, atau membuat orang lain merasa tidak enak.
+52|Kalaupun kalian bersuara keras sebagai bagian dari akting, orang lain tidak bisa tahu apakah itu akting atau bukan.
+53|Akan lebih baik kalau kalian memberi tahu dulu, “Sekarang aku mau teriak, tapi ini cuma akting, ya!”
+54|・Terakhir, bersenang-senanglah.
+55|Jangan bicara meta! Jangan emosi! Larangan yang berderet mungkin terasa kaku, tetapi semua ini adalah saran agar kalian bisa bersenang-senang.
+56|Kalian mungkin akan berseberangan, mencurigai, atau dicurigai. Kalian mungkin juga menengok kembali tindakan kalian dan merasa, “Aduh, aku gagal!”
+57|Namun, dalam murder mystery tidak ada yang namanya kegagalan.
+58|Semua itu menjadi “sebuah kisah” yang kalian ciptakan bersama, hanya terjadi sekali, dan tidak sama dengan yang lain.
+59|Sebagai sesama teman yang menciptakan kisah yang sama, mari kita nikmati!
+60|Pendahuluan
+61|[Penjelasan Aturan]
+62|Berikut adalah aturan murder mystery “Malice dalam Ilusi”.
+63|Pada dasarnya, kalian bisa bermain tanpa masalah cukup dengan mengikuti petunjuk di setiap halaman.
+64|Semua orang bebas berbohong, tetapi hindarilah kebohongan yang tidak perlu.
+65|Kami juga menyarankan kalian bermain dengan menyelami perasaan karakter, karena permainan akan terasa makin seru.
+66|Mungkin masih ada hal lain yang membingungkan, tetapi cara bermainnya akan kalian pahami seiring permainan berjalan. Nikmatilah kisah yang hanya sekali ini.
+67|Nah, semuanya, pastikan sekali lagi karakter yang kalian pilih, lalu buka dan bacalah lembar karakter masing-masing. Jangan sampai salah buka!
+68|Lembar karakter akan terbuka di jendela kecil terpisah. Bisa juga dibuka di tab lain. Kalian boleh membacanya ulang kapan saja dan berapa kali pun.
+69|Setelah selesai membaca lembar karakter, kembalilah ke sini.
+70|Waktu membaca sekitar 5 menit.
+71|Setelah semua selesai membaca, silakan lanjut lewat tombol “Lanjut” di bagian bawah.
+72|Lembar Karakter “Hare”
+73|Lembar Karakter “Taiyo”
+74|Lembar Karakter “Yuki”
+75|Lembar Karakter “Hoshino”
+76|Bab 1: Hare
+77|“Hare”
+78|Lembar Karakter
+79|Kalau kamu yakin bahwa kamu adalah Hare, silakan gulir ke bawah.
+80|“Hare”
+81|Aku Hare, 11 tahun. Katanya aku yang paling tua di rumah sakit ini.
+82|Dulu banyak juga anak lain yang seumuran denganku, tapi semuanya sudah keluar dari rumah sakit.
+83|Tiga teman sekamarku, Yuki, Hoshino, dan Taiyo, sudah bertahun-tahun bersamaku.
+84|Yuki anak perempuan yang setahun lebih muda dariku. Prestasinya bagus, dan meskipun lebih muda, nilai evaluasinya lebih tinggi dariku.
+85|Hoshino dan Taiyo sama-sama 9 tahun. Tentu saja aku tidak akan kalah nilai evaluasi dari dua anak yang dua tahun lebih muda.
+86|Tapi mereka berdua punya tangan yang terampil. Dari kertas-kertas yang dibagikan, mereka bisa melipat bentuk-bentuk yang luar biasa rumit.
+87|...Ada satu hal yang kurahasiakan dari semuanya. Aku diam-diam bertemu dengan Pegasus di halaman tengah.
+88|Pegasus itu hewan mirip kuda yang punya sayap putih dan tanduk. Sekitar 3 tahun lalu, aku menemukannya tergeletak di halaman tengah dan menolongnya.
+89|Sejak itu, kalau aku sedang sendirian di halaman tengah, kadang-kadang dia datang dari langit untuk menemuiku.
+90|Aku pun makin sering menyelinap keluar kamar pada malam hari untuk menemui Pegasus di halaman tengah.
+91|Tentu saja aku tidak bisa mengobrol dengan Pegasus. Tapi entah kenapa aku merasa, kalau kuceritakan pada orang lain, dia tidak akan mau datang lagi. Jadi selama ini kurahasiakan.
+92|Semua orang dewasa menatap kami dengan mata yang dingin seperti mesin.
+93|Tapi ada satu orang dewasa yang berbeda, yaitu Bu Mari Sumizora (炭空マリ), pembimbing kami.
+94|Tidak seperti orang dewasa lain, begitu kami berbuat sesuatu, dia langsung marah, “Tidak boleh begitu!”
+95|Kebetulan aku menemukan kata “malice” di kamus bahasa Inggris. Katanya artinya niat jahat.
+96|Kami berempat tertawa bersama, “Ini sih Bu Sumizora yang selalu marah-marah!”
+97|Dari situ, lewat permainan kata “Mari Sumizora → Mari-Su → Malice”, kami mulai memanggilnya Bu Malice.
+98|Kalau dipanggil begitu di depannya, dia pasti marah, sih.
+99|Sejak kira-kira seminggu lalu, Pegasus tidak datang menemuiku lagi.
+100|Padahal selama ini belum pernah begini. Apa terjadi sesuatu, ya?
+101|Kalau Pegasus sedang kesulitan, aku ingin menolongnya. Meskipun itu berarti aku tidak bisa bertemu dengannya lagi.
+102|...Aku akan coba bicara dengan semuanya. Yuki, Hoshino, dan Taiyo pasti mau membantuku.
+103|(Tujuan)
+104|Cari tahu penyebab Pegasus menghilang.
+105|[Informasi Khusus]
+106|・Buku panduan “Tentang Rumah Sakit”
+107|Buku baru. Isinya tentang rumah sakit ini.
+108|“Rumah sakit yang didirikan untuk anak-anak yang kehilangan orang tua sejak kecil. Di sini, anak-anak yang tidak punya uang pun bisa mendapat perawatan.”
+109|・Buku bergambar “Gadis Kecil dan Sihir”
+110|Buku bergambar yang tua dan usang. Rasanya waktu kecil kami berempat pernah membacanya. Kisah seorang gadis kecil yang mendambakan menjadi penyihir.
+111|Seorang penyihir hanya bisa mempelajari satu sihir. Kisahnya tentang kebimbangan si gadis kecil memilih sihir yang akan dipelajarinya.
+112|Bab 1: Taiyo
+113|“Taiyo”
+114|Kalau kamu yakin bahwa kamu adalah Taiyo, silakan gulir ke bawah.
+115|Aku Taiyo, 9 tahun! Hoshino seumuran denganku, tapi aku lahir 2 bulan lebih dulu, jadi yang paling muda itu Hoshino.
+116|Dulu banyak juga anak yang seumuran kami, tapi semuanya udah keluar dari rumah sakit.
+117|Tiga teman sekamarku, Hare, Yuki, dan Hoshino, selalu bareng aku sejak kami lahir.
+118|Hare yang paling tua, 11 tahun. Dia kayak abang sendiri: baik, pintar, dan selalu nolongin kalau aku lagi susah.
+119|Yuki 10 tahun. Cantik banget, jenius pula, nilai evaluasinya selalu nomor satu. Hoshino harusnya nyontoh dia.
+120|Hoshino dan aku seumuran... yah, sebenarnya aku lebih tua, sih. Tapi karena umurnya sama, kami sering main bareng.
+121|Tangannya terampil. Kalau kami main origami bareng, dia bisa bikin bentuk yang keren banget.
+122|Aku juga suka banget bikin-bikin sesuatu, jadi main sama Hoshino itu asyik. ...Bukan berarti aku suka dia atau apa, ya.
+123|...Akhir-akhir ini Hare kayaknya lagi banyak pikiran. Kadang dia menatap langit sambil menghela napas.
+124|Ada apa, ya? Kalau aku bisa bantu, kapan pun aku siap!
+125|Semua orang dewasa menatap kami dengan mata yang dingin kayak mesin. Udah biasa, sih.
+126|Tapi ada satu orang dewasa yang aneh, Bu Mari Sumizora (隅空マリ), pembimbing kami.
+127|Beda dari orang dewasa lain, begitu kami berbuat sesuatu, dia langsung marah, “Tidak boleh begitu!”
+128|Hare ngasih tahu kami, “Aku menemukan kata ‘malice’ di kamus bahasa Inggris. Katanya artinya niat jahat.”
+129|Kami berempat ketawa bareng, “Ini sih Bu Sumizora yang selalu marah-marah!” Dari situ, lewat permainan kata “Mari Sumizora → Mari-Su → Malice”, kami mulai manggil dia Bu Malice.
+130|Kalau dipanggil begitu di depannya, kami malah makin dimarahi, sih.
+131|—Suatu hari, Hare datang ke kami bertiga dengan wajah murung, mau minta pendapat.
+132|“Sebenarnya, ada yang kurahasiakan dari kalian.”
+133|Apa, ya? Apa ada hubungannya sama yang dia pikirin akhir-akhir ini?
+134|“Aku diam-diam bertemu Pegasus di halaman tengah. Tapi akhir-akhir ini dia tidak datang lagi... Kalau Pegasus sedang kesulitan, aku ingin menolongnya. Aku ingin tahu apa yang terjadi. Kalian mau membantuku?”
+135|Aku nggak terlalu ngerti, tapi kalau Hare lagi susah, ya jelas aku bantu!
+136|Serahkan padaku!
+137|(Tujuan)
+138|Cari tahu penyebab Pegasus menghilang.
+139|・Perpustakaan: Sejarah Bangunan
+140|“Bangunan apa pun didirikan berdasarkan perhitungan yang sempurna. Menarik jika kita memikirkan mengapa sebuah bangunan dibuat dengan susunan seperti itu.
+141|Di ruangan yang dibangun sangat kokoh, pasti ada sesuatu yang disembunyikan.”
+142|・Buku bergambar “Anak Lelaki dan Kuda Terbang”
+143|Buku bergambar yang tua dan usang. Rasanya waktu kecil kami berempat pernah membacanya. Kisah anak lelaki yang menolong Pegasus yang terluka, lalu mereka jadi teman.
+144|Kami semua mengidamkan adegan saat dia menunggangi Pegasus dan terbang di langit luas.
+145|Bab 1: Yuki
+146|“Yuki”
+147|Kalau kamu yakin bahwa kamu adalah Yuki, silakan gulir ke bawah.
+148|Aku Yuki, 10 tahun. Di rumah sakit ini aku termasuk penghuni lama.
+149|Dulu banyak juga anak lain yang seumuran denganku, tapi semuanya sudah keluar dari rumah sakit.
+150|Tiga teman sekamarku, Hare, Hoshino, dan Taiyo, sudah bertahun-tahun bersamaku.
+151|Hare anak laki-laki yang baik, setahun lebih tua dariku. Kalau aku kesulitan, dia selalu menolongku.
+152|Hoshino dan Taiyo sama-sama 9 tahun. Tangan mereka terampil. Dari kertas-kertas yang dibagikan, mereka bisa melipat bentuk-bentuk yang luar biasa rumit. Apa nanti mereka akan bekerja membuat barang, ya?
+153|Kelebihanku cuma belajar. Nilai evaluasiku selalu nomor satu, tapi aku tidak punya keahlian lain.
+154|...Akhir-akhir ini tingkah Hare aneh. Dia suka menyelinap keluar kamar sendirian pada malam hari.
+155|Tapi Hare tidak bilang apa-apa padaku, dan rasanya kurang keren kalau aku yang bertanya, jadi aku pura-pura tidak sadar.
+156|Hare selalu menolongku. Kalau dia sedang kesulitan, aku ingin menolongnya.
+157|Tapi entah kenapa dia kelihatan senang, jadi sepertinya dia tidak sedang kesulitan.
+158|Semua orang dewasa menatap kami dengan mata yang dingin seperti mesin.
+159|Tapi ada satu orang dewasa yang berbeda, yaitu Bu Mari Sumizora (住空マリ), pembimbing kami.
+160|Tidak seperti orang dewasa lain, begitu kami berbuat sesuatu, dia langsung marah, “Tidak boleh begitu!”
+161|Hare memberi tahu kami, “Kebetulan aku menemukan kata ‘malice’ di kamus bahasa Inggris. Katanya artinya niat jahat.”
+162|Kami berempat tertawa bersama, “Ini sih Bu Sumizora yang selalu marah-marah!” Dari situ, lewat permainan kata “Mari Sumizora → Mari-Su → Malice”, kami mulai memanggilnya Bu Malice.
+163|Kalau dipanggil begitu di depannya, dia pasti marah, sih. Bu Malice menakutkan kalau marah, tapi dengan mata hitamnya yang indah dia menatap kami lurus-lurus.
+164|—Suatu hari, Hare datang kepada kami bertiga dengan wajah murung, ingin meminta pendapat.
+165|Aku sudah tahu, tapi kudengarkan ceritanya sambil pura-pura tidak tahu.
+166|Sepertinya Hare, seperti biasa, sedang berusaha menolong seseorang. Hare selalu menolongku, jadi aku ingin menolongnya.
+167|Tentu saja aku akan membantu.
+168|・Catatan “Burung Abadi”
+169|Catatan yang tua dan usang. Waktu kubuka sebuah buku di perpustakaan, ada selembar catatan terselip di dalamnya.
+170|“Phoenix tiba-tiba menghilang. Apa ada penyebabnya, ya? Akan kuselidiki.”
+171|Di catatan itu tertulis “Yuu”. Itu nama anak yang keluar dari rumah sakit 4 tahun lalu.
+172|・Buku kedokteran “Perawatan Hewan Gaib”
+173|Buku kedokteran baru. Isinya cara merawat berbagai macam hewan. Waktu kubuka halaman Pegasus, ada penjelasan tentang Pegasus.
+174|“Pegasus tidak bisa terserang penyakit. Daya penyembuhannya juga tinggi dan sebagian besar luka sembuh dalam sekejap, sehingga tidak perlu dirawat.”
+175|Bab 1: Hoshino
+176|“Hoshino”
+177|Kalau kamu yakin bahwa kamu adalah Hoshino, silakan gulir ke bawah.
+178|Saya Hoshino, 9 tahun. Saya yang paling muda di rumah sakit.
+179|Dulu banyak anak lain yang seumuran dengan saya, tetapi semuanya sudah keluar dari rumah sakit. Rasanya sepi.
+180|Tiga teman sekamar saya, Hare, Yuki, dan Taiyo, selalu bersama saya.
+181|Hare yang paling tua, 11 tahun. Dia baik dan bisa diandalkan, seperti kakak laki-laki.
+182|Yuki 10 tahun dan seperti kakak perempuan. Dia sangat pintar dan nilai evaluasinya selalu nomor satu.
+183|Dibandingkan mereka berdua, Taiyo masih kekanak-kanakan. Padahal sama-sama 9 tahun dan cuma beda beberapa bulan, tetapi dia sok berkuasa karena lebih tua dari saya.
+184|Tangannya terampil dan dia mau menemani saya bermain origami. Tentu saja dia juga punya banyak sisi baik, sih.
+185|...Akhir-akhir ini tingkah Hare aneh. Dia sering melamun dan terus-terusan menatap langit.
+186|Mungkin dia sungkan mengandalkan saya karena saya lebih muda. Namun, Hare, Yuki, dan Taiyo sudah bersama saya sejak lahir. Bagi saya, mereka seperti keluarga.
+187|Kalau dia sedang kesulitan, saya ingin menolongnya.
+188|Semua orang dewasa menatap kami dengan mata yang dingin seperti mesin.
+189|Tetapi ada satu orang dewasa yang berbeda, yaitu Bu Mari Sumizora (澄空マリ), pembimbing kami.
+190|Tidak seperti orang dewasa lain, begitu kami berbuat sesuatu, beliau langsung marah, “Tidak boleh begitu!”
+191|Hare memberi tahu kami, “Aku menemukan kata ‘malice’ di kamus bahasa Inggris. Katanya artinya niat jahat.”
+192|Kami berempat tertawa bersama, “Ini sih Bu Sumizora yang selalu marah-marah!” Dari situ, lewat permainan kata “Mari Sumizora → Mari-Su → Malice”, kami mulai memanggil beliau Bu Malice.
+193|Kalau dipanggil begitu di depannya, beliau pasti marah, sih.
+194|Saya sebenarnya sudah merasa ada sesuatu, tetapi sulit untuk bertanya duluan. Jadi, saya senang sekali dia mau bercerita kepada kami.
+195|Tentu saja, kalau ada di antara kami yang kesulitan, saya ingin menolong. Itu sudah sewajarnya.
+196|・Buku bergambar “Permohonan dan Batu Bertuah”
+197|Buku bergambar yang tua dan usang. Rasanya waktu kecil kami berempat pernah membacanya.
+198|Kisah seputar Batu Bertuah yang konon bisa mengabulkan permohonan apa pun.
+199|Kisah yang dengan apik menggambarkan berbagai permohonan beserta akibat yang muncul pada akhirnya, juga sisi indah dan sisi buruk manusia.
+200|・Ensiklopedia “Ensiklopedia Hewan Gaib”
+201|Ensiklopedia baru. Isinya berbagai macam hewan. Waktu dibuka halaman Pegasus, ada penjelasan tentang Pegasus.
+202|“Pegasus adalah makhluk berumur pendek, dengan masa hidup sekitar 3 tahun. Agar kematiannya tidak disadari oleh mereka yang telah ia percayai, Pegasus punya kebiasaan terbang ke tempat yang tidak terlihat siapa pun dan tidur dengan tenang untuk selamanya.”
+203|Bab 1 “Hare dan Pegasus”
+204|Bab 1 “Hare dan Pegasus”
+205|—6 Juli 2035. Pagi buta.
+206|Di rumah sakit yang diterangi matahari pagi, keempat anak itu terbangun. Dengan suasana yang agak lebih serius dari biasanya, Hare mulai bicara.
+207|{“Mungkin terjadi sesuatu pada Pegasus. Aku harus bagaimana?”}
+208|Kalau Hare sedang kesulitan, tentu saja mereka ingin menolongnya.
+209|Namun, mereka berempat dibesarkan di rumah sakit sejak lahir, dan hampir tidak tahu apa-apa tentang Pegasus.
+210|Untungnya, rumah sakit ini punya perpustakaan dengan berbagai macam buku.
+211|Mari cari tahu tentang Pegasus dan temukan penyebabnya.
+212|Dalam Bab 1, kalian bisa membaca buku di perpustakaan.
+213|Buku yang dibaca masing-masing di perpustakaan tercantum pada bagian bertuliskan [Informasi Khusus].
+214|Bab 1 adalah tutorial. Sebisa mungkin tukarkan semua informasi dan berlatihlah untuk aktif berbicara.
+215|Dalam Bab 1, kalian hanya bisa melakukan diskusi bersama (semua orang ikut bicara). Diskusikan apa yang terjadi pada Pegasus.
+216|Baiklah, Bab 1 dimulai sekarang. Waktunya 7 menit.
+217|...Setelah 7 menit berlalu, silakan lanjut.
+218|{“Hei! Kalian sedang apa?! Tidak boleh masuk perpustakaan tanpa izin!”}
+219|—Suara Bu Malice!
+220|Mereka berempat buru-buru mau kabur, tetapi tentu saja tidak ada tempat untuk lari, dan mereka langsung ketahuan.
+221|{Hare: “Bu Ma... Mari! Maaf, aku yang minta mereka membantuku. Mereka tidak salah!”}
+222|Hare menundukkan kepala dan meminta maaf.
+223|{Yuki: “Bu Ma... Mari. Hare sedang kesulitan, jadi aku ingin menolongnya. Aku juga ikut masuk perpustakaan tanpa izin.”}
+224|Yuki pun dengan jujur meminta maaf.
+225|{Hoshino: “Bu Ma... Mari. Nanti kami siap dimarahi, jadi tolong dengarkan cerita Hare dulu. Saya mohon.”}
+226|Hoshino juga berdiri tegak lalu menundukkan kepala.
+227|{Taiyo: “Bu Malice... eh, salah, Bu Mari!! Aku juga mohon!! Hare lagi kesusahan!”}
+228|Taiyo menangkupkan kedua tangan dan memohon.
+229|Melihat mereka berempat, Bu Malice tersenyum sedikit, lalu membuka mulut seolah ingin menutupinya.
+230|{“Siapa yang kamu panggil Malice?! Nanti kalian harus menulis surat penyesalan, ya? ...Untuk sekarang, mari kita dengarkan cerita Hare.”}
+231|Bahwa Pegasus menghilang. Bahwa Pegasus tidak bisa terluka maupun sakit. Bahwa sudah sekitar 3 tahun sejak Hare pertama kali bertemu Pegasus... Bahwa masa hidup Pegasus sekitar 3 tahun, dan ia menyambut ajalnya diam-diam agar tidak disadari siapa pun.
+232|Dari informasi yang mereka kumpulkan di perpustakaan, jawabannya sebenarnya sudah mereka ketahui.
+233|Namun mereka tidak mau mengakuinya. Mereka bertanya, percaya bahwa Bu Malice pasti bisa memberi jawaban yang lebih indah.
+234|Bu Malice menggeleng pelan dan berkata kepada Hare, {“Kita buatkan makam untuk Pegasus, ya.”}
+235|Hare anak yang cerdas, jadi tentu saja dia mengerti arti kata-kata Bu Malice. Namun, tanpa menjawab apa pun, dia berlari pergi.
+236|Bab 2 “Yuki dan Sihir Terakhir”
+237|Bab 2 “Yuki dan Sihir Terakhir”
+238|Dalam Bab 2, kalian mendapat lembar karakter berikutnya.
+239|Buka dan bacalah lembar karakter masing-masing.
+240|Lembar karakter akan terbuka di jendela kecil terpisah. Bisa juga dibuka di tab lain. Kalian boleh membacanya ulang kapan saja dan berapa kali pun.
+241|Bab 2: Hare
+242|Terbawa perasaan, aku berlari keluar dari perpustakaan dan kembali ke kamar. Setelah menangis sebentar, hatiku mulai tenang.
+243|Semuanya kembali ke kamar. “Maaf ya, yang tadi,” kataku sambil tersenyum sebisa mungkin seperti biasa.
+244|Tak lama kemudian, orang dewasa berjas putih datang menjemput kami.
+245|“Sudah waktunya,” katanya dengan nada dingin, dan kami pindah ke ruang belajar. Seperti biasa, di ruangan yang dikelilingi kaca, kami belajar sambil diawasi orang dewasa berjas putih. Inilah keseharian yang berlangsung sejak dulu, dan bagi kami ini adalah “hal yang wajar”.
+246|Lingkungan ini memang tidak menyenangkan, tapi aku tidak benci belajar itu sendiri.
+247|Bu Malice memang tegas dan sering marah, tapi tidak seperti orang dewasa lain, dia tidak menatap kami dengan mata dingin dari balik kaca.
+248|Dia memperlakukan kami sebagai sesama manusia.
+249|—Hari yang sama seperti biasanya akan segera berakhir.
+250|Kami berempat yang sekamar juga akrab, seperti keluarga sungguhan.
+251|Malam menjadi sunyi. Aku tidak bisa tidur, lalu diam-diam menyelinap keluar kamar.
+252|...Pegasus mati karena sudah habis masa hidupnya.
+253|Aku bisa memahaminya, dan aku tidak boleh membuat yang lain lebih khawatir lagi. Tapi aku ingin menatap langit malam dan mengucapkan selamat tinggal untuk terakhir kalinya. Aku pergi ke halaman tengah dan menatap langit dengan pikiran kosong.
+254|“Hare, kamu tidak apa-apa?”
+255|Tiba-tiba ada yang memanggilku. Waktu aku menoleh, di sana ada Yuki.
+256|“Iya, terima kasih, Yuki. Aku sudah tidak apa-apa.”
+257|Ternyata aku memang membuatnya khawatir. Aku berkata begitu dengan senyum terbaik yang kubisa.
+258|—Yuki berdiri seolah sudah membulatkan tekad. Dia menatapku lurus-lurus dan mulai bicara.
+259|“...Hare, selama ini aku merahasiakannya, tapi sebenarnya aku bisa menggunakan sihir.”
+260|Sihir? Aku pernah dengar, tapi apa benar? Saat aku mau bertanya begitu, Yuki memotong kata-kataku.
+261|“Sihir yang bisa membuatku bicara, sekali saja, dengan orang atau hewan yang sudah mati. Katanya di dunia luar rumah sakit para penyihir dianiaya, jadi orang dewasa melarangku menceritakannya pada siapa pun. Tapi melihat Hare begitu sedih, aku tidak tahan...”
+262|Wajah Yuki serius, dan aku jadi ingin memercayai kata-katanya.
+263|Kalau bisa bicara dengan Pegasus sekali lagi saja, aku ingin menyampaikan “terima kasih”.
+264|Yuki mengucapkan sesuatu seperti mantra.
+265|...Dia mengulanginya berkali-kali, tapi tidak terjadi apa-apa.
+266|“...Sudah, cukup, Yuki.”
+267|Yuki tidak salah, aku tahu itu. Dia hanya ingin menghiburku. Tapi aku tidak bisa memaafkan kebohongan itu.
+268|Aku memelototinya, lalu meninggalkan halaman tengah.
+269|Entah kenapa Hoshino dan Taiyo ada di lorong, tapi aku sama sekali tidak berminat bicara, jadi aku langsung kembali ke kamar.
+270|Bab 2: Yuki
+271|Hare berlari pergi dari perpustakaan. Hare kan yang paling tua. Pasti dia tidak mau air matanya dilihat yang lain.
+272|Waktu kami kembali ke kamar beberapa saat kemudian, Hare tersenyum seperti biasa, “Maaf ya, yang tadi.”
+273|Tak lama kemudian, orang dewasa berjas putih datang menjemput kami.
+274|“Sudah waktunya,” katanya dengan nada dingin, dan kami pindah ke ruang belajar. Seperti biasa, di ruangan yang dikelilingi kaca, kami belajar sambil diawasi orang dewasa berjas putih. Inilah keseharian yang berlangsung sejak dulu, dan bagi kami ini adalah “hal yang wajar”.
+275|Tapi tentu saja aku muak dengan tatapan dingin orang-orang dewasa, dan aku ingin tahu alasan cuma kami yang tidak bisa keluar dari rumah sakit.
+276|Berapa kali pun kutanyakan pada Bu Malice, dia hanya memasang wajah menyesal dan tidak memberi tahu apa-apa.
+277|Aku suka belajar karena aku pandai, tapi lingkungan ini satu-satunya yang tidak bisa kusukai.
+278|—Malam tiba, dan hari yang sama seperti biasanya akan segera berakhir.
+279|Saat kami berempat mengobrol sebelum tidur, aku benar-benar bahagia.
+280|Larut malam, Hare diam-diam menyelinap keluar kamar.
+281|...Entah bagaimana, aku sadar kok kalau tingkah Hare aneh.
+282|Waktu aku pergi ke halaman tengah, Hare sedang menatap langit malam.
+283|Waktu kupanggil, dia menoleh dengan wajah kaget, lalu wajahnya langsung melembut.
+284|Melihat Hare tersenyum kesepian, aku membulatkan tekad.
+285|—Aku akan menggunakan sihir.
+286|Mendengar ceritaku, Hare mau bertanya sesuatu, tapi kupotong dan aku terus bicara.
+287|“Sihir yang bisa membuatku bicara, sekali saja, dengan orang atau hewan yang sudah mati. Katanya di dunia luar rumah sakit para penyihir dianiaya, jadi orang dewasa melarangku menceritakannya pada siapa pun. Tapi melihat Hare begitu sedih, aku tidak tahan...
+288|Dulu, dengan sihir ini, aku pernah bicara sekali saja dengan ibuku yang sudah meninggal.”
+289|Kuucapkan mantranya.
+290|...Jiwa Pegasus tidak muncul. Kenapa?!
+291|Kuulangi berkali-kali, tapi tidak terjadi apa-apa.
+292|Hare memelototiku, lalu meninggalkan halaman tengah.
+293|Kenapa menatapku seperti itu? Percayalah, Hare. Aku benar-benar pernah bisa menggunakan sihir. Aku tidak berbohong.
+294|Waktu aku buru-buru mau mengejarnya, di lorong Hoshino dan Taiyo memanggilku.
+295|Kenapa mereka berdua ada di tempat seperti ini pada jam segini?
+296|Tapi rasa takut bahwa Hare mungkin membenciku lebih besar daripada pertanyaan itu, dan aku memutuskan untuk menceritakan kejadian di halaman tengah kepada mereka berdua.
+297|Bab 2: Taiyo
+298|Hare lari dari perpustakaan. Soalnya Pegasus mati... Cowok nggak mau air matanya dilihat cewek. Aku ngerti banget!
+299|Waktu kami balik ke kamar agak lama kemudian, Hare senyum seolah nggak terjadi apa-apa, “Maaf ya, yang tadi.”
+300|Nggak lama kemudian, orang dewasa berjas putih datang menjemput kami.
+301|“Sudah waktunya,” katanya dengan nada datar, dan kami pindah ke ruang belajar. Di ruangan yang dikelilingi kaca, kami belajar sambil diawasi orang dewasa berjas putih. Ini keseharian yang udah berlangsung dari dulu, dan buat kami ini “hal yang wajar”.
+302|Aku nggak terlalu jago belajar, dan capek juga kalau terus-terusan dilihatin.
+303|Cuma Bu Malice yang nggak menatap kami dengan mata kayak gitu. Dia galak, tapi... dia guru yang baik.
+304|Waktu kami berempat ngobrol di ranjang sebelum tidur, itu paling seru. Aku pun pelan-pelan terlelap.
+305|“...Taiyo, Taiyo!!”
+306|Aku lagi mimpi yang agak nggak enak. Terdengar suara Hoshino. Waktu kubuka mata sedikit, Hoshino lagi mengguncang-guncang badanku.
+307|Kulihat langit dari jendela, gelap gulita. Kayaknya masih tengah malam.
+308|“Apaan sih... jam segini,” tanyaku, dan Hoshino bilang Hare dan Yuki nggak ada di kamar.
+309|Aku jadi ingat mimpi tadi. Mimpi bahwa “Batu Bertuah”, harta karun yang aku dan Hoshino sembunyikan diam-diam, hilang.
+310|“Jangan-jangan mereka pergi ngambil ‘Batu Bertuah’ yang kita sembunyiin!?”
+311|Karena masih setengah tidur, aku keceplosan begitu. Kalau dipikir dengan tenang, mana mungkin Hare dan Yuki mencuri.
+312|Mungkin gara-gara omonganku Hoshino jadi cemas juga, dan akhirnya kami pergi ke halaman tengah.
+313|Waktu kami menyusuri lorong yang remang-remang menuju halaman tengah, ada yang berlari ke arah kami.
+314|Hare. Dia berpapasan dengan kami tanpa bilang apa-apa, lalu kembali ke kamar.
+315|Dia kelihatan agak marah, padahal jarang banget begitu. Waktu aku masih bingung ada apa, Yuki juga muncul dari halaman tengah.
+316|“Mungkin Hare jadi membenciku... Aku tidak berbohong, percayalah.
+317|Aku ingin kalian membantuku membuktikannya.”
+318|Yuki bilang begitu ke kami dengan mata berkaca-kaca dan suara yang kayak mau nangis.
+319|Aku nggak bisa bayangin Hare bikin cewek nangis.
+320|Padahal dia sendiri yang selalu cerewet bilang aku harus baik sama cewek.
+321|Ada apa sebenarnya?
+322|Aku dan Hoshino menunggu sebentar sampai Yuki tenang, lalu memutuskan buat dengerin ceritanya.
+323|Soalnya aku nggak mau lihat Hare dan Yuki berantem.
+324|Bab 2: Hoshino
+325|Hare berlari pergi dari perpustakaan. Sebab dia tahu bahwa Pegasus, temannya, sudah mati.
+326|Waktu kami kembali ke kamar beberapa saat kemudian, Hare tersenyum seolah tidak terjadi apa-apa, “Maaf ya, yang tadi.”
+327|Tak lama kemudian, orang dewasa berjas putih datang menjemput kami.
+328|“Sudah waktunya,” katanya dengan nada datar, dan kami pindah ke ruang belajar. Di ruangan yang dikelilingi kaca, kami belajar sambil diawasi orang dewasa berjas putih. Inilah keseharian yang berlangsung sejak dulu, dan bagi kami ini adalah “hal yang wajar”.
+329|Hari-hari yang wajar itu pun melelahkan. Kalau saya tetap merasa senang, itu karena ada teman-teman.
+330|Dan juga karena di antara orang dewasa ada Bu Malice, yang marah dan tertawa bersama kami secara setara.
+331|Saya juga suka sekali membuat barang bersama Taiyo, dan sebenarnya kami berdua punya rahasia.
+332|Saat kami berempat mengobrol di ranjang sebelum tidur, saya bahagia.
+333|Hari itu entah kenapa perasaan saya tidak enak, dan saya terbangun larut malam.
+334|Waktu saya melihat ke ranjang, Hare dan Yuki tidak ada. Saya berpikir untuk mencari mereka, tetapi agak takut kalau pergi sendirian, jadi saya membangunkan Taiyo.
+335|“Apaan sih... jam segini.” Awalnya Taiyo kelihatan malas, tetapi setelah saya jelaskan keadaannya, dia mau bangun.
+336|Taiyo berkata begitu dengan panik.
+337|Masa, sih. Tidak mungkin Hare dan Yuki mencuri harta karun kami.
+338|Tetapi setelah dibilang begitu, saya jadi kepikiran juga. Saya keluar kamar bersama Taiyo untuk memeriksa Batu Bertuah yang kami kubur di halaman tengah.
+339|...Soalnya, itu rahasia saya dan Taiyo berdua saja.
+340|Waktu kami menyusuri lorong yang remang-remang menuju halaman tengah, ada yang berlari ke arah kami. Hare berlari melewati kami dan kembali ke kamar.
+341|Hare kelihatan marah. Waktu kami masih bingung ada apa, Yuki muncul dari halaman tengah.
+342|“Mungkin Hare jadi membenciku... Aku tidak berbohong. Aku ingin kalian membantuku membuktikannya.”
+343|Yuki berkata begitu kepada kami dengan suara seperti mau menangis.
+344|Saya dan Taiyo menunggu sebentar sampai Yuki tenang, lalu memutuskan untuk mendengarkan ceritanya.

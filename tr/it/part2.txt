@@ -1,0 +1,290 @@
+# Italian translation, part 2 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | text
+#
+#
+#
+#
+#
+#
+#
+345|— 6 luglio 2035. Notte fonda.
+346|Nel lungo corridoio immerso nel silenzio, Hoshino e Taiyo ascoltavano il racconto di Yuki.
+347|{“Sembrava triste perché il Pegaso non c’era più e volevo aiutarlo, così ho usato una magia per fargli incontrare il Pegaso un’ultima volta.”}
+348|{“Ma non so perché non riesco più a usare la magia, e Hare penserà che sono una bugiarda. Voglio dimostrare che la magia sapevo usarla davvero.”}
+349|{“E voglio sapere perché non riesco più a usarla.”}
+350|Ascoltati i sentimenti di Yuki, i 3 tornarono in camera.
+351|Quando lo raccontano a Hare, lui naturalmente è incredulo, ma il desiderio di credere a Yuki prevale, e tutti insieme decidono di fare ricerche sulla magia.
+352|Nel Capitolo 2 potete indagare in tutto l’ospedale.
+353|Dall’elenco dei luoghi qui sotto, ciascuno può esaminarne 2.
+354|Non si può scegliere un luogo già scelto da altri.
+355|Parlatene tutti insieme e decidete chi esaminerà che cosa.
+356|Anche nel Capitolo 2 è consentita solo la discussione di gruppo (tutti insieme).
+357|Gli obiettivi di tutti sono:
+358|[Dimostrare che in passato Yuki sapeva usare la magia]
+359|[Scoprire perché non riesce più a usarla]
+360|Sono questi due.
+361|Bene, il Capitolo 2 comincia ora. Avete 10 minuti.
+362|[Luoghi da esaminare]
+363|Camera 1
+364|Archivio 1
+365|Biblioteca 1
+366|Camera 2
+367|Camera 3
+368|Archivio 2
+369|Archivio 3
+370|Biblioteca 2
+371|Pianta dell’ospedale
+372|...Trascorsi 10 minuti, andate avanti.
+373|Camera 1 “Il diario di qualcuno”
+374|Camera 1 “Il diario di qualcuno”
+375|Un diario scritto su carta vecchia e logora.
+376|Era caduto sotto il letto.
+377|“All’improvviso non riesco più a usare la magia.
+378|Chissà perché?”
+379|Sul foglio c’era scritto “Miyabi”.
+380|...È il nome di uno dei bambini dimessi molto tempo fa.
+381|Archivio 1 “Cartella clinica”
+382|Archivio 1 “Cartella clinica”
+383|La porta dell’archivio era aperta e si poteva entrare.
+384|Un documento nuovo, intitolato “Cartella clinica: Yuki”.
+385|“La paziente Yuki si è risvegliata come maga.
+386|Poiché i maghi sono perseguitati, bisogna che tenga nascosto di essere una maga.”
+387|Biblioteca 1 “La magia”
+388|Biblioteca 1 “La magia”
+389|Un libro nuovo. Parla dei maghi.
+390|“Ogni mago può usare un solo tipo di magia.
+391|È una capacità innata, che non si può acquisire con l’addestramento o simili: un giorno, all’improvviso, il potere si risveglia.”
+392|Camera 2 “Il diario di Yuki”
+393|Camera 2 “Il diario di Yuki”
+394|Un diario vecchio e logoro. La calligrafia è quella di Yuki.
+395|“Ho usato la magia per la prima volta.
+396|Ho potuto parlare con la mia mamma, che non avevo mai incontrato.
+397|Con la stessa anima si può parlare una volta sola, quindi non la rivedrò più, ma anche solo per una volta sono stata felice.”
+398|Camera 3 “Il diario di Yuki”
+399|Camera 3 “Il diario di Yuki”
+400|“Un uomo in camice bianco mi ha detto che non devo più usare la magia, e di non dire mai e poi mai a nessuno che so usarla.
+401|Fuori i maghi sono perseguitati e, se si venisse a sapere, pare che sarebbe un disastro.
+402|A meno che non succeda qualcosa di davvero grave, non dirò che so usare la magia...”
+403|Archivio 2 “Cartella clinica”
+404|Archivio 2 “Cartella clinica”
+405|Un documento nuovo, intitolato “Cartella clinica: Hare”.
+406|“Il paziente Hare sembra essere amato dagli animali.
+407|Gli si era affezionato un Pegaso, animale che difficilmente si affeziona alle persone.”
+408|Archivio 3 “Cartella clinica”
+409|Archivio 3 “Cartella clinica”
+410|Un documento nuovo, intitolato “Cartella clinica: Hoshino e Taiyo”.
+411|“I pazienti Hoshino e Taiyo sono abili con le mani e sanno creare qualsiasi cosa.
+412|Il loro futuro promette bene.”
+413|Biblioteca 2 “La magia”
+414|Biblioteca 2 “La magia”
+415|“Solo le femmine in tenera età possono usare la magia.
+416|Compiuti i 10 anni, non riescono più a usarla.”
+417|{“Ehi! Che cosa state facendo? Non si va in giro a quest’ora!”}
+418|{Hare: “Signorina Ma... Mari! Mi scusi, c’era una cosa che volevo assolutamente scoprire... Sono il più grande, eppure siamo andati in giro senza permesso... Gli altri non hanno colpa!”}
+419|{Yuki: “Signorina Ma... Mari. Sono stata io a proporlo, volevo a tutti i costi dimostrare che non era una bugia.”}
+420|{Hoshino: “Signorina Ma... Mari. I rimproveri li accetteremo dopo, ma vorrei che ci aiutasse a dimostrare che Yuki non ha mentito.”}
+421|{Taiyo: “Signorina Malice... ehm, no, signorina Mari!! Neanche lei vuole che Hare e Yuki litighino, no?! La prego, ci dia una mano!!”}
+422|Vedendoli così, la signorina Malice sorrise, rassegnata.
+423|{“Chi sarebbe Malice?! Dopo mi scriverete 2 pagine di scuse, intesi? ...Intanto, sentiamo che cos’ha da dire Yuki.”}
+424|Che Yuki aveva detto di saper usare la magia, ma non c’era riuscita. La cartella clinica di Yuki nell’archivio. Il libro sui maghi in biblioteca.
+425|Dalle informazioni trovate nell’ospedale, i 4 bambini conoscevano già la risposta.
+426|Yuki era davvero una maga e, compiuti i 10 anni, non era più riuscita a usare la magia.
+427|La signorina Malice disse, un po’ dispettosa: {“Allora, il malinteso è chiarito? Figuriamoci se Yuki direbbe una bugia a Hare, vero?”}
+428|Yuki arrossisce e torna in camera. E questa volta i 4 bambini si addormentarono davvero.
+429|Capitolo 3 “Hoshino, Taiyo e la pietra filosofale”
+430|Capitolo 3 “Hoshino, Taiyo e la pietra filosofale”
+431|— 7 luglio 2035. Mattina presto.
+432|{“Hanno rubato la pietra filosofale!!”} Taiyo sta gridando in camera.
+433|A quanto pare due giorni prima, la sera del 5 luglio, la pietra filosofale c’era ancora: l’avevano controllata insieme Taiyo e Hoshino.
+434|Quindi, se è stata rubata, può essere successo soltanto il 6 luglio.
+435|Chi è stato, e perché?
+436|I 4 bambini si misero a cercare il colpevole.
+437|Nel Capitolo 3 vengono distribuite altre schede dei personaggi.
+438|Capitolo 3: Hare
+439|“Hanno rubato la pietra filosofale!!” Taiyo sta gridando in camera. La scatola che ha portato Taiyo era vuota.
+440|La scatola è sporca di terra. Sarà stata sepolta da qualche parte?
+441|Ora che ci penso, mi pare che tre giorni fa Taiyo stesse scavando qualcosa nel cortile.
+442|Non so bene che cosa sia la pietra filosofale, ma Taiyo è fuori di sé dalla rabbia, e anche Hoshino mi è sembrata molto scossa.
+443|Se, come dice Taiyo, l’ha rubata qualcuno, di sicuro c’è un motivo.
+444|Abbiamo vissuto insieme come una famiglia, non voglio che finisca per una cosa del genere.
+445|Per questo devo ascoltare bene quello che dice Taiyo e trovare chi l’ha rubata.
+446|Anche ieri, quando ho frainteso e mi sono arrabbiato con Yuki, l’abbiamo risolta collaborando tutti insieme.
+447|Troviamo chi l’ha rubata e facciamo in modo che chieda scusa come si deve... Andrà tutto bene, ne sono sicuro.
+448|Trovare chi ha rubato la pietra filosofale.
+449|[Gli avvenimenti di ieri (6 luglio)]
+450|◆ Dalle 6:00 circa
+451|Per me, abbiamo fatto ricerche tutti e 4 sul Pegaso. Il Pegaso... non c’è più.
+452|◆ 8:00
+453|Ci chiama un uomo in camice bianco e studiamo nella sala studio. Oggi a sorvegliarci c’era solo quell’uomo.
+454|◆ 12:00
+455|Finito lo studio, torniamo in camera tutti e 4 e pranziamo.
+456|◆ Dalle 13:00
+457|Volevo calmarmi un po’, così esco dalla camera e vado nel cortile.
+458|Mi sono ricordato che il Pegaso non c’era più e mi veniva da piangere, ma ho guardato il cielo e ho trattenuto le lacrime.
+459|◆ Dalle 15:00
+460|Se chiudo gli occhi, i ricordi con il Pegaso continuano a scorrermi davanti. Non va bene, se resto qui finirò subito per piangere.
+461|Ho lasciato il cortile per andare a studiare un po’ nella sala studio.
+462|In camera c’era Hoshino, da sola. Sembrava che stesse cercando qualcosa.
+463|Entro nella sala studio e studio. Già perdo nei punteggi contro Yuki, che è più piccola di me: devo impegnarmi.
+464|◆ Dalle 16:00
+465|Finito di studiare, sono tornato in camera: c’erano Hoshino, Taiyo e Yuki.
+466|◆ Dalle 17:00
+467|Ci chiama un adulto in camice bianco e andiamo tutti nella sala studio, dove studiamo sorvegliati dall’uomo in camice bianco.
+468|◆ Dalle 21:00
+469|Siamo tornati tutti in camera e abbiamo cenato.
+470|◆ 24:00 (mezzanotte)
+471|Non riuscivo a dormire e sono sgattaiolato fuori dalla camera.
+472|Questo l’ho capito, e non posso far preoccupare gli altri più di così. Ma volevo guardare un’ultima volta il cielo notturno e dirgli addio. Sono andato nel cortile e, mentre guardavo il cielo, assorto, è arrivata Yuki.
+473|Ho creduto che mi avesse mentito dicendo di saper usare una magia per parlare con il Pegaso, e mi sono arrabbiato con lei.
+474|Gli altri mi hanno dimostrato che Yuki non aveva mentito.
+475|◆ Verso le 25:00 (l’1 di notte)
+476|Siamo tornati tutti in camera e ci siamo addormentati.
+477|Capitolo 3: Yuki
+478|“Hanno rubato la pietra filosofale!!” Taiyo sta gridando in camera.
+479|La scatola che ha portato Taiyo era vuota.
+480|Ora che ci penso, mi pare che una settimana fa Hoshino stesse scavando qualcosa nel cortile.
+481|Non ho mai visto Taiyo così arrabbiato, e anche Hoshino ha qualcosa di strano.
+482|Se davvero l’ha rubata qualcuno, un motivo ci deve essere.
+483|Ieri notte, quando Hare sospettava che mentissi, tutti hanno collaborato per aiutarmi.
+484|Se non troviamo chi ha rubato la pietra filosofale, continueremo per sempre a sospettare l’uno dell’altro.
+485|...Non voglio che vada così.
+486|Troviamo chi è stato e chiediamogli di dire la verità.
+487|Sono sicura che possiamo ricominciare. Abbiamo sempre vissuto insieme, siamo come una famiglia.
+488|Per Hare, abbiamo fatto ricerche tutti e 4 sul Pegaso. A quanto pare è morto perché era arrivato al termine dei suoi giorni. Se Hare è triste, sono triste anch’io.
+489|Hare è uscito dalla camera. Esco anch’io e vado in biblioteca.
+490|Strada facendo, dal corridoio ho visto Hare nel cortile. ...Per ora lo lascio tranquillo.
+491|Entro in biblioteca e leggo un testo di studio.
+492|Mentre ero immersa nella lettura, in biblioteca è entrato Taiyo.
+493|Sembra che stia leggendo un libro di edifici. Capisco, ai maschi queste cose piacciono.
+494|Io torno a leggere il mio libro.
+495|Finito il libro, torno in camera con Taiyo.
+496|In camera c’era Hoshino, da sola. Dopo un po’, dalla sala studio è tornato Hare.
+497|Hare esce dalla camera, io lo seguo e vado nel cortile.
+498|Non riuscivo più a usare la magia e Hare stava per prendermi per una bugiarda, ma grazie a tutti il malinteso si è chiarito.
+499|...Meno male, davvero.
+500|Capitolo 3: Taiyo
+501|Stamattina mi sono svegliato prima del solito.
+502|Mi è tornato in mente lo stupido sogno di ieri, così sono uscito dalla camera da solo e sono andato nel cortile.
+503|Sotto il grande albero del cortile abbiamo sepolto la pietra filosofale, dentro una scatola.
+504|La pietra filosofale è una pietra leggendaria che si dice esaudisca qualsiasi desiderio, ma la nostra, be’, ovviamente è finta.
+505|Io e Hoshino ci siamo detti che volevamo creare una pietra filosofale, così abbiamo lucidato una pietra del cortile e ne abbiamo fatta una che le somigliava.
+506|Per essere precisi, è venuta per caso.
+507|Ovviamente non esaudisce i desideri. ...Solo che al buio brilla, ed è bellissima. Se siamo riusciti a fare una cosa così, forse siamo dei fenomeni.
+508|“Facciamone il nostro tesoro, solo di noi due!” E così abbiamo deciso di seppellirla nel cortile.
+509|Scavo sotto il grande albero del cortile con la pala che ho portato dalla camera e trovo la scatola.
+510|Apro la scatola e... la pietra filosofale era sparita. Due sere fa c’era di sicuro: l’avevo controllato con Hoshino.
+511|Chi è stato, e perché?
+512|Il nascondiglio della pietra filosofale dovremmo saperlo solo io e Hoshino.
+513|...No, aspetta: tre giorni fa, mentre scavavo di nascosto nel cortile per vedere la pietra filosofale, mi pare che Hare mi abbia visto. Sul momento pensavo che non mi avesse scoperto, ma...
+514|Comunque sia, è sparita, questo è certo. Chi ruba il tesoro degli altri non lo perdono!
+515|Per Hare, facciamo ricerche tutti e 4 sul Pegaso. Anche se era arrivata la sua ora, se ti muore un amico... dev’essere triste.
+516|Ci ha chiamati un uomo in camice bianco e abbiamo studiato nella sala studio. Oggi a sorvegliarci c’era solo quell’uomo.
+517|Finito lo studio, torniamo in camera tutti e 4 e mangiamo. A quel punto la mia pala era in camera, sicuro al cento per cento.
+518|Hare e Yuki sono usciti dalla camera.
+519|Io gioco agli origami con Hoshino. Crea sempre cose che ti fanno dire: “Ma si può fare con gli origami?!” Non posso essere da meno!
+520|Quando costruisco qualcosa perdo la cognizione del tempo. Hoshino stava facendo la “Via Lattea” con gli origami. Ma questa ormai è arte, no?
+521|V-vabbè, la mia “Torre Eiffel” non è mica da meno.
+522|Mi scappava, così sono uscito dalla camera per andare in bagno.
+523|Andando in bagno, dal corridoio ho visto Hare nel cortile. Starà ancora pensando al Pegaso?
+524|Arrivo in bagno. Hoshino è sempre fortissima. Io che cosa faccio la prossima volta? Magari vado in biblioteca, guardo un’enciclopedia illustrata o roba simile e cerco qualcosa che mi va di fare.
+525|Entro in biblioteca e c’era Yuki che leggeva da sola. Legge un libro che sembra difficile: non per niente nei test prende quasi sempre il massimo.
+526|Ho aperto un vecchio libro illustrato di edifici e ho guardato quelli di un sacco di paesi. La prossima volta potrei fare la Torre del Sole.
+527|◆ 16:00
+528|Torno in camera. In camera c’era Hoshino, da sola.
+529|Dopo, dalla sala studio è tornato Hare.
+530|Ci chiama un adulto in camice bianco, andiamo tutti nella sala studio e studiamo.
+531|Torniamo tutti in camera, ceniamo e dormiamo.
+532|◆ Verso le 24:00 (mezzanotte)
+533|Hoshino mi ha svegliato e, mentre andavamo nel cortile, Hare è tornato in camera.
+534|Per Yuki, dimostriamo tutti insieme che sapeva usare la magia.
+535|Siamo tornati tutti in camera e abbiamo dormito.
+536|Capitolo 3: Hoshino
+537|Sotto il grande albero del cortile abbiamo sepolto la pietra filosofale, dentro una scatola. È un segreto soltanto mio e di Taiyo.
+538|Però circa una settimana fa volevo vedere la pietra filosofale e, mentre la dissotterravo da sola, forse Yuki mi ha vista.
+539|Yuki non sembrava essersene accorta, ma ho paura che mi abbia scoperta.
+540|La pietra filosofale è una pietra leggendaria che si dice esaudisca qualsiasi desiderio.
+541|Io e Taiyo ci siamo detti che volevamo creare una pietra filosofale, e l’abbiamo fatta lucidando una pietra del cortile.
+542|Per essere precisi, è venuta per caso. Non credo che riusciremmo a farne un’altra uguale.
+543|Naturalmente non esaudisce i desideri... Solo che al buio brilla, ed è bellissima.
+544|Taiyo mi ha detto: “Hoshino, guarda! Brilla come la pietra filosofale che abbiamo visto nel libro illustrato!”
+545|Ho guardato la pietra e brillava davvero, bellissima. “Facciamone il nostro tesoro, solo di noi due!” E così abbiamo deciso di seppellirla nel cortile.
+546|Perché non fosse facile da dissotterrare, abbiamo usato la pala di Taiyo e l’abbiamo sepolta un po’ in profondità.
+547|“Hanno rubato la pietra filosofale!!” Taiyo sta gridando in camera. Dalla scatola che ha portato, la pietra filosofale era davvero sparita. Eppure due sere fa c’era di sicuro.
+548|Il nascondiglio della pietra filosofale dovremmo saperlo solo io e Taiyo... No, forse lo sa anche Yuki.
+549|Rubare il tesoro che è solo mio e di Taiyo... Non lo perdonerò mai e poi mai!!!
+550|Per Hare, abbiamo fatto ricerche tutti e 4 sul Pegaso. Anche se era arrivata la sua ora, quando muore un amico... è triste.
+551|Ci ha chiamati un uomo in camice bianco e abbiamo studiato nella sala studio. Oggi a sorvegliarci c’era solo quell’uomo.
+552|Finito lo studio, torniamo in camera tutti e 4 per il pranzo.
+553|Hare e Yuki sono usciti dalla camera.
+554|Io gioco agli origami con Taiyo. Crea sempre cose che fanno dire: “Ma si può fare con gli origami?!” Non posso essere da meno!
+555|Quando creo qualcosa perdo la cognizione del tempo. Taiyo stava facendo la “Torre Eiffel” con gli origami. Che bravo, Taiyo è proprio forte.
+556|Anche la mia “Via Lattea” è venuta bene.
+557|Finito di giocare con gli origami, Taiyo è uscito dalla camera. Io non ho niente di particolare da fare, così metto in ordine, da sola in camera.
+558|Mentre mettevo in ordine, ho visto Hare camminare nel corridoio e andare verso la sala studio.
+559|Andrà a studiare? È sempre così diligente.
+560|In camera sono tornati Yuki e Taiyo.
+561|Dopo, dalla sala studio è tornato Hare.
+562|Ci chiama un adulto in camice bianco, andiamo tutti nella sala studio e studiamo.
+563|Siamo tornati tutti in camera, abbiamo cenato e abbiamo dormito.
+564|Sveglio Taiyo e, mentre andavamo nel cortile, abbiamo incrociato Hare.
+565|Per Yuki, abbiamo dimostrato tutti insieme che sapeva usare la magia.
+566|Siamo tornati tutti in camera e abbiamo dormito.
+567|[Capitolo 3 “Hoshino, Taiyo e la pietra filosofale”]
+568|Nel Capitolo 3 potete indagare in tutto l’ospedale.
+569|Nel Capitolo 3, oltre alla discussione di gruppo, sono consentite anche conversazioni private, al massimo in due.
+570|Potete anche parlare a tu per tu con una persona in particolare.
+571|Il Capitolo 3 dura 20 minuti.
+572|Trascorsi 20 minuti, ognuno voterà chi tra [Hare, Yuki, Taiyo, Hoshino] è il colpevole.
+573|Bene, il Capitolo 3 comincia ora.
+574|Cortile 1
+575|Sala del personale
+576|Cortile 2
+577|Biblioteca
+578|Archivio
+579|Ingresso
+580|...Trascorsi 20 minuti, passate al voto sul colpevole.
+581|[Voto sul colpevole]
+582|Tra chi sa dell’esistenza della pietra filosofale, “Hare, Yuki, Taiyo, Hoshino”, scegliete chi secondo voi “ha rubato la pietra filosofale” e votate tutti e 4 nello stesso momento (per esempio scrivendo il nome in chat e inviandolo contemporaneamente).
+583|Quando è stabilito chi ha ricevuto più voti, andate avanti.
+584|In caso di parità, considerate entrambi come i più votati e proseguite.
+585|Cortile 1
+586|Nel cortile era stata lasciata una grande pala.
+587|È quella che Taiyo ha usato stamattina per scavare la buca.
+588|La pala è di Taiyo e di solito sta in camera.
+589|Camera 1
+590|C’è una piccola scatola sporca di terra.
+591|L’ha portata Taiyo dal cortile, ed è vuota.
+592|La pietra filosofale non è stata trovata né nelle tasche dei 4 bambini né in camera.
+593|Sala del personale
+594|La sala del personale era chiusa a chiave.
+595|Cortile 2
+596|C’è la buca in cui era sepolta la scatola.
+597|Scavare questa buca a mani nude sarebbe impossibile.
+598|Con una pala, dovrebbero bastare 30 minuti.
+599|Camera 2
+600|In fondo alla camera c’è uno scaffale.
+601|Di solito la pala sta qui.
+602|Portare via la pala mentre in camera c’è qualcun altro sarebbe impossibile.
+603|Biblioteca
+604|In biblioteca non c’era nessun libro degno di nota.
+605|Archivio
+606|L’archivio era chiuso a chiave.
+607|Ingresso
+608|L’ingresso dell’ospedale. Una porta robusta.
+609|L’ingresso era chiuso a chiave.
+610|[Capitolo 3 “Hoshino, Taiyo e la pietra filosofale” – Seconda parte]
+611|Ragionandoci sopra, i 4 bambini si fecero un’idea di chi fosse probabilmente il colpevole.
+612|Chi ha ricevuto più voti nega: {“Io non ho rubato nessuna pietra filosofale!”}
+613|...Cala un silenzio sgradevole.
+614|A un tratto avvertirono una presenza nell’ospedale.
+615|I 4 bambini decisero di continuare ancora un po’ le indagini.
+616|Nella seconda parte del Capitolo 3 potete indagare ancora una volta in tutto l’ospedale.
+617|Anche nella seconda parte del Capitolo 3, oltre alla discussione di gruppo, sono consentite conversazioni private, al massimo in due.
+618|Potete anche parlare a tu per tu con una persona in particolare.
+619|Bene, la seconda parte del Capitolo 3 comincia ora. Avete 10 minuti.
+620|Sala del personale 1
+621|Sala del personale 2
+622|Sala del personale 3
+623|Sala del personale 4
+624|...Trascorsi 10 minuti, andate avanti.

@@ -1,0 +1,291 @@
+# German translation, part 2 of 3
+# SPOILERS BELOW. Do not open if you are going to play this game.
+# Format: string number | German text
+#
+#
+#
+#
+#
+#
+#
+#
+345|– 6. Juli 2035. Tiefe Nacht.
+346|Auf dem langen, totenstillen Flur hörten Hoshino und Taiyo Yuki zu.
+347|{„Der Pegasus war weg, und Hare wirkte so traurig. Ich wollte ihm helfen und habe eine Magie angewendet, mit der er den Pegasus ein letztes Mal treffen kann.“}
+348|{„Aber aus irgendeinem Grund kann ich keine Magie mehr anwenden, und Hare hält mich jetzt wahrscheinlich für eine Lügnerin. Ich will beweisen, dass ich es wirklich konnte.“}
+349|{„Und ich will wissen, warum ich keine Magie mehr anwenden kann.“}
+350|Nachdem sie Yukis Gefühle gehört hatten, kehrten die 3 ins Krankenzimmer zurück.
+351|Als sie Hare davon erzählen, ist er natürlich noch im Zweifel, doch der Wunsch, Yuki zu glauben, überwog, und so beschlossen alle gemeinsam, der Magie auf den Grund zu gehen.
+352|In Kapitel 2 könnt ihr das gesamte Krankenhaus untersuchen.
+353|Jede Person darf aus der folgenden Liste 2 Orte untersuchen.
+354|Orte, die jemand anderes gewählt hat, könnt ihr nicht mehr wählen.
+355|Besprecht gemeinsam, wer welchen Ort untersucht.
+356|Auch in Kapitel 2 ist nur die Gruppenbesprechung (alle reden gemeinsam) erlaubt.
+357|Euer gemeinsames Ziel ist es,
+358|[zu beweisen, dass Yuki früher Magie anwenden konnte]
+359|[herauszufinden, warum sie keine Magie mehr anwenden kann]
+360|Das sind eure Ziele.
+361|Dann beginnt jetzt Kapitel 2. Ihr habt 10 Minuten.
+362|[Orte, die ihr untersuchen könnt]
+363|Krankenzimmer 1
+364|Aktenraum 1
+365|Bibliothek 1
+366|Krankenzimmer 2
+367|Krankenzimmer 3
+368|Aktenraum 2
+369|Aktenraum 3
+370|Bibliothek 2
+371|Gebäudeplan des Krankenhauses
+372|… Wenn die 10 Minuten um sind, geht es weiter.
+373|Krankenzimmer 1 „Jemandes Tagebuch“
+374|Krankenzimmer 1 „Jemandes Tagebuch“
+375|Ein Tagebucheintrag auf altem, abgegriffenem Papier.
+376|Er lag unter dem Bett.
+377|‚Plötzlich kann ich keine Magie mehr anwenden.
+378|Warum nur?‘
+379|Auf dem Papier stand der Name „Miyabi“.
+380|… So hieß ein Kind, das schon vor langer Zeit entlassen wurde.
+381|Aktenraum 1 „Krankenakte“
+382|Aktenraum 1 „Krankenakte“
+383|Der Aktenraum war nicht abgeschlossen, also konntest du hinein.
+384|Ein neues Dokument mit der Aufschrift „Krankenakte: Yuki“.
+385|‚Bei der Patientin Yuki sind magische Kräfte erwacht. Sie ist nun eine Magierin.
+386|Da Magier verfolgt werden, muss sie verbergen, dass sie eine Magierin ist.‘
+387|Bibliothek 1 „Über Magie“
+388|Bibliothek 1 „Über Magie“
+389|Ein neues Buch. Es handelt von Magiern.
+390|‚Jeder Magier kann nur eine einzige Art von Magie anwenden.
+391|Die Fähigkeit ist angeboren und lässt sich nicht durch Übung oder Ähnliches erlernen. Eines Tages erwacht diese Kraft ganz plötzlich.‘
+392|Krankenzimmer 2 „Yukis Tagebuch“
+393|Krankenzimmer 2 „Yukis Tagebuch“
+394|Ein altes, abgegriffenes Tagebuch. Es ist in Yukis Handschrift geschrieben.
+395|‚Ich habe zum ersten Mal Magie angewendet.
+396|Ich konnte mit Mama sprechen, die ich noch nie getroffen hatte.
+397|Mit derselben Seele kann man nur einmal sprechen, also sehen wir uns nicht wieder. Aber auch das eine Mal hat mich glücklich gemacht.‘
+398|Krankenzimmer 3 „Yukis Tagebuch“
+399|Krankenzimmer 3 „Yukis Tagebuch“
+400|‚Ein Mann in weißem Kittel hat gesagt, ich darf keine Magie mehr anwenden und auf gar keinen Fall jemandem verraten, dass ich es kann.
+401|Draußen werden Magier verfolgt, und wenn es herauskommt, passiert anscheinend etwas Schlimmes.
+402|Solange nichts wirklich Ernstes ist, behalte ich es für mich, dass ich Magie anwenden kann …‘
+403|Aktenraum 2 „Krankenakte“
+404|Aktenraum 2 „Krankenakte“
+405|Ein neues Dokument mit der Aufschrift „Krankenakte: Hare“.
+406|‚Der Patient Hare scheint von Tieren geliebt zu werden.
+407|Ein Pegasus, der sonst kaum Zutrauen zu Menschen fasst, war ihm zugetan.‘
+408|Aktenraum 3 „Krankenakte“
+409|Aktenraum 3 „Krankenakte“
+410|Ein neues Dokument mit der Aufschrift „Krankenakte: Hoshino und Taiyo“.
+411|‚Die Patienten Hoshino und Taiyo haben geschickte Hände und können einfach alles herstellen.
+412|Auf ihre Zukunft darf man gespannt sein.‘
+413|Bibliothek 2 „Über Magie“
+414|Bibliothek 2 „Über Magie“
+415|‚Magie können nur junge Mädchen anwenden.
+416|Sobald sie 10 Jahre alt werden, verlieren sie diese Fähigkeit.‘
+417|{„He! Was macht ihr da?! Ihr könnt doch um diese Uhrzeit nicht herumlaufen!“}
+418|{Hare: „Frau Ma… Mari! Es tut mir leid, wir wollten unbedingt etwas herausfinden. Ich bin der Älteste und habe trotzdem zugelassen, dass wir ohne Erlaubnis herumlaufen … Die anderen können nichts dafür!“}
+419|{Yuki: „Frau Ma… Mari. Es war meine Idee. Ich wollte unbedingt beweisen, dass ich nicht gelogen habe.“}
+420|{Hoshino: „Frau Ma… Mari. Ausschimpfen lasse ich mich nachher gern, aber bitte helfen Sie uns zu beweisen, dass Yuki nicht gelogen hat.“}
+421|{Taiyo: „Frau Malice … äh, nee, Frau Mari!! Sie wollen doch auch nicht, dass Hare und Yuki sich verkrachen, oder!? Bitte, helfen Sie uns!!“}
+422|Als Frau Malice die 4 so sah, lächelte sie kopfschüttelnd.
+423|{„Wer ist hier Malice?! Diesmal schreibt ihr mir nachher 2 Entschuldigungsaufsätze, verstanden? … Aber jetzt hören wir uns erst einmal an, was Yuki zu sagen hat.“}
+424|Dass Yuki gesagt hatte, sie könne Magie anwenden, und es dann nicht konnte. Die Krankenakte über Yuki im Aktenraum. Das Buch über Magier in der Bibliothek.
+425|Aus dem, was die 4 im Krankenhaus herausgefunden hatten, kannten sie die Antwort längst.
+426|Dass Yuki wirklich eine Magierin war und dass sie ihre Magie verloren hatte, weil sie 10 geworden war.
+427|Frau Malice sagte neckisch: {„Na, ist das Missverständnis jetzt aus der Welt? Als ob Yuki Hare anlügen würde.“}
+428|Yuki wird rot und geht ins Krankenzimmer zurück. Und dieses Mal schliefen die 4 wirklich ein.
+429|Kapitel 3 „Hoshino, Taiyo und der Stein der Weisen“
+430|Kapitel 3 „Hoshino, Taiyo und der Stein der Weisen“
+431|– 7. Juli 2035. Früher Morgen.
+432|{„Der Stein der Weisen ist gestohlen worden!!“}, ruft Taiyo aufgebracht im Krankenzimmer.
+433|Vor zwei Tagen, in der Nacht des 5. Juli, war der Stein der Weisen wohl noch da. Das haben Taiyo und Hoshino gemeinsam überprüft.
+434|Wenn er also gestohlen wurde, dann kann es nur im Laufe des 6. Juli gewesen sein.
+435|Wer war es, und warum?
+436|Die 4 machten sich auf die Suche nach dem Täter.
+437|In Kapitel 3 werden weitere Charakterbögen ausgeteilt.
+438|Kapitel 3: Hare
+439|„Der Stein der Weisen ist gestohlen worden!!“, ruft Taiyo aufgebracht im Krankenzimmer. Die Kiste, die Taiyo mitgebracht hat, war leer.
+440|An der Kiste klebt Erde. War sie irgendwo vergraben?
+441|Da fällt mir ein: Vor drei Tagen hat Taiyo im Innenhof, glaube ich, etwas ausgegraben.
+442|Was der Stein der Weisen ist, weiß ich nicht genau, aber Taiyo ist außer sich vor Wut, und auch Hoshino wirkte furchtbar erschüttert.
+443|Falls ihn wirklich jemand gestohlen hat, wie Taiyo sagt, dann gibt es dafür bestimmt einen Grund.
+444|Wir haben die ganze Zeit wie eine Familie zusammengelebt, und ich will nicht, dass es wegen so etwas endet.
+445|Dafür muss ich Taiyo richtig zuhören und den Täter finden, der ihn gestohlen hat.
+446|Auch als ich gestern etwas falsch verstanden habe und auf Yuki wütend geworden bin, konnten wir es alle zusammen klären.
+447|Wir finden heraus, wer ihn gestohlen hat, und dann entschuldigt sich derjenige anständig … Es wird schon alles gut.
+448|Finde den Täter, der den Stein der Weisen gestohlen hat.
+449|[Was gestern (6. Juli) geschah]
+450|◆ Ab ca. 6 Uhr
+451|Wir haben zu viert für mich Nachforschungen über den Pegasus angestellt. Der Pegasus … ist nicht mehr da.
+452|◆ 8 Uhr
+453|Ein Mann in weißem Kittel ruft uns, und wir lernen im Lernraum. Heute war er der Einzige, der uns beaufsichtigte.
+454|◆ 12 Uhr
+455|Das Lernen ist vorbei, wir gehen zu viert ins Krankenzimmer zurück und essen zu Mittag.
+456|◆ Ab 13 Uhr
+457|Ich will mich ein wenig beruhigen, verlasse das Krankenzimmer und gehe in den Innenhof.
+458|Mir fiel wieder ein, dass der Pegasus nicht mehr da ist, und ich hätte fast geweint. Aber ich sah in den Himmel und hielt die Tränen zurück.
+459|◆ Ab 15 Uhr
+460|Wenn ich die Augen schließe, ziehen die Erinnerungen an den Pegasus immer wieder an mir vorbei. Es geht nicht. Wenn ich hierbleibe, fange ich gleich an zu weinen.
+461|Ich verließ den Innenhof, um im Lernraum ein wenig zu lernen.
+462|Im Krankenzimmer war Hoshino allein. Sie schien etwas zu suchen.
+463|Ich gehe in den Lernraum und lerne. Ich liege bei den Punkten ohnehin schon hinter Yuki, obwohl sie jünger ist. Ich muss mich anstrengen.
+464|◆ Ab 16 Uhr
+465|Als ich mit dem Lernen fertig war und ins Krankenzimmer zurückkam, waren Hoshino, Taiyo und Yuki da.
+466|◆ Ab 17 Uhr
+467|Ein Erwachsener in weißem Kittel ruft uns, und wir gehen alle in den Lernraum. Dort lernen wir unter der Aufsicht des Mannes in weißem Kittel.
+468|◆ Ab 21 Uhr
+469|Wir gingen alle ins Krankenzimmer zurück und aßen zu Abend.
+470|◆ 24 Uhr (Mitternacht)
+471|Ich konnte nicht schlafen und schlich mich aus dem Krankenzimmer.
+472|Das habe ich verstanden, und ich darf den anderen nicht noch mehr Sorgen machen. Aber ein letztes Mal wollte ich in den Nachthimmel sehen und Abschied nehmen. Ich ging in den Innenhof, und als ich gedankenverloren zum Himmel hinaufblickte, kam Yuki.
+473|Ich dachte fälschlich, sie lüge mich an, als sie sagte, sie könne mit Magie mit dem Pegasus sprechen, und wurde wütend auf sie.
+474|Die anderen haben mir bewiesen, dass Yuki nicht gelogen hat.
+475|◆ Ca. 25 Uhr (1 Uhr nachts)
+476|Wir gingen alle ins Krankenzimmer zurück und schliefen ein.
+477|Kapitel 3: Yuki
+478|„Der Stein der Weisen ist gestohlen worden!!“, ruft Taiyo aufgebracht im Krankenzimmer.
+479|Die Kiste, die Taiyo mitgebracht hat, war leer.
+480|Da fällt mir ein: Vor einer Woche hat Hoshino im Innenhof, glaube ich, etwas ausgegraben.
+481|Taiyo ist so wütend, wie ich ihn noch nie gesehen habe, und auch mit Hoshino stimmt irgendetwas nicht.
+482|Falls ihn wirklich jemand gestohlen hat, muss es dafür einen Grund geben.
+483|Als Hare gestern Nacht dachte, ich würde lügen, haben alle zusammengehalten und mir geholfen.
+484|Wenn wir nicht herausfinden, wer den Stein der Weisen gestohlen hat, bleibt das gegenseitige Misstrauen für immer.
+485|… Das will ich nicht.
+486|Wir finden den Täter und bringen ihn dazu, ehrlich mit uns zu reden.
+487|Wir können bestimmt von vorn anfangen. Schließlich haben wir unser ganzes Leben zusammen verbracht, wir sind doch so etwas wie eine Familie.
+488|Wir haben zu viert für Hare Nachforschungen über den Pegasus angestellt. Seine Lebenszeit war wohl abgelaufen, und er ist gestorben. Wenn Hare traurig ist, bin ich auch traurig.
+489|Hare hat das Krankenzimmer verlassen. Ich gehe ebenfalls hinaus und mache mich auf den Weg in die Bibliothek.
+490|Unterwegs sah ich vom Flur aus Hare im Innenhof. … Ich lasse ihn jetzt besser in Ruhe.
+491|In der Bibliothek lese ich ein Fachbuch.
+492|Ich war ganz ins Lesen vertieft, da kam Taiyo in die Bibliothek.
+493|Er scheint irgendein Buch über Gebäude zu lesen. Ach so, das gefällt Jungs wohl.
+494|Ich lese in meinem Buch weiter.
+495|Ich habe das Buch ausgelesen und gehe mit Taiyo ins Krankenzimmer zurück.
+496|Im Krankenzimmer war Hoshino allein. Nach einer Weile kam Hare aus dem Lernraum zurück.
+497|Als Hare das Krankenzimmer verlässt, folge ich ihm in den Innenhof.
+498|Ich konnte keine Magie mehr anwenden, und Hare hätte mich beinahe für eine Lügnerin gehalten, aber dank der anderen hat sich das Missverständnis aufgeklärt.
+499|… Ich bin so froh.
+500|Kapitel 3: Taiyo
+501|Heute Morgen bin ich früher als sonst aufgewacht.
+502|Mir fiel der blöde Traum von gestern wieder ein, also schlich ich mich allein aus dem Krankenzimmer und ging in den Innenhof.
+503|Unter dem großen Baum im Innenhof haben wir den Stein der Weisen vergraben, in einer Kiste.
+504|Der Stein der Weisen ist ein legendärer Stein, der angeblich jeden Wunsch erfüllt. Na ja, unserer ist natürlich ’ne Fälschung.
+505|Hoshino und ich fanden, wir wollen einen Stein der Weisen machen! Also haben wir einen Stein aus dem Innenhof poliert, bis er ungefähr danach aussah.
+506|Genau genommen ist das eher durch Zufall passiert.
+507|Klar, jeden Wunsch erfüllt er nicht. … Er leuchtet nur wunderschön im Dunkeln. Dass wir so was hinkriegen – vielleicht sind wir ja echt genial.
+508|„Das wird unser Schatz, nur für uns beide!“, haben wir gesagt und ihn im Innenhof vergraben.
+509|Mit der Schaufel, die ich aus dem Krankenzimmer mitgebracht habe, grabe ich unter dem großen Baum im Innenhof und finde die Kiste.
+510|Als ich die Kiste aufmachte … war der Stein der Weisen weg. In der Nacht vor zwei Tagen war er ganz sicher noch da, das hab ich mit Hoshino überprüft.
+511|Wer macht so was, und warum?
+512|Wo der Stein der Weisen versteckt ist, wissen eigentlich nur Hoshino und ich.
+513|… Nee, Moment. Vor drei Tagen hab ich im Innenhof heimlich ein Loch gegraben, um mir den Stein der Weisen anzugucken, und ich glaub, da hat Hare mich gesehen. Damals dachte ich, er hätte nichts gemerkt, aber …
+514|So oder so, weg ist er, das steht fest. Wer anderen ihren Schatz klaut, dem verzeih ich das nie im Leben!
+515|Zu viert stellen wir für Hare Nachforschungen über den Pegasus an. Auch wenn seine Lebenszeit halt rum war – wenn ein Freund stirbt … ist das bestimmt traurig.
+516|Ein Mann in weißem Kittel rief uns, und wir lernten im Lernraum. Heute war er der Einzige, der uns beaufsichtigte.
+517|Das Lernen ist vorbei, wir gehen zu viert ins Krankenzimmer zurück und essen. Da war meine Schaufel noch ganz sicher im Krankenzimmer.
+518|Hare und Yuki haben das Krankenzimmer verlassen.
+519|Ich falte mit Hoshino Origami. Die kommt immer mit Sachen an, da denk ich: „So was kann man aus Papier falten!?“ Da muss ich mithalten!
+520|Beim Basteln vergess ich die Zeit. Hoshino hat aus Origami die „Milchstraße“ gemacht. Ist das nicht schon richtige Kunst?
+521|N-na ja, mein „Eiffelturm“ kann da aber locker mithalten.
+522|Ich musste aufs Klo, also verließ ich das Krankenzimmer.
+523|Auf dem Weg zum Klo sah ich vom Flur aus Hare im Innenhof. Ob er immer noch an den Pegasus denkt?
+524|Ich bin auf dem Klo. Hoshino ist echt der Hammer. Was mach ich als Nächstes? Vielleicht geh ich in die Bibliothek, guck mir ein Sachbuch mit Bildern an und such mir was zum Basteln aus.
+525|Als ich in die Bibliothek kam, saß Yuki allein da und las. Sie liest ein schwierig aussehendes Buch. Kein Wunder, dass sie in Tests immer fast die volle Punktzahl hat.
+526|Ich schlug ein altes Buch über Gebäude auf und sah mir Bauwerke aus allen möglichen Ländern an. Vielleicht mach ich als Nächstes den Turm der Sonne.
+527|◆ 16 Uhr
+528|Ich gehe ins Krankenzimmer zurück. Hoshino war allein im Krankenzimmer.
+529|Danach kam Hare aus dem Lernraum zurück.
+530|Ein Erwachsener in weißem Kittel ruft uns, und wir gehen alle in den Lernraum und lernen.
+531|Wir gehen alle ins Krankenzimmer zurück, essen zu Abend und schlafen.
+532|◆ Ca. 24 Uhr (Mitternacht)
+533|Hoshino weckte mich, und als wir Richtung Innenhof gingen, lief Hare ins Krankenzimmer zurück.
+534|Für Yuki beweisen wir alle zusammen, dass sie Magie anwenden konnte.
+535|Wir gingen alle ins Krankenzimmer zurück und schliefen.
+536|Kapitel 3: Hoshino
+537|Unter dem großen Baum im Innenhof haben wir den Stein der Weisen vergraben, in einer Kiste. Das ist ein Geheimnis, das nur Taiyo und ich teilen.
+538|Aber vor ungefähr einer Woche wollte ich den Stein der Weisen sehen, und als ich ihn allein ausgrub, hat Yuki mich vielleicht dabei gesehen.
+539|Yuki schien nichts bemerkt zu haben, aber ich mache mir Sorgen, dass ich entdeckt wurde.
+540|Der Stein der Weisen ist ein legendärer Stein, der angeblich jeden Wunsch erfüllt.
+541|Taiyo und ich wollten so gern einen Stein der Weisen machen, also haben wir einen Stein aus dem Innenhof poliert und so unseren erschaffen.
+542|Genau genommen ist es durch Zufall gelungen. Ich glaube nicht, dass wir so etwas noch einmal hinbekommen.
+543|Natürlich erfüllt er nicht jeden Wunsch … Er leuchtet nur wunderschön im Dunkeln.
+544|Taiyo zeigte ihn mir: „Hoshino, guck mal! Er leuchtet, genau wie der Stein der Weisen im Bilderbuch!“
+545|Als ich den Stein ansah, leuchtete er tatsächlich wunderschön. „Das wird unser Schatz, nur für uns beide!“, sagten wir, und so vergruben wir ihn im Innenhof.
+546|Damit man ihn nicht so leicht ausgraben kann, nahmen wir Taiyos Schaufel und vergruben ihn etwas tiefer.
+547|„Der Stein der Weisen ist gestohlen worden!!“, ruft Taiyo aufgebracht im Krankenzimmer. Aus der Kiste, die Taiyo mitgebracht hat, war der Stein der Weisen tatsächlich verschwunden. Dabei war er in der Nacht vor zwei Tagen ganz sicher noch da.
+548|Wo der Stein der Weisen versteckt ist, wissen eigentlich nur Taiyo und ich … Nein, vielleicht weiß es auch Yuki.
+549|Den Schatz zu stehlen, der nur Taiyo und mir gehört … Das verzeihe ich niemals!!!
+550|Wir haben zu viert für Hare Nachforschungen über den Pegasus angestellt. Auch wenn seine Lebenszeit abgelaufen war – wenn ein Freund stirbt … ist das traurig.
+551|Ein Mann in weißem Kittel rief uns, und wir lernten im Lernraum. Heute war er der Einzige, der uns beaufsichtigte.
+552|Das Lernen ist vorbei, und wir gehen zu viert zum Mittagessen ins Krankenzimmer zurück.
+553|Hare und Yuki haben das Krankenzimmer verlassen.
+554|Ich falte mit Taiyo Origami. Er macht immer Sachen, bei denen ich denke: „So etwas kann man aus Papier falten!?“ Da muss ich mithalten!
+555|Beim Basteln vergesse ich die Zeit. Taiyo hat aus Origami den „Eiffelturm“ gemacht. Wie toll. Taiyo ist wirklich cool.
+556|Meine „Milchstraße“ ist auch sehr gut geworden.
+557|Als wir mit dem Origami fertig waren, verließ Taiyo das Krankenzimmer. Ich habe nichts Besonderes vor und räume allein im Krankenzimmer auf.
+558|Beim Aufräumen sah ich, wie Hare über den Flur zum Lernraum ging.
+559|Ob er lernen will? Er ist so fleißig wie immer.
+560|Yuki und Taiyo kamen ins Krankenzimmer zurück.
+561|Danach kam Hare aus dem Lernraum zurück.
+562|Ein Erwachsener in weißem Kittel ruft uns, und wir gehen alle in den Lernraum und lernen.
+563|Wir gingen alle ins Krankenzimmer zurück, aßen zu Abend und schliefen.
+564|Ich weckte Taiyo, und auf dem Weg zum Innenhof begegneten wir Hare.
+565|Für Yuki haben wir alle zusammen bewiesen, dass sie Magie anwenden konnte.
+566|Wir gingen alle ins Krankenzimmer zurück und schliefen.
+567|[Kapitel 3 „Hoshino, Taiyo und der Stein der Weisen“]
+568|In Kapitel 3 könnt ihr das gesamte Krankenhaus untersuchen.
+569|In Kapitel 3 sind neben der Gruppenbesprechung auch Privatgespräche zwischen höchstens zwei Personen erlaubt.
+570|Ihr könnt also auch mit einer bestimmten Person unter vier Augen sprechen.
+571|Kapitel 3 dauert 20 Minuten.
+572|Wenn die 20 Minuten um sind, stimmt ihr alle ab, wer von [Hare, Yuki, Taiyo, Hoshino] der Täter ist.
+573|Dann beginnt jetzt Kapitel 3.
+574|Innenhof 1
+575|Personalzimmer
+576|Innenhof 2
+577|Bibliothek
+578|Aktenraum
+579|Eingang
+580|… Wenn die 20 Minuten um sind, geht zur Täterabstimmung über.
+581|[Täterabstimmung]
+582|Wählt unter denen, die von der Existenz des Steins der Weisen wissen, „Hare, Yuki, Taiyo, Hoshino“, die Person, die ihr für „den Täter, der den Stein der Weisen gestohlen hat“ haltet. Stimmt alle 4 gleichzeitig ab (tippt eure Wahl zum Beispiel in einen Chat und schickt sie im selben Moment ab).
+583|Wenn feststeht, wer die meisten Stimmen hat, geht es weiter.
+584|Bei Gleichstand gelten beide als Personen mit den meisten Stimmen. Macht dann so weiter.
+585|Innenhof 1
+586|Im Innenhof lag eine große Schaufel.
+587|Mit ihr hat Taiyo heute Morgen das Loch gegraben.
+588|Die Schaufel gehört Taiyo und liegt normalerweise im Krankenzimmer.
+589|Krankenzimmer 1
+590|Eine kleine Kiste, an der Erde klebt.
+591|Taiyo hat sie aus dem Innenhof mitgebracht. Sie ist leer.
+592|Weder in den Taschen der 4 noch im Krankenzimmer wurde der Stein der Weisen gefunden.
+593|Personalzimmer
+594|Das Personalzimmer war abgeschlossen.
+595|Innenhof 2
+596|Hier ist das Loch, in dem die Kiste vergraben war.
+597|Mit bloßen Händen lässt sich dieses Loch unmöglich graben.
+598|Mit einer Schaufel dürfte es in etwa 30 Minuten zu schaffen sein.
+599|Krankenzimmer 2
+600|Hinten im Krankenzimmer steht ein Regal.
+601|Hier liegt normalerweise die Schaufel.
+602|Solange jemand anderes im Krankenzimmer ist, dürfte es unmöglich sein, die Schaufel hinauszubringen.
+603|Bibliothek
+604|In der Bibliothek gab es keine Bücher, die besonders auffielen.
+605|Aktenraum
+606|Der Aktenraum war abgeschlossen.
+607|Eingang
+608|Der Eingang des Krankenhauses. Eine robuste Tür.
+609|Der Eingang war abgeschlossen.
+610|[Kapitel 3 „Hoshino, Taiyo und der Stein der Weisen“ – Teil 2]
+611|Durch ihre Schlussfolgerungen hatten die 4 eine Vermutung, wer der Täter sein könnte.
+612|Wer die meisten Stimmen bekommen hat, streitet es ab: {„Ich habe den Stein der Weisen nicht gestohlen!“}
+613|… Ein unangenehmes Schweigen breitet sich aus.
+614|Plötzlich spürten sie, dass noch jemand im Krankenhaus war.
+615|Die 4 beschlossen, noch ein wenig weiterzuermitteln.
+616|In Kapitel 3 – Teil 2 könnt ihr erneut das gesamte Krankenhaus untersuchen.
+617|Auch in Kapitel 3 – Teil 2 sind neben der Gruppenbesprechung weiterhin Privatgespräche zwischen höchstens zwei Personen erlaubt.
+618|Ihr könnt auch mit einer bestimmten Person unter vier Augen sprechen.
+619|Dann beginnt jetzt Kapitel 3 – Teil 2. Ihr habt 10 Minuten.
+620|Personalzimmer 1
+621|Personalzimmer 2
+622|Personalzimmer 3
+623|Personalzimmer 4
+624|… Wenn die 10 Minuten um sind, geht es weiter.
