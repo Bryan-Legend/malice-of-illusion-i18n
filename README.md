@@ -2,7 +2,7 @@
 
 No spoilers in this file. **Players: do not open `tr/`, `strings_ja.json`, `source/data/` or any `site/*/data/`.**
 
-Original: https://malice.ibarayugi.com/ (Japanese, localized with permission)
+Original: https://malice.ibarayugi.com/
 Languages: Japanese original `ja` (copied from `source/`), English `en`, Simplified Chinese `zh-Hans`, Korean `ko`, German `de`, French `fr`, Spanish `es`, Traditional Chinese `zh-Hant`, Vietnamese `vi`, Thai `th`, Brazilian Portuguese `pt-BR`, Indonesian `id`, Russian `ru`, Polish `pl`, Italian `it`, Dutch `nl`, Turkish `tr`, Czech `cs`, Ukrainian `uk`
 
 - `source/`: copy of the Japanese site (`fetch.py` downloads any missing pages and assets)
