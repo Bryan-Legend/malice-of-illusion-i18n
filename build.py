@@ -426,6 +426,11 @@ def picker():
         'ul{list-style:none;padding:0}a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 4px;border-bottom:1px solid #cbd9df;color:inherit;text-decoration:none}'
         'a:hover{background:#e3edf2}small{color:#5b717b}</style><h1>Malice of Illusion</h1><ul>' + rows + '</ul></html>', 'utf-8')
 
+    # sitemap: the picker and every built edition whose canonical is its own address (so not ja)
+    urls = [BASE] + [f'{BASE}{c}/' for c in languages() if c != 'ja' and (R / 'site' / c / 'index.html').exists()]
+    (R / 'site/sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                        + ''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n', 'utf-8')
+
 
 if __name__ == '__main__':
     langs = sys.argv[1:] or ['ja'] + [f.stem for f in sorted((R / 'ui').glob('*.json'))]
